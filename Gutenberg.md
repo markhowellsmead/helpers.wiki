@@ -1,0 +1,126 @@
+## Blocks
+
+### Starting point for development
+
+* https://gist.github.com/markhowellsmead/be262723642b7bb57ee09d219fc086ae
+
+### Alignment
+
+To force a block to only be available with *full* or *wide* alignment…
+
+* don't add any `align` options to the block component configuration
+* add the appropriate CSS class to the block wrapper's HTML
+* dynamically apply the appropriate `data-align` attribute in the `componentDidMount` class function.
+
+```jsx
+const {Component} = wp.element;
+
+…
+
+edit: class extends Component {
+	constructor(props) {
+		super(...arguments);
+		this.props = props;
+	}
+
+	componentDidMount(){
+		document.querySelector('#block-' + this.props.clientId).setAttribute('data-align', 'wide');
+	}
+
+	render() {
+		return …
+…
+```
+
+### Attributes
+
+#### onChange
+
+##### Update title when alignment changes
+
+```jsx
+componentDidUpdate(prevProps){
+	if(prevProps.attributes.align !== this.props.attributes.align){
+		// do something
+		// this.props.setAttributes({title: `RE-ALIGNED: ${this.props.attributes.align}`});
+	}
+}
+```
+
+#### style
+
+Get the block's selected style in the `save` function.
+
+```jsx
+const { className } = props.attributes;
+const isStyle = RegExp(/is-style-/);
+const styleName = isStyle.test(className) ? className.replace(isStyle, '') : null;
+```
+
+##### Use different LazySizes image when alignment changes
+
+```jsx
+componentDidUpdate(prevProps){
+	if(prevProps.attributes.align !== this.props.attributes.align){
+		// You have to use a local variable here. Using this.props.attributes.imagesize
+		// to determine the imagesize doesn't work
+		let imagesize = this.props.attributes.align === 'wide' ? 'panorama' : 'full';
+		this.props.setAttributes({imagesize: imagesize});
+		getLazySrcs(this.props.attributes.image.id, imagesize).then(image => this.props.setAttributes({image}));
+	}
+}
+```
+
+
+
+### Core
+
+* https://gist.github.com/markhowellsmead/37804b1c67cd727c8413a9aa3adc053f
+
+### Third-party
+
+* [Post Selector](https://github.com/vermiliondesign/gutenberg-post-selector) (Search and select)
+
+### Own (work)
+
+#### Blocks
+
+* [Post Selector](https://gist.github.com/markhowellsmead/dbe656a41f3846a08956cc6514626467) (Single-select dropdown of all (custom) posts, ordered by title.
+
+#### Components
+
+* [BackgroundImageElement](https://gist.github.com/markhowellsmead/55a6eb51d645d2164e8f2212e6d3866c)
+* [MediaUpload Component](https://gist.github.com/markhowellsmead/599688972d4bcd9cfd7ba35744d717b1)
+
+## Content
+
+* [Dummy content for Gutenberg Theme development](https://gist.github.com/markhowellsmead/5e41a555e42e96631dd6b646443f34c6)
+
+## Editor
+
+* [Customize Block Styles](https://www.billerickson.net/block-styles-in-gutenberg/)
+* [Implement Block Styles](https://code.tutsplus.com/tutorials/implementing-block-style-variations-in-gutenberg-part-1--cms-32243)
+
+## Example code
+
+* [Hello Gutenberg](https://github.com/SayHelloGmbH/hello-gutenberg) by [Say Hello](https://sayhello.ch/)
+* [How to build a Block WordPress Plugin](https://github.com/zgordon/how-to-gutenberg-plugin) (Zac Gordon)
+* [Post List Block](https://github.com/bigbite/gutenberg-postlist-demo)
+* [How to make an editable WordPress Gutenberg block with Inspector Controls on the sidebar](https://medium.com/@eudestwt/how-to-make-an-editable-wordpress-gutenberg-block-with-inspector-controls-on-the-sidebar-8779f4eddf8e) (May 2018)
+
+## Templates
+
+* [Register a Gutenberg Template](https://wordpress.org/gutenberg/handbook/designers-developers/developers/block-api/block-templates/), which contains a pre-defined set of other Blocks. e.g. if the user often creates the same content for a specific type of Post.
+
+## Translation
+
+* [Internationalization in WordPress 5.0](https://pascalbirchler.com/internationalization-in-wordpress-5-0/) (Pascal Birchler)
+
+## Tutorials
+
+* [Learning Gutenberg - Custom Card Block](https://css-tricks.com/learning-gutenberg-7-building-our-block-custom-card-block/) (CSS Tricks)
+* [Creating an advanced block for Gutenberg](https://bigbite.net/creating-advanced-block-gutenberg/) (with `PostSelector` and `PostList` components)
+
+## Widgets
+
+* [Block to insert Widget Area](https://github.com/humanmade/gutenberg-widgets)

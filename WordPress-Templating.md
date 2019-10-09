@@ -1,0 +1,1 @@
+Since 4.7, you can create custom templates for posts and custom post types, and assign them for selection via the backend editor. [Ref.](https://make.wordpress.org/core/2016/11/03/post-type-templates-in-4-7/)

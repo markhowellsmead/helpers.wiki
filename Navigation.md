@@ -1,0 +1,2 @@
+## Dropdown menus
+I don't like drop-down menus, but if I have to build one, then I use the [Superfish](http://users.tpg.com.au/j_birch/plugins/superfish/) jQuery plugin. It extends and enhances a CSS3-styled, UL-based dropdown navigation element.
