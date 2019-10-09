@@ -59,9 +59,9 @@
 ### Server / command line
 * [[Crontab]]
 * [[Database via SSH tunnel]]
-* [[File compression]]
-* [[File permissions]]
-* [[File system|File-system]]
+* [[File-compression]]
+* [[File-permissions]]
+* [[File-system]]
 * [[Git]]
 * [[Grep]]
 * [[GraphicsMagick]]
