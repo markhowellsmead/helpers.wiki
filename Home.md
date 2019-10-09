@@ -1,1 +1,91 @@
-Welcome to the helpers wiki!
+### Coding Standards
+
+* [[WordPress Coding Standards]]
+
+### Data
+
+* [Swiss public transport API](http://transport.opendata.ch/)
+* [[Weather]]
+
+### Development
+* [Local by Flywheel](https://local.getflywheel.com/)
+* [[Sublime Text]]
+* [[Regex]]
+* [[WordPress VVV]]
+
+### Front end
+* [[Animation]]
+* [[BEM]] (as in use for my projects)
+* [[Breakpoints]]
+* [[Burger icon using CSS pseudo elements]]
+* [Components](https://github.com/markhowellsmead/helpers/tree/master/layouts/components)
+* [[CSS]]
+* [[Design]]
+* [[Forms]]
+* [[Foundation]]
+* [[Gulp]]
+* [[Lazyload]]
+* [[Lightbox]]
+* [[object-fit]]
+* [[Maps]]
+* [[Navigation]]
+* [[PWA]]
+* [[SCSS]]
+* [[Swiper]] / Carousel / Slider
+* [[Tooltips]]
+* [[Twig]]
+* [[Typography]]
+* [[YouTube]]
+
+### Github
+
+* [[Count lines of code|Github count lines of code]]
+
+#### JavaScript
+* [[Actions and Filters|WordPress JavaScript Hooks]] (useful for working with Wordpress)
+* [[Detect Touch|Touch-Event detection with JavaScript]]
+* [[Do Not Track|Do Not Track in JavaScript]]
+* [[doRestRequest]]
+* [[Dynamic resource loading with enqueued actions]]
+* [[Events|JavaScript Events]]
+* [[JavaScript]]
+* [[RequireJS]]
+* [[Toggle]]
+* [[TwigJS]]
+
+#### PHP
+* [[Arrays]]
+
+### Server / command line
+* [[Crontab]]
+* [[Database via SSH tunnel]]
+* [[File compression]]
+* [[File permissions]]
+* [[File system|File-system]]
+* [[Git]]
+* [[Grep]]
+* [[GraphicsMagick]]
+* [[htaccess]]
+* [[Install NPM, NVM and Gulp]]
+* [[Local server]]
+* [[Node and NPM]]
+* [[PDF]]
+* [[Rsync]]
+* [[SCP]]
+* [[SSH]]
+* [[SSHFS]] - Server mounting via SSH
+* [[Vagrant]]
+* [[WGET]]
+
+### TYPO3
+* [[Flexform example code|Flexform]]
+* [[Fluid examples]]
+* [[TYPO3]]
+* [[TYPO3 Extensions]]
+
+### Websites
+* [[Agencies]]
+* [[Reference websites]]
+
+### WordPress
+* [[WordPress]]
