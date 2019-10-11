@@ -71,8 +71,6 @@ componentDidUpdate(prevProps){
 }
 ```
 
-
-
 ### Core
 
 * https://gist.github.com/markhowellsmead/37804b1c67cd727c8413a9aa3adc053f
@@ -124,3 +122,14 @@ componentDidUpdate(prevProps){
 ## Widgets
 
 * [Block to insert Widget Area](https://github.com/humanmade/gutenberg-widgets)
+
+## HTML filter rendered block
+```php
+add_filter('render_block', function ($block_content, $block) {
+	// Target core/* and core-embed/* blocks.
+	if (preg_match('~^core/|core-embed/~', $block['blockName'])) {
+		$block_content = sprintf('<div class="some__class">%s</div>', $block_content);
+	}
+	return $block_content;
+}, PHP_INT_MAX - 1, 2);
+```
