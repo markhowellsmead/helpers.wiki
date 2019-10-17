@@ -2,7 +2,7 @@
 
 * Check the paths using `which wp` ([[CLI|WP-CLI]]) and `which php`.
 * Deactivate the [[WordPress]] cron call which is otherwise called on every page run by adding `define('DISABLE_WP_CRON', true);` to wp-config.php.
-* Edit or create the cronjobs via ssh using `crontab -e`. (See what's already active using `crontab -l`.)
+* Edit the cronjobs via ssh using `crontab -e`. (List what's already active using `crontab -l`.)
 
 ```bash
 MAILTO="email@example.org"
