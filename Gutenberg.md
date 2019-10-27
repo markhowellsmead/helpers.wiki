@@ -112,6 +112,10 @@ componentDidUpdate(prevProps){
 
 ## Translation
 
+_27.10.2019_: JavaScript translations appear to be read in from enqueued scripts, not from source JSX files. Because the built scripts are JS and minified by Webpack, the regular `__` and `_x` function names are replaced.
+
+For this reason, it is easier to use POEdit to create the POT and PO files. Using `make-json` (see below) will then work as expected.
+
 * [Core ref.](https://developer.wordpress.org/block-editor/developers/internationalization/)
 * Make sure `wp-i18n` is a dependency of your Gutenberg script.
 * Call `wp_set_script_translations` on the `init` hook. (This is already in the forked Hello Roots Theme.)
