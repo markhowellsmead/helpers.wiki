@@ -112,6 +112,21 @@ componentDidUpdate(prevProps){
 
 ## Translation
 
+* [Core ref.](https://developer.wordpress.org/block-editor/developers/internationalization/)
+* Make sure `wp-i18n` is a dependency of your Gutenberg script.
+* Call `wp_set_script_translations` on the `init` hook. (This is already in the forked Hello Roots Theme.)
+* Make a new POT file using `wp i18n make-pot . languages/sht.pot` in the Theme directory.
+* Make a new PO file using `cp sht.pot sht-fr_FR.po`.
+* Call `wp i18n make-json --no-purge` in the _languages_ folder to parse all PO files.
+
+### Error with `wp i18n make-pot`
+
+_ "Uncaught Error: Maximum function nesting level of '256' reached, aborting"_
+
+Solution: If using Local By Flywheel (with xdebug), increase `xdebug.max_nesting_level` to 512 or 1024. Change this in e.g. _conf/php/7.3.2/php.ini_.
+
+### Articles
+
 * [Internationalization in WordPress 5.0](https://pascalbirchler.com/internationalization-in-wordpress-5-0/) (Pascal Birchler)
 
 ## Tutorials
