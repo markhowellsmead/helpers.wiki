@@ -93,6 +93,7 @@ componentDidUpdate(prevProps){
 ### ServerSideRender
 
 * [LazyImage handling backend/frontend](https://gist.github.com/markhowellsmead/588ed9f838a89e75526e45c420055fc8)
+* [LazyImage in Gutenberg (JSX)](https://gitlab.com/magma-branding/sht-magmabranding/blob/master/.build/assets/gutenberg/vendor/LazyImage.jsx#L47)
 
 ## Content
 
