@@ -89,11 +89,11 @@ componentDidUpdate(prevProps){
 
 * [BackgroundImageElement](https://gist.github.com/markhowellsmead/55a6eb51d645d2164e8f2212e6d3866c)
 * [MediaUpload Component](https://gist.github.com/markhowellsmead/599688972d4bcd9cfd7ba35744d717b1)
+* [LazyImage Component](https://gitlab.com/magma-branding/sht-magmabranding/blob/master/.build/assets/gutenberg/vendor/LazyImage.jsx#L47)
 
 ### ServerSideRender
 
 * [LazyImage handling backend/frontend](https://gist.github.com/markhowellsmead/588ed9f838a89e75526e45c420055fc8)
-* [LazyImage in Gutenberg (JSX)](https://gitlab.com/magma-branding/sht-magmabranding/blob/master/.build/assets/gutenberg/vendor/LazyImage.jsx#L47)
 
 ## Content
 
