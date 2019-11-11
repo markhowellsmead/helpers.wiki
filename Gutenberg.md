@@ -4,6 +4,10 @@
 
 * https://gist.github.com/markhowellsmead/be262723642b7bb57ee09d219fc086ae
 
+### List all currently available blocks
+
+Run `wp.data.select('core/editor').getBlocks()` in the browser console when the editor is open.
+
 ### Alignment
 
 To force a block to only be available with *full* or *wide* alignment…
