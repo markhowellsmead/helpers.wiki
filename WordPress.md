@@ -22,6 +22,7 @@
 * [PHP compatibility](https://php.wpdanger.com/) for Themes and Plugins
 * [[Plugin Builder]]
 * [[Plugins|WordPress Plugins]]
+* [[Post Thumbnail|WordPress Post Thumbnail]]
 * [[Privacy|WordPress Privacy]]
 * [[Queries|WordPress query]]
 * [[RequireJS|WordPress-RequireJS]]
