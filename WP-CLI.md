@@ -44,6 +44,10 @@ Convert a single domain in a Multisite installation to run using SSL:
 
     wp search-replace http://example.org https://example.dev --network
 
+## Batch delete posts
+
+    wp post delete --force $(wp post list --post_type=product --format=ids)
+
 ## Delete all generated thumbnail files
 
 This isn't WP CLI. **Backup your uploads folder first** and only use if you know what you're doing! Run this in your *uploads* folder.
