@@ -24,6 +24,7 @@
 * [[Forms]]
 * [[Foundation]]
 * [[Gulp]]
+* [[IE11]]
 * [[Lazyload]]
 * [[Lightbox]]
 * [[object-fit]]
