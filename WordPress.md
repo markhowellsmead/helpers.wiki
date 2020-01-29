@@ -2,6 +2,7 @@
 * [[Admin Bar|WordPress Admin Bar]]
 * [[Advanced Custom Fields|WordPress - Advanced Custom Fields]]
 * [Backbone Client](https://developer.wordpress.org/rest-api/using-the-rest-api/backbone-javascript-client/) (JavaScript for working with the REST API)
+* [[Backup with CLI]]
 * [Components](https://github.com/markhowellsmead/helpers/tree/master/wordpress/Components)
 * [Components (Twig/Timber)](https://github.com/markhowellsmead/helpers/tree/master/wordpress/Timber/views/partials/components)
 * [[Composer|WordPress-Composer]]
