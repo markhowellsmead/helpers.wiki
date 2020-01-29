@@ -1,0 +1,1 @@
+    now=$(date +"%Y-%m-%d") && /home/USER/bin/wp db export - | gzip > "/home/USER/public_html/DOMAIN/wp-content/backups/backup-DOMAIN-$now.sql.gz" && rsync -avz -e "ssh -i KEY_PATH" /home/USER/public_html/DOMAIN/wp-content/backups/ SSHUSER@BACKUPSERVER:/DEST_FOLDER/ && rm /home/USER/public_html/DOMAIN/wp-content/backups/*
