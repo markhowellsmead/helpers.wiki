@@ -1,6 +1,6 @@
 ## Database
 
-Create database_backup.sh and save it to the webroot of the project.
+Create _database_backup.sh_ and save it to the webroot of the project.
 
     #!/bin/sh
     
@@ -12,7 +12,7 @@ Add a call to this file as the crontab. This example runs every day at 2 a.m.
 
 ## Files
 
-Create files_backup.sh and save it to the webroot of the project.
+Create _files_backup.sh_ and save it to the webroot of the project.
 
     rsync -avz -e "ssh -i /home/USER/.ssh/id_rsa" /home/USER/public_html/DOMAIN/wp-content/ REMOTEUSER@REMOTEHOST:/FOLDER/ --exclude='.git' --exclude='node_modules'  --exclude='backupbuddy_backups'
 
