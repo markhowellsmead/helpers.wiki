@@ -4,4 +4,4 @@ Create backup.sh and save it to the webroot of the project.
 
 Add a call to this file as the crontab. This example runs every day at 2 a.m.
 
-    * 2 * * * sh /home/flugbasi/public_html/flugbasis.ch/backup.sh
+    * 2 * * * sh /home/USER/public_html/DOMAIN/backup.sh
