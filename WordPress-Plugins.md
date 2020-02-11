@@ -10,4 +10,4 @@
 
 ## Translation
 
-* [Say What](https://wordpress.org/plugins/say-what/) - customize output of gettext function. E.g. `Reset Password` => `Passwort speichern` instead of `Passwort zurücksetzen`. (Alternative via own programming: `gettext` or `gettext_with_context` hooks.
+* [Say What](https://wordpress.org/plugins/say-what/) - customize output of gettext function. E.g. `Reset Password` => `Passwort speichern` instead of `Passwort zurücksetzen`. (Alternative via own programming: `gettext` or `gettext_with_context` hooks.)
