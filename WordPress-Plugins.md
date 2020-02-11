@@ -7,3 +7,7 @@
 
 * [Custom Upload Dir](https://wordpress.org/plugins/custom-upload-dir/)
 * [Real Media Library](https://matthias-web.com/wordpress/real-media-library/)
+
+## Translation
+
+* [Say What](https://wordpress.org/plugins/say-what/) - customize output of gettext function. E.g. `Reset Password` => `Passwort speichern` instead of `Passwort zurücksetzen`. (Alternative via own programming: `gettext` or `gettext_with_context` hooks.
