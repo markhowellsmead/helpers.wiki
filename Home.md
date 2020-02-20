@@ -33,7 +33,7 @@
 * [Promises in IE11](https://www.npmjs.com/package/promise-polyfill)
 * [[PWA]]
 * [[SCSS]]
-* [Snackbars](https://github.com/markhowellsmead/helpers/tree/master/javascript/Snackbar)
+* [Snackbars](https://github.com/polonel/SnackBar)
 * [[Swiper]] / Carousel / Slider
 * [[Tooltips]]
 * [[Twig]]
