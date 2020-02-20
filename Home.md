@@ -32,6 +32,7 @@
 * [[Navigation]]
 * [[PWA]]
 * [[SCSS]]
+* [[Snackbars]]
 * [[Swiper]] / Carousel / Slider
 * [[Tooltips]]
 * [[Twig]]
