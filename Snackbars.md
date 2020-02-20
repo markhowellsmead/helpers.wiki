@@ -4,7 +4,7 @@ There is no fixed element in the HTML structure of the page until JavaScript cre
 
 ## Implementation
 
-This description relates to the implementation of a snackbar script to the Hello Roots WordPress Theme, which my colleagues and I co-develop for our projects at our WordPress agency Say Hello.
+This description relates to the implementation of a snackbar script to the [Hello Roots WordPress Theme](https://github.com/sayhellogmbh/hello-roots), which my colleagues and I co-develop for our projects at our WordPress agency [Say Hello](https://sayhello.ch/).
 
 The example code handles the integration of Snackbar messaging to a "favourite" function, which is provided by a separate plugin.
 
