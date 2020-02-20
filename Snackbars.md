@@ -1,4 +1,4 @@
-*Snackbars* are little confirmation messages which appear as e.g. confirmation or warning messages. They are created, shown, hidden and destroyed by JavaScript.
+*Snackbars* are little confirmation messages which appear as e.g. confirmation or warning messages. They are created, shown, hidden and destroyed by JavaScript. An example is on the nzz.ch website, which appears when you click on the “Merken” button on an [individual article](https://www.nzz.ch/wirtschaft/ralph-hamers-der-transformator-mit-flecken-auf-der-weissen-weste-ld.1541657).
 
 There is no fixed element in the HTML structure of the page until JavaScript creates it.
 
