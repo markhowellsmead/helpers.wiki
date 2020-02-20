@@ -8,6 +8,17 @@ This description relates to the implementation of a snackbar script to the [Hell
 
 The example code handles the integration of Snackbar messaging to a "favourite" function, which is provided by a separate plugin.
 
-* Add the [sht_snackbar.js](https://github.com/markhowellsmead/helpers/blob/master/javascript/Snackbar/sht_snackbar.js) file to the JavaScript structure. This provides the basic functionality and event listeners.
+* Add the [sht_snackbar.js](https://github.com/markhowellsmead/helpers/blob/master/javascript/Snackbar/sht_snackbar.js) file to the JavaScript structure. This provides the basic functionality and event listeners. It is “vanilla” Javascript - not based on any framework - and is tested back to IE11.
 * Ensure that the configuration file *assets/settings.json* contains millisecond definitions for `snackbar_transition` (e.g. 500) and `snackbar_wait` (e.g. 5000).
 * Add the necessary translations/strings using the `wp_enqueue_script` hook. An example of this is in this [Snackbar.php](https://github.com/markhowellsmead/helpers/blob/master/javascript/Snackbar/Snackbar.php) file.
+
+### Triggering a snackbar
+
+You trigger a snackbar event (e.g. show or hide) using Custom JavaScript Events. The optional `detail` parameter `overwrite` allows you to specify whether or not the existing snackbars should be removed before the new one is added.
+
+    window.dispatchEvent(new CustomEvent('sht_snackbar/show', {
+        detail: {
+            html: 'Hello world',
+            overwrite: true
+        }
+    }));
