@@ -36,6 +36,24 @@ edit: class extends Component {
 …
 ```
 
+#### Custom alignments
+```jsx
+wp.hooks.addFilter(
+    'blocks.registerBlockType',
+    'my-theme/namespace',
+    function( settings, name ) {
+        if ( name === 'core/paragraph' ) {
+            return lodash.assign( {}, settings, {
+                supports: lodash.assign( {}, settings.supports, {
+                    align: ['medium','wide','full'],
+                } ),
+            } );
+        }
+        return settings;
+    }
+);
+```
+
 ### Attributes
 
 #### onChange
