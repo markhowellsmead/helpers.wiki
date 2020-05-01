@@ -134,6 +134,10 @@ componentDidUpdate(prevProps){
 * [Post List Block](https://github.com/bigbite/gutenberg-postlist-demo)
 * [How to make an editable WordPress Gutenberg block with Inspector Controls on the sidebar](https://medium.com/@eudestwt/how-to-make-an-editable-wordpress-gutenberg-block-with-inspector-controls-on-the-sidebar-8779f4eddf8e) (May 2018)
 
+## Patterns
+
+Patterns are groups of Blocks, which can be inserted by an author in one action (e.g. clicking on a button or preview image). [[Gutenberg Patterns]]
+
 ## Templates
 
 * [Register a Gutenberg Template](https://wordpress.org/gutenberg/handbook/designers-developers/developers/block-api/block-templates/), which contains a pre-defined set of other Blocks. e.g. if the user often creates the same content for a specific type of Post.
