@@ -6,7 +6,7 @@ The quickest way to try this out is to copy and paste the following examples int
 
 ### Insert Blocks created on-the-fly
 
-You have to create the block objects individually for each Block. If you don't, and insert e.g. `paragraphBlock` in the following example more than once, then you'll create a problem. This is because each Block object has the same `clientID` and so the Editor will see multiple instances of the same Block.
+You have to create a separate Block object for each Block. If you don't, and insert e.g. `paragraphBlock` in the following example more than once, then you'll create a problem. This is because each Block object has the same `clientID` and so the Editor will see multiple instances of the same Block.
 
 ```javascript
 let headingBlock = wp.blocks.createBlock('core/heading', {level:1,content: 'Lorem Ipsum',align:'center'});
