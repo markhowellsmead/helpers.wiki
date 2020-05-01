@@ -13,6 +13,7 @@
 * [[Error handling|WordPress error handling]]
 * [[Gravity Forms]]
 * [[Gutenberg]]
+* [[Gutenberg Patterns]]
 * [[loadCSS]]
 * [[Login form|WordPress login form]]
 * [[Model (PHP)|WordPress Model class methods]]
