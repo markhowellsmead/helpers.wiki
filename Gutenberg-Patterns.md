@@ -1,5 +1,7 @@
 In [[WordPress]], [[Gutenberg]] Patterns are pre-defined collections of Blocks which can be inserted into the Block Editor using a single action by an author. For example, clicking a button or preview image.
 
+The quickest way to try this out is to copy and paste the following examples into the browser's JavaScript console when the Block Editor is open.
+
 ## Example code
 
 ### Insert Blocks created on-the-fly
