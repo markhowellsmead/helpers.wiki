@@ -4,6 +4,10 @@
 
 * https://gist.github.com/markhowellsmead/be262723642b7bb57ee09d219fc086ae
 
+## List all available blocks
+
+Run `wp.blocks.getBlockTypes().forEach(function (data) {console.log(data.name);});` in the browser console when the editor is open.
+
 ### List all blocks in the current page
 
 Run `wp.data.select('core/editor').getBlocks()` in the browser console when the editor is open.
