@@ -4,7 +4,7 @@
 
 * https://gist.github.com/markhowellsmead/be262723642b7bb57ee09d219fc086ae
 
-### List all currently available blocks
+### List all blocks in the current page
 
 Run `wp.data.select('core/editor').getBlocks()` in the browser console when the editor is open.
 
