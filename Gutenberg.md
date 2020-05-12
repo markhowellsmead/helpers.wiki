@@ -60,6 +60,14 @@ wp.hooks.addFilter(
 
 ### Attributes
 
+#### InnerBlock attributes
+
+Get all attributes of the specified `innerBlocks` object.
+
+```jsx
+wp.data.select('core/block-editor').getBlock('87711d0c-b1f5-4609-bbb0-f3a78b275620').innerBlocks
+```
+
 #### onChange
 
 ##### Update title when alignment changes
