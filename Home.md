@@ -1,7 +1,3 @@
-### Coding Standards
-
-* [[WordPress Coding Standards|Coding-Standards]]
-
 ### Data
 
 * [Swiss public transport API](http://transport.opendata.ch/)
@@ -11,6 +7,7 @@
 * [Local by Flywheel](https://local.getflywheel.com/)
 * [[Sublime Text]]
 * [[Regex]]
+* [[WordPress Coding Standards|Coding-Standards]]
 * [[WordPress VVV]]
 
 ### Front end
