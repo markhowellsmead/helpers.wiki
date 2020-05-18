@@ -1,6 +1,6 @@
 ### Coding Standards
 
-* [[WordPress Coding Standards]]
+* [[WordPress Coding Standards|Coding-Standards]]
 
 ### Data
 
