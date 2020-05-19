@@ -135,6 +135,7 @@ componentDidUpdate(prevProps){
 
 ## Editor
 
+* [Add post type and post slug class name in Editor](https://gist.github.com/markhowellsmead/e8f24623bfe6592469e982aed7ac6594) (for custom editor styling by post type and/or slug)
 * [Customize Block Styles](https://www.billerickson.net/block-styles-in-gutenberg/)
 * [Enqueue Block Editor Assets (Plugin)](https://gist.github.com/markhowellsmead/9493ce3f55b5f38c7269ec6cae2f823b)
 * [Implement Block Styles](https://code.tutsplus.com/tutorials/implementing-block-style-variations-in-gutenberg-part-1--cms-32243)
