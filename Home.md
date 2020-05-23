@@ -18,6 +18,7 @@
 * [Components](https://github.com/markhowellsmead/helpers/tree/master/layouts/components)
 * [[CSS]]
 * [[Design]]
+* [[Fonts]]
 * [[Forms]]
 * [[Foundation]]
 * [[Gulp]]
