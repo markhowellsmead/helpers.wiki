@@ -53,3 +53,31 @@ Convert a single domain in a Multisite installation to run using SSL:
 This isn't WP CLI. **Backup your uploads folder first** and only use if you know what you're doing! Run this in your *uploads* folder.
 
     find . -regextype posix-extended -regex ".*-[[:digit:]]{2,4}x[[:digit:]]{2,4}(@2x)?.(jpg|jpeg|png|eps|gif)" -type f -exec rm {}  \;
+
+## Migrate single site out of a Multisite
+
+Using the [MU-Migration](https://github.com/10up/MU-Migration/) package for WP CLI, by 10up.
+
+Install the package. Using Local by Flywheel, you need to force a higher php.ini value.
+
+````bash
+php -d memory_limit=512M "$(which wp)" package install 10up/mu-migration --allow-root
+````
+
+Use the package in the multisite installation.
+
+````bash
+wp mu-migration export all subsite.zip --blog_id=3 --uploads --plugins --themes
+````
+
+Download the ZIP and import it to the new single-site installation.
+
+````bash
+wp mu-migration import all subsite.zip --new_url=newdomain.hello
+````
+
+Run a `search-replace` on the new database to be sure.
+
+````bash
+wp search-replace olddomain.ch newdomain.hello
+````
