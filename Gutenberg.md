@@ -60,7 +60,13 @@ wp.hooks.addFilter(
 
 ### Attributes
 
-#### InnerBlock attributes
+#### InnerBlocks
+
+##### Copy manually-built group
+
+* https://gutenberghub.com/copy-block-template-code/
+
+##### Attributes
 
 Get all attributes of the specified `innerBlocks` object.
 
