@@ -38,6 +38,7 @@
 * [[TinyMCE for WordPress]]
 * [[Twig|Twig for WordPress]]
 * [[Widgets]]
+* [[Updaters]]
 * [[Woocommerce]]
 * [[WordPress email hooks]]
 * [[WordPress JavaScript Hooks]]
