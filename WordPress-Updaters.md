@@ -1,12 +1,14 @@
 ## GitHub Updater
 
-(Supports Bitbucket too.)
+(Supports Bitbucket too.) Use an app password, not the global account password.
 
 https://github.com/afragen/github-updater/
 
 `wp plugin install --activate https://github.com/afragen/github-updater/archive/master.zip`
 
-* Create app password
+### Plugin
+
+* Add to Plugin header comment: `BitBucket Plugin URI: https://bitbucket.org/NAMESPACE/PLUGIN/`
 
 ### Theme
 
