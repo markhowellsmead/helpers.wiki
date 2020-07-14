@@ -8,6 +8,10 @@
 
 Run `wp.blocks.getBlockTypes().forEach(function (data) {console.log(data.name);});` in the browser console when the editor is open.
 
+## Monitor changes to categories
+
+[[Gutenberg-Taxonomies|Gutenberg taxonomies]]
+
 ### List all blocks in the current page
 
 Run `wp.data.select('core/editor').getBlocks()` in the browser console when the editor is open.
