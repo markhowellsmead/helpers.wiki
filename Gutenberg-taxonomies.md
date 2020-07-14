@@ -9,7 +9,8 @@ In order to reload the preview of the block in the editor, we need to trigger
 a refresh of the block when the user clicks a category on/off, but hasn't 
 yet saved the post. Do this by using a Higher Order Component (HOC) wrapped 
 around the `Edit` class, which automatically reacts when a category provided by 
-`wp.data.select( 'core/editor' ).getEditedPostAttribute( 'categories' )` changes.
+`wp.data.select( 'core/editor' ).getEditedPostAttribute( 'categories' )` changes. 
+(This occurs immediately when the user clicks a category checkbox.)
 
 * [Example code](https://github.com/markhowellsmead/helpers/blob/master/wordpress/Gutenberg/HOC/monitor-categories.jsx)
 
