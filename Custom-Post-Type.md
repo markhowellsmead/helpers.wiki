@@ -16,24 +16,6 @@ add_filter('register_post_type_args', function ($args, $post_type) {
 ### Labels
 
 ```php
-## Capabilities
-
-### Disallow “view” and archive links
-
-Typical use: on a Custom Post Type which has been registered by a Plugin, the Plugin allows a single view, but you don't want a single view with your Theme. This will remove “view” / “preview” links in WordPress admin, amongst other things.
-
-```
-add_filter('register_post_type_args', function ($args, $post_type) {
-    if ($post_type == 'my_custom_post_type') {
-	    $args['publicly_queryable'] = false;
-    }
-    return $args;
-}, 10, 2);
-```
-
-### Labels
-
-```php
 'labels' => [
     'name' => _x('Beiträge', 'General name for the post type, usually plural. The same and overridden by $post_type_object->label.', 'sha'),
     'singular_name' => _x('Beitrag', 'Name for one object of this post type.', 'sha'),
@@ -66,5 +48,4 @@ add_filter('register_post_type_args', function ($args, $post_type) {
     'item_scheduled' => _x('Beitrag terminiert.', 'Label used when an item is scheduled for publishing.', 'sha'),
     'item_updated' => _x('Beitrag aktualisiert.', 'Label used when an item is updated.', 'sha'),
 ]
-```
 ```
