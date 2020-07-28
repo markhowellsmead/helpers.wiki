@@ -20,6 +20,17 @@ add_filter('product_type_selector', function($product_types) {
 * [Multi currency](https://woocommerce.com/products/multi-currency/)
 * [Woocommerce PDF Invoices and Packing Slips](https://wordpress.org/plugins/woocommerce-pdf-invoices-packing-slips/)
 
+### Rounding to the nearest 5 Rp. (Switzerland)
+
+```php
+add_filter('woocommerce_calculated_total', [$this, 'roundPriceForSwitzerland'], 10, 1);
+public function roundPriceForSwitzerland($price)
+{
+	// Rounds total to closest 5 Rp.
+	return round(($price + 0.000001) * 20) / 20;
+}
+```
+
 ### Snippets
 
 #### Woocommerce PDF Invoices and Packing Slips
