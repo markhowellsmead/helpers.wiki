@@ -1,0 +1,64 @@
+## Text
+```php
+[
+	'key' => 'sht_text_field',
+	'label' => _x('Text field', 'ACF field label', 'sha'),
+	'name' => 'sht_text_field',
+	'type' => 'text',
+	'instructions' => _x('Instructions', 'ACF field label', 'sha'),
+	'required' => 1,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'default_value' => '',
+],
+```
+
+## Textarea
+```php
+[
+	'key' => 'sht_textarea',
+	'label' => _x('Textarea', 'ACF field label', 'sha'),
+	'name' => 'sht_textarea',
+	'type' => 'textarea',
+	'instructions' => _x('Instructions', 'ACF field label', 'sha'),
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'default_value' => '',
+	'placeholder' => '',
+	'maxlength' => '',
+	'rows' => '',
+	'new_lines' => '',
+],
+```
+
+## True/false
+```php
+[
+	'key' => 'sht_yes_or_no',
+	'label' => _x('Ja oder nein', 'ACF field label', 'sha'),
+	'name' => 'sht_yes_or_no',
+	'type' => 'true_false',
+	'instructions' => _x('', 'ACF field label', 'sha'),
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'message' => '',
+	'default_value' => 1,
+	'ui' => 1,
+	'ui_on_text' => _x('Ja', 'ACF field label', 'sha'),
+	'ui_off_text' => _x('Nein', 'ACF field label', 'sha'),
+],
+```
