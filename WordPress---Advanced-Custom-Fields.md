@@ -2,6 +2,10 @@
 
 By using the plugin's import and export functions, you can easily create reusable configuration files in JSON format, which can defined once and then copied between projects.
 
+## Field types for PHP
+
+* [[Advanced Custom Fields - PHP field types]]
+
 ## Clone
 In a simple installation, individual fields can be added to a specific page or post type. However, if all of the fields are defined in a single configuration (“[field group](https://www.advancedcustomfields.com/resources/creating-a-field-group/)”), it can be difficult to reuse a particular set of fields in a different project. This reuse makes sense if the configuration is particularly complex.
 
