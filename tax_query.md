@@ -11,9 +11,8 @@ $sht_teammemberstory_tax = 6; // Term ID
 	[
 		'taxonomy' => 'sht_story_type',
 		'field' => 'term_id',
-		'terms' => [$sht_teammemberstory_tax],
-		'operator' => 'IN',
-		]
+		'terms' => $sht_teammemberstory_tax,
+		'operator' => '=', // optional if 'equals'
 	]
 ],
 ```
