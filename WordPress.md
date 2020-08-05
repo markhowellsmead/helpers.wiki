@@ -35,6 +35,7 @@
 * [[REST API - using PHP|WordPress REST API with PHP]]
 * [[Snippets|WordPress Snippets]]
 * [[SVN|WordPress Subversion repository]]
+* [[tax_query]] examples
 * [[Templating|WordPress Templating]]
 * [[Test data|WordPress test data]]
 * [[TinyMCE for WordPress]]
