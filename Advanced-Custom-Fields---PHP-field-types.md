@@ -1,5 +1,25 @@
 Copy + paste for `acf_add_local_field_group`.
 
+## Message
+```php
+[
+	'key' => 'sht_message',
+	'label' => _x('Beschriftung', 'ACF field label', 'sha'),
+	'name' => 'sht_message',
+	'type' => 'message',
+	'instructions' => '',
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'message' => _x('Nachrichtentext', 'ACF message field content', 'sha'),
+	'new_lines' => 'wpautop',
+	'esc_html' => 0,
+],
+```
 ## Related post
 ```php
 [
