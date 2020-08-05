@@ -1,3 +1,7 @@
+See also [[meta_query]].
+
+Make sure that the array is two levels deep.
+
 ## Get posts by custom taxonomy term
 ```php
 
