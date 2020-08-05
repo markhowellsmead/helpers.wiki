@@ -1,5 +1,31 @@
 Copy + paste for `acf_add_local_field_group`.
 
+## Related post
+```php
+[
+	'key' => 'sht_related_teammember',
+	'label' => _x('Teammitglied auswählen', 'ACF field label', 'sha'),
+	'name' => 'sht_related_teammember',
+	'type' => 'post_object',
+	'instructions' => _x('Instructions', 'ACF field label', 'sha'),
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'post_type' => [
+		0 => 'sht_teammember',
+	],
+	'taxonomy' => '',
+	'allow_null' => 0,
+	'multiple' => 0,
+	'return_format' => 'object',
+	'ui' => 1,
+],
+```
+
 ## Text
 ```php
 [
