@@ -1,4 +1,4 @@
-See also [[meta_query]].
+See also [[meta query]].
 
 Make sure that the array is two levels deep.
 
