@@ -1,4 +1,6 @@
-(Make sure that the array is two levels deep.)
+See also [[tax_query]].
+
+Make sure that the array is two levels deep.
 
 ## Get posts by meta key
 ```php
