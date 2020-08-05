@@ -26,6 +26,32 @@ Copy + paste for `acf_add_local_field_group`.
 ],
 ```
 
+## Taxonomy selector
+```php
+[
+	'key' => 'sht_teammemberstory_tax',
+	'label' => _x('Taxonomie Mitarbeitergeschichte', 'ACF field label', 'sha'),
+	'name' => 'sht_teammemberstory_tax',
+	'type' => 'taxonomy',
+	'instructions' => '',
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'taxonomy' => 'sht_story_type',
+	'field_type' => 'radio',
+	'allow_null' => 0,
+	'add_term' => 0,
+	'save_terms' => 0,
+	'load_terms' => 0,
+	'return_format' => 'id',
+	'multiple' => 0,
+],
+```
+
 ## Text
 ```php
 [
