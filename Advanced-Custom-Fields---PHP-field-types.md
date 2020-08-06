@@ -1,5 +1,27 @@
 Copy + paste for `acf_add_local_field_group`.
 
+## Email
+```php
+[
+	'key' => 'sht_email',
+	'label' => _x('E-Mail-Adresse', 'ACF field label', 'sha'),
+	'name' => 'sht_email',
+	'type' => 'email',
+	'instructions' => _x('Instructions', 'ACF field label', 'sha'),
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'default_value' => '',
+	'placeholder' => '',
+	'prepend' => '',
+	'append' => '',
+],
+```
+
 ## Image
 ```php
 [
@@ -162,5 +184,25 @@ Copy + paste for `acf_add_local_field_group`.
 	'ui' => 1,
 	'ui_on_text' => _x('Ja', 'ACF field label', 'sha'),
 	'ui_off_text' => _x('Nein', 'ACF field label', 'sha'),
+],
+```
+
+## URL/Website
+```php
+[
+	'key' => 'sht_website',
+	'label' => _x('Website', 'ACF field label', 'sha'),
+	'name' => 'sht_website',
+	'type' => 'url',
+	'instructions' => _x('Instructions', 'ACF field label', 'sha'),
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'default_value' => '',
+	'placeholder' => '',
 ],
 ```
