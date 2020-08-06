@@ -50,6 +50,25 @@ Copy + paste for `acf_add_local_field_group`.
 ],
 ```
 
+## Link
+```php
+[
+	'key' => 'sht_cardlink',
+	'label' => _x('Link', 'ACF field label', 'sha'),
+	'name' => 'sht_cardlink',
+	'type' => 'link',
+	'instructions' => _x('Instructions', 'ACF field label', 'sha'),
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'return_format' => 'array',
+],
+```
+
 ## Message
 ```php
 [
