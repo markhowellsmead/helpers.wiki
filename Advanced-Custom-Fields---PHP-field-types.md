@@ -89,6 +89,48 @@ Copy + paste for `acf_add_local_field_group`.
 	'esc_html' => 0,
 ],
 ```
+
+## Repeater
+```php
+```php
+[
+	'key' => 'entries',
+	'label' => _x('Einträge', 'ACF field label', 'sha'),
+	'name' => 'entries',
+	'type' => 'repeater',
+	'instructions' => '',
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'collapsed' => '',
+	'min' => 0,
+	'max' => 0,
+	'layout' => 'table',
+	'button_label' => '',
+	'sub_fields' => [
+		[
+			'key' => 'sht_text_field',
+			'label' => _x('Text field', 'ACF field label', 'sha'),
+			'name' => 'sht_text_field',
+			'type' => 'text',
+			'instructions' => _x('Instructions', 'ACF field label', 'sha'),
+			'required' => 1,
+			'conditional_logic' => 0,
+			'wrapper' => [
+				'width' => '',
+				'class' => '',
+				'id' => '',
+			],
+			'default_value' => '',
+		],
+	],
+],
+```
+
 ## Related post
 ```php
 [
