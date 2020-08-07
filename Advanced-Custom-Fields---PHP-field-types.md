@@ -92,7 +92,6 @@ Copy + paste for `acf_add_local_field_group`.
 
 ## Repeater
 ```php
-```php
 [
 	'key' => 'entries',
 	'label' => _x('Einträge', 'ACF field label', 'sha'),
