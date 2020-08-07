@@ -1,5 +1,24 @@
 Copy + paste for `acf_add_local_field_group`.
 
+## Color
+```php
+[
+	'key' => 'color',
+	'label' => _x('Farbe', 'ACF field label', 'sha'),
+	'name' => 'color',
+	'type' => 'color_picker',
+	'instructions' => _x('Instructions', 'ACF field label', 'sha'),
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'default_value' => '#fff',
+],
+```
+
 ## Email
 ```php
 [
