@@ -11,6 +11,7 @@
 * [[Custom Post Type]]
 * [[CLI|WP CLI]]
 * [[Database|WordPress database manipulation]]
+* [[date_query]] example
 * [[Endpoints|WordPress Endpoints]]
 * [[Error handling|WordPress error handling]]
 * [[Gravity Forms]]
