@@ -41,6 +41,29 @@ Copy + paste for `acf_add_local_field_group`.
 ],
 ```
 
+### File
+```php
+[
+	'key' => 'sht_download',
+	'label' => _x('Download', 'ACF field label', 'sht'),
+	'name' => 'sht_download',
+	'type' => 'file',
+	'instructions' => _x('Instructions', 'ACF field label', 'sht'),
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'return_format' => 'array',
+	'library' => 'all',
+	'min_size' => '',
+	'max_size' => '',
+	'mime_types' => '',
+],
+```
+
 ## Image
 ```php
 [
