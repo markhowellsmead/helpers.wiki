@@ -1,6 +1,6 @@
 ## Event start/end dates
 
-* [Complex start and end date comparison](https://gist.github.com/markhowellsmead/2bb4abdc8b718ee3e20c7cc4cf58be6b) (slow). **Possibly superseded by [[date_query]]**
+* [Complex start and end date comparison](https://gist.github.com/markhowellsmead/2bb4abdc8b718ee3e20c7cc4cf58be6b) (slow). **Possibly superseded by [[date_query]]**.
 
 ## Multiple meta keys
 ```php
