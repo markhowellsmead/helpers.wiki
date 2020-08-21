@@ -1,3 +1,20 @@
+# Field locations
+
+## News archive page
+```php
+'location' => [
+	[
+		[
+			'param' => 'page_type',
+			'operator' => '==',
+			'value' => 'posts_page',
+		],
+	],
+],
+```
+
+# Field Types
+
 Copy + paste for `acf_add_local_field_group`.
 
 ## Color
