@@ -58,7 +58,7 @@ Copy + paste for `acf_add_local_field_group`.
 ],
 ```
 
-### File
+## File
 ```php
 [
 	'key' => 'sht_download',
