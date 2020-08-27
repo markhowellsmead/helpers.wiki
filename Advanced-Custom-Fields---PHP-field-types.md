@@ -81,6 +81,84 @@ Copy + paste for `acf_add_local_field_group`.
 ],
 ```
 
+## Group
+```php
+[
+	'key' => 'sht_group_field',
+	'label' => 'Group',
+	'name' => 'sht_group_field',
+	'type' => 'group',
+	'instructions' => '',
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'layout' => 'block',
+	'sub_fields' => [
+		[
+			'key' => 'sht_group_field_title',
+			'label' => 'Titel',
+			'name' => 'sht_group_field_title',
+			'type' => 'text',
+			'instructions' => '',
+			'required' => 0,
+			'conditional_logic' => 0,
+			'wrapper' => [
+				'width' => '',
+				'class' => '',
+				'id' => '',
+			],
+			'default_value' => '',
+			'placeholder' => '',
+			'prepend' => '',
+			'append' => '',
+			'maxlength' => '',
+		],
+		[
+			'key' => 'sht_group_field_text',
+			'label' => 'Text',
+			'name' => 'sht_group_field_text',
+			'type' => 'text',
+			'instructions' => '',
+			'required' => 0,
+			'conditional_logic' => 0,
+			'wrapper' => [
+				'width' => '',
+				'class' => '',
+				'id' => '',
+			],
+			'default_value' => '',
+			'placeholder' => '',
+			'prepend' => '',
+			'append' => '',
+			'maxlength' => '',
+		],
+		[
+			'key' => 'sht_group_field_price',
+			'label' => 'Preis',
+			'name' => 'sht_group_field_price',
+			'type' => 'text',
+			'instructions' => '',
+			'required' => 0,
+			'conditional_logic' => 0,
+			'wrapper' => [
+				'width' => '',
+				'class' => '',
+				'id' => '',
+			],
+			'default_value' => '',
+			'placeholder' => '',
+			'prepend' => '',
+			'append' => '',
+			'maxlength' => '',
+		],
+	],
+],
+```
+
 ## Image
 ```php
 [
