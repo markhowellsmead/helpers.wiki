@@ -1,3 +1,6 @@
+### WordPress
+* [[WordPress]]
+
 ### Data
 
 * [Swiss public transport API](http://transport.opendata.ch/)
@@ -88,6 +91,3 @@
 ### Websites
 * [[Agencies]]
 * [[Reference websites]]
-
-### WordPress
-* [[WordPress]]
