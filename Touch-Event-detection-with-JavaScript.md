@@ -1,3 +1,9 @@
+## TLDR
+
+`const isTouch = 'ontouchstart' in window || 'onmsgesturechange' in window;`
+
+## Detail
+
 Add the following to the page `head`.
 
 ```html
