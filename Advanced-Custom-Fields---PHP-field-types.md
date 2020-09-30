@@ -423,3 +423,26 @@ Copy + paste for `acf_add_local_field_group`.
 	'placeholder' => '',
 ],
 ```
+
+## WYSIWYG
+```php
+[
+	'key' => 'sht_cookiebanner_text',
+	'label' => _x('Text', 'ACF field label', 'sha'),
+	'name' => 'sht_cookiebanner_text',
+	'type' => 'wysiwyg',
+	'instructions' => '',
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'default_value' => '',
+	'tabs' => 'all',
+	'toolbar' => 'full',
+	'media_upload' => 1,
+	'delay' => 0,
+],
+```
