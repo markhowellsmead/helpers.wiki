@@ -221,3 +221,7 @@ foreach ($order->get_items() as $item_id => $item_data) {
 ## Payment solutions
 
 * http://mamedev.ch/downloads/datatrans-for-woocommerce/ (not yet trialled 27.6.2018)
+
+## Search
+
+* [Relevanssi and Woocoommerce](https://www.relevanssi.com/user-manual/woocommerce/)
