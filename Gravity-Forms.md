@@ -18,10 +18,10 @@ This can cause problems with specificity. It's better to load Gravity Forms CSS 
 
 Or just stop using their CSS altogether.
 
-### Dequeue Gravity Forms CSS
+### Dequeue Gravity Forms CSS for all forms
 
 ```php
-add_action('gform_enqueue_scripts_1', [$this, 'dequeueGravityFormsCSS'], 11);
+add_action('gform_enqueue_scripts', [$this, 'dequeueGravityFormsCSS'], 11);
 ```
 
 with
