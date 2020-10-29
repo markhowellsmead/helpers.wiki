@@ -1,3 +1,7 @@
+## Core developer docs
+
+* https://github.com/WordPress/gutenberg/tree/master/docs/designers-developers/developers
+
 ## Blocks
 
 ## Code examples
