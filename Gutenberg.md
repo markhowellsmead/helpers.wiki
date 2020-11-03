@@ -1,6 +1,16 @@
-## Core developer docs
+## Docs, posts and reference
 
 * https://github.com/WordPress/gutenberg/tree/master/docs/designers-developers/developers
+* [Block Styles in Gutenberg](https://www.billerickson.net/block-styles-in-gutenberg/)
+* [Learning Gutenberg: Setting up a Custom webpack Config](https://css-tricks.com/learning-gutenberg-6-setting-up-a-custom-webpack-config/)
+* [Building a block with Advanced Custom Fields](https://www.billerickson.net/building-gutenberg-block-acf/)
+* [How to extend existing Gutenberg blocks in WordPress](https://www.liip.ch/en/blog/how-to-extend-existing-gutenberg-blocks-in-wordpress)
+* [Managing WordPress Metadata in Gutenberg Using a Sidebar Plugin](https://css-tricks.com/managing-wordpress-metadata-in-gutenberg-using-a-sidebar-plugin/)
+* [WordPress (React) Storybook](https://wp-storybook.netlify.app/)
+* [Stackable live demo](https://demo.wpstackable.com/blog-posts/)
+* [Stackable source code](https://github.com/gambitph/Stackable)
+* [Core Blocks](https://github.com/WordPress/gutenberg/tree/master/packages/block-library/src)
+* [Core playground](https://wordpress.github.io/gutenberg/)
 
 ## Blocks
 
