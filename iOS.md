@@ -17,3 +17,25 @@ Mobile browsers (following iOS Safari) don't think that `100vh` relates to the v
 	}
 }
 ```
+
+### Workaround for dynamically watching Viewport height
+
+```javascript
+
+const setVH = () = {
+    let vh = window.innerHeight * 0.01;
+    document.documentElement.style.setProperty('--vh', `${vh}px`);
+};
+
+setVH();
+
+window.setTimeout(() => setVH, 1000);
+window.addEventListener('resize', setVH);
+```
+
+```css
+.fullheight {
+    height: 100vh; /* Fallback for browsers that do not support Custom Properties */
+    height: calc(var(--vh, 1vh) * 100);
+}
+```
