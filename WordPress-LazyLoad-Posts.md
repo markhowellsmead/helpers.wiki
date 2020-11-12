@@ -130,10 +130,11 @@ class REST
 
 	public function modifyGetPostData(WP_REST_Response $response, WP_Post $post, WP_REST_Request $context)
 	{
-		$response->data['date_legible'] = date(get_option('date_format'), strtotime($response->data['date']));
-		$response->data['date_c'] = date('c', strtotime($response->data['date']));
-
 		if ($post->post_type === 'post') {
+
+			$response->data['date_legible'] = date(get_option('date_format'), strtotime($response->data['date']));
+			$response->data['date_c'] = date('c', strtotime($response->data['date']));
+
 			$response->data['author_text'] = sprintf(
 				_x('By %s %s', 'Single post view author / date', 'sht'),
 				get_the_author_meta('user_nicename', $post->post_author),
@@ -157,4 +158,59 @@ class REST
 		return $response;
 	}
 }
+```
+
+## Template part
+
+This template part is accessed by JavaScript.
+
+```php
+<?php
+
+/**
+ * Template used for inline lazyloader in frontend
+ */
+?>
+
+<li class="c-cardlist__entry">
+
+	{{ thumbnail }}
+
+	<h3 class="c-cardlist__entrytitle"><span class="c-cardlist__entrytitlepre"><?php _ex('News:', 'Card entry title prefix', 'sht');?></span>
+		<a href="{{ permalink }}">{{ title }}</a>
+	</h3>
+
+	{{ excerpt }}
+
+	<time class="c-cardlist__entrydate" datetime="{{ date_c }}">
+		{{ author_text }}
+	</time>
+</li>
+```
+
+Load this at the bottom of the cardlist PHP file, thus.
+
+```php
+<script type="text/template" data-post-template>
+<?php
+	get_template_part('partials/news/card-dynamic');
+?>
+</script>
+```
+
+Modify the `<ul class="c-cardlist__entries">` element, thus.
+
+```php
+<ul class="c-cardlist__entries" data-lazyload-posts data-lazyload-per-page="<?php echo $GLOBALS['wp_query']->query_vars['posts_per_page'];?>" data-lazyload-total-posts="<?php echo $GLOBALS['wp_query']->found_posts;?>">
+```
+
+Add the loader button within the `<div class="c-cardlist__inner">` element.
+
+```php
+<?php
+if ($GLOBALS['wp_query']->found_posts > $GLOBALS['wp_query']->query_vars['posts_per_page']) {?>
+	<div class="c-cardlist__loadmorewrapper" data-load-posts-wrapper>
+		<button class="c-cardlist__loadmore" data-load-posts="<?php echo $posts_per_page;?>"><?php _ex('View more', 'Button text to load more posts', 'sht');?></button>
+	</div>
+<?php }?>
 ```
