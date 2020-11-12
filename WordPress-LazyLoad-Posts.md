@@ -106,3 +106,55 @@ String.prototype.replaceAll = function (search, replacement) {
 
 })(jQuery);
 ```
+
+## PHP: REST API
+
+Extends the REST API response with additional data. This needs to be modified according to the requirements of the template.
+
+```php
+<?php
+
+namespace SayHello\Theme\Package;
+
+use SayHello\Theme\Package\Lazysizes;
+use WP_REST_Response;
+use WP_Post;
+use WP_REST_Request;
+
+class REST
+{
+	public function run()
+	{
+		add_action('rest_prepare_post', [$this, 'modifyGetPostData'], 10, 3);
+	}
+
+	public function modifyGetPostData(WP_REST_Response $response, WP_Post $post, WP_REST_Request $context)
+	{
+		$response->data['date_legible'] = date(get_option('date_format'), strtotime($response->data['date']));
+		$response->data['date_c'] = date('c', strtotime($response->data['date']));
+
+		if ($post->post_type === 'post') {
+			$response->data['author_text'] = sprintf(
+				_x('By %s %s', 'Single post view author / date', 'sht'),
+				get_the_author_meta('user_nicename', $post->post_author),
+				get_the_date('M j Y', $post)
+			);
+
+			$response->data['cardlist_image'] = '';
+			if (!!$response->data['featured_media']) {
+				$response->data['cardlist_image'] = Lazysizes::getLazyImage(
+					$response->data['featured_media'],
+					'thumbnail-retina',
+					'c-cardlist__figure',
+					'c-cardlist__image'
+				);
+			}
+
+			if (!empty($excerpt = $post->post_excerpt)) {
+				$response->data['excerpt']['rendered'] = wp_trim_words($excerpt, 60, '&hellip;&nbsp;<a href="'. esc_url(get_permalink()) . '">'. __('Read more &nbsp;&raquo;', 'sht') . '</a>');
+			}
+		}
+		return $response;
+	}
+}
+```
