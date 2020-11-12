@@ -1,6 +1,21 @@
 This solution uses the REST API to lazy-load posts on demand. The loading in this example takes place when a button is clicked.
 
-## Javascript (jQuery for now)
+## Javascript
+
+Load the script file _/assets/scripts/lazy-load-posts.min.js_ in the frontend if there is an element with the data attribute `data-load-posts`.
+
+```javascript
+(function () {
+	if(document.querySelector('[data-load-posts]').length) {
+		const lazy_script = document.createElement('script');
+		lazy_script.setAttribute('src', shtThemeData.directory_uri + '/assets/scripts/lazy-load-posts.min.js');
+		document.head.appendChild(lazy_script);
+	}
+})();
+```
+
+The content of that file handles the magic.
+
 ```javascript
 String.prototype.replaceAll = function (search, replacement) {
 	var target = this;
@@ -107,9 +122,11 @@ String.prototype.replaceAll = function (search, replacement) {
 })(jQuery);
 ```
 
-## PHP: REST API
+## PHP
 
-Extends the REST API response with additional data. This needs to be modified according to the requirements of the template.
+### Extend the REST API response
+
+This needs to be modified according to the requirements of the template.
 
 ```php
 <?php
@@ -160,9 +177,9 @@ class REST
 }
 ```
 
-## Template part
+### Template part
 
-This template part is accessed by JavaScript.
+The content of the template part _partials/news/card-dynamic.php_ is accessed by JavaScript.
 
 ```php
 <?php
@@ -188,7 +205,7 @@ This template part is accessed by JavaScript.
 </li>
 ```
 
-Load this at the bottom of the cardlist PHP file, thus.
+Load the template part file above at the bottom of the cardlist PHP file, thus.
 
 ```php
 <script type="text/template" data-post-template>
