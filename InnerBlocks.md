@@ -13,6 +13,9 @@ wp.data.select('core/block-editor').getBlock('609441db-ec70-409a-952f-a219ffda7c
 
 ## Example using React
 
+This example contains an H2, a paragraph with bold formatting applied, a regular paragraph 
+and a Buttons Block with one Button.
+
 ````jsx
 <InnerBlocks
 	allowedBlocks={(['core/heading'], ['core/paragraph'], ['core/buttons'])}
