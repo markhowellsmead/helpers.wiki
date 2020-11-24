@@ -17,6 +17,7 @@
 * [[Gravity Forms]]
 * [[Gutenberg]]
 * [[Gutenberg Patterns]]
+* [[InnerBlocks]]
 * [[LazyLoad Posts|WordPress-LazyLoad-Posts]]
 * [[loadCSS]]
 * [[Login form|WordPress login form]]
