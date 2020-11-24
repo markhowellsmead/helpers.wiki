@@ -1,6 +1,17 @@
 `InnerBlocks`refers to a technology used in the [[WordPress]] [[Gutenberg]] (Block) Editor.
 
-## Example of React version
+## Setting attributes in a template
+
+The easiest way to get the settings you need is to add a Block to the editor using the configuration 
+you need; for example `style`or `align`. Then, you can use the following in the browser console to 
+get the `attributes` for that block. (The Block ID is the value of the `data-block`attribute on the 
+Block you've just created editorially. In the example, `609441db-ec70-409a-952f-a219ffda7c19`.)
+
+```jsx
+wp.data.select('core/block-editor').getBlock('609441db-ec70-409a-952f-a219ffda7c19');
+```
+
+## Example using React
 
 ````jsx
 <InnerBlocks
