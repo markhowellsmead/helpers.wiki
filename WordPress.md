@@ -21,6 +21,7 @@
 * [[LazyLoad Posts|WordPress-LazyLoad-Posts]]
 * [[loadCSS]]
 * [[Login form|WordPress login form]]
+* [[Maps|Google Map integrations for WordPress]]
 * [[Model (PHP)|WordPress Model class methods]]
 * [[Lightbox]]
 * [[Maintenance Mode|WordPress Maintenance Mode]]
