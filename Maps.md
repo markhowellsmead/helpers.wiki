@@ -1,8 +1,8 @@
-## Costs
-
-### Hello Roots integration
+## Hello Roots integration
 
 * https://github.com/markhowellsmead/helpers/tree/master/wordpress/maps
+
+## Costs
 
 ### Google Maps
 
