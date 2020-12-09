@@ -16,7 +16,9 @@
 
 ## Code examples
 
-* https://github.com/markhowellsmead/helpers/blob/master/wordpress/Gutenberg/Blocks/
+* [Blocks](https://github.com/markhowellsmead/helpers/blob/master/wordpress/Gutenberg/Blocks/) (mhm)
+* [Blocks by Say Hello](https://github.com/SayHelloGmbH/Gutenberg/tree/master/blocks)
+* [Block Transforms](https://github.com/markhowellsmead/helpers/blob/master/wordpress/Gutenberg/Block%20Transforms/transforms.js)
 
 ### Starting point for development
 
