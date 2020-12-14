@@ -3,6 +3,10 @@
 * [GitHub Updater](https://github.com/afragen/github-updater)
 * [WP Pusher](https://wppusher.com/) (incl. push-to-deploy)
 
+## Dynamic post filter
+
+* [FacetWP](https://facetwp.com/)
+
 ## Media management
 
 * [Custom Upload Dir](https://wordpress.org/plugins/custom-upload-dir/)
