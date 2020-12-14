@@ -11,6 +11,7 @@
 * [Stackable source code](https://github.com/gambitph/Stackable)
 * [Core Blocks](https://github.com/WordPress/gutenberg/tree/master/packages/block-library/src)
 * [Core playground](https://wordpress.github.io/gutenberg/)
+* Add Polylang support to WordPress Customizer](https://gist.github.com/markhowellsmead/7e3c298cfefc2f0572a7f2eb6afb5f43)
 
 ## Blocks
 
