@@ -49,6 +49,10 @@
 
 * [[Count lines of code|Github count lines of code]]
 
+### Illustration
+
+* [[Aligned paths]]
+
 #### JavaScript
 * [[Actions and Filters|WordPress JavaScript Hooks]] (useful for working with Wordpress)
 * [[Detect Touch|Touch-Event detection with JavaScript]]
