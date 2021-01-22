@@ -43,6 +43,7 @@
 * [[Tooltips]]
 * [[Twig]]
 * [[Typography]]
+* [[Upload]]
 * [[YouTube]]
 
 ### Github
