@@ -1,0 +1,1 @@
+* https://uppy.io/examples/dashboard/
