@@ -14,9 +14,9 @@ MAILTO="email@example.org"
 ## wp-config.php
 ````php
 define( 'DISABLE_WP_CRON', true );
-define( 'WP_DEBUG', true );
-define( 'WP_DEBUG_LOG', true );
-define( 'WP_DEBUG_DISPLAY', false );
+// define( 'WP_DEBUG', true ); // only on dev/staging
+// define( 'WP_DEBUG_LOG', true ); // only on dev/staging
+// define( 'WP_DEBUG_DISPLAY', false ); // only on dev/staging
 ````
 
 ## Metanet
