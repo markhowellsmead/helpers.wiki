@@ -34,6 +34,7 @@
 * [[Lightbox]]
 * [[object-fit]]
 * [[Maps]]
+* [[mmenu.js]]
 * [[Navigation]]
 * [Promises in IE11](https://www.npmjs.com/package/promise-polyfill)
 * [[PWA]]
