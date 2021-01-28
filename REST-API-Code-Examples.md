@@ -97,3 +97,34 @@ public function filterWithLocation( $args, $request ) {
 
 * https://permanenttourist.ch/wp-json/wp/v2/search/?search=beatenberg&per_page=100
 * https://permanenttourist.ch/wp-json/wp/v2/search/?search=beatenberg&subtype=photo&per_page=100
+
+## Format data on custom endpoint response
+
+```php
+register_rest_route('sht', '/organizers', array(
+	'methods' => 'GET',
+	'permissions_callback' => function () {
+		return current_user_can('edit_sht_event');
+	},
+	'callback' => function ($request) {
+
+		$users = get_users([
+			'role' => 'submit_sht_event',
+			'orderby' => 'name',
+			'order'   => 'ASC',
+			'number' => -1
+		]);
+
+		$controller = new WP_REST_Users_Controller();
+
+		$users_response = [];
+
+		foreach ($users as $user) {
+			$data    = $controller->prepare_item_for_response($user, $request);
+			$users_response[] = $controller->prepare_response_for_collection($data);
+		}
+
+		return new WP_REST_Response($users_response, 200);
+	},
+));
+```
