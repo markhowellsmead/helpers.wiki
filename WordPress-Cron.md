@@ -9,7 +9,7 @@
 ...which needs to be installed on the server, e.g. in the _~/bin_ directory.
 
 ```bash
-*/5 * * * * ~/bin/wp cron event run --due-now --quiet --path=/WEBROOT
+*/5 * * * * /PATH/TO/wp cron event run --due-now --quiet --path=/WEBROOT
 ```
 
 #### Update plugins via WP CLI
@@ -17,8 +17,8 @@
 Update all plugins at patch version every weekday at 5 a.m., then notify of any available (minor and major) plugin updates ten minutes later.
 
 ```bash
-0 5 * * 1-5 /usr/local/bin/wp plugin update --all --patch --quiet --path=/WEBROOT/
-10 5 * * 1-5 /usr/local/bin/wp plugin update --all --quiet --dry-run --path=/WEBROOT/
+0 5 * * 1-5 /PATH/TO/wp plugin update --all --patch --quiet --path=/WEBROOT/
+10 5 * * 1-5 /PATH/TO/wp plugin update --all --quiet --dry-run --path=/WEBROOT/
 ```
 
 ### Version with wget
