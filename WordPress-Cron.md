@@ -26,8 +26,6 @@ Update all plugins at patch version every weekday at 5 a.m., then notify of any 
 ```bash
 MAILTO="email@example.org"
 */5 * * * * wget https://WEBSITE/wp-cron.php > /dev/null 2>&1
-0 5 * * 1-5 /usr/local/bin/wp plugin update --all --patch --quiet --path=/WEBROOT/
-0 6 * * 1-5 /usr/local/bin/wp plugin update --all --minor --quiet --dry-run --path=/WEBROOT/
 ```
 
 ### Old version
