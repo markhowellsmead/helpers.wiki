@@ -6,9 +6,17 @@
 
 ```bash
 MAILTO="email@example.org"
-*/5 * * * * /usr/bin/php /WEBROOT/wp-cron.php > /dev/null 2>&1
+*/5 * * * * wget https://WEBSITE/wp-cron.php > /dev/null 2>&1
 0 5 * * 1-5 /usr/local/bin/wp plugin update --all --patch --quiet --path=/WEBROOT/
 0 6 * * 1-5 /usr/local/bin/wp plugin update --all --minor --quiet --dry-run --path=/WEBROOT/
+```
+
+### Old version
+
+The following syntax worked with no issues between 2012 and 2021. The `wget`version above is recommended for Cyon servers.
+
+```bash
+*/5 * * * * /usr/bin/php /WEBROOT/wp-cron.php > /dev/null 2>&1
 ```
 
 ## wp-config.php
