@@ -4,6 +4,25 @@
 * Deactivate the [[WordPress]] cron call which is otherwise called on every page run by adding `define('DISABLE_WP_CRON', true);` to wp-config.php.
 * Edit the cronjobs via ssh using `crontab -e`. (List what's already active using `crontab -l`.)
 
+### Version with WP CLI
+
+...which needs to be installed on the server, e.g. in the _~/bin_ directory.
+
+```bash
+*/5 * * * * ~/bin/wp cron event run --due-now --quiet --path=/WEBROOT
+```
+
+#### Update plugins via WP CLI
+
+Update all plugins at patch version every day at 5 a.m., then notify of any minor plugin updates at 6 a.m.
+
+```bash
+0 5 * * 1-5 /usr/local/bin/wp plugin update --all --patch --quiet --path=/WEBROOT/
+0 6 * * 1-5 /usr/local/bin/wp plugin update --all --minor --quiet --dry-run --path=/WEBROOT/
+```
+
+### Version with wget
+
 ```bash
 MAILTO="email@example.org"
 */5 * * * * wget https://WEBSITE/wp-cron.php > /dev/null 2>&1
