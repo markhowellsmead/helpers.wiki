@@ -14,11 +14,12 @@
 
 #### Update plugins via WP CLI
 
-Update all plugins at patch version every day at 5 a.m., then notify of any minor plugin updates at 6 a.m.
+Update all plugins at patch version every weekday at 5 a.m., then notify of any available minor and major plugin updates ten minutes later.
 
 ```bash
 0 5 * * 1-5 /usr/local/bin/wp plugin update --all --patch --quiet --path=/WEBROOT/
-0 6 * * 1-5 /usr/local/bin/wp plugin update --all --minor --quiet --dry-run --path=/WEBROOT/
+10 5 * * 1-5 /usr/local/bin/wp plugin update --all --minor --quiet --dry-run --path=/WEBROOT/
+10 5 * * 1-5 /usr/local/bin/wp plugin update --all --major --quiet --dry-run --path=/WEBROOT/
 ```
 
 ### Version with wget
