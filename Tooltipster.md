@@ -26,13 +26,12 @@ import 'tooltipster';
 
             $('[data-tooltip]')
                 .tooltipster({
-                    theme: 'c-tooltipster--chclub300',
+                    theme: 'c-tooltipster--MYPROJECT',
                     delay: 0,
                     distance: 2,
                     maxWidth: 200,
                     side: 'top',
                     trigger: 'custom',
-                    autoClose: false,
                     triggerOpen: {
                         mouseenter: true,
                         touchstart: true,
