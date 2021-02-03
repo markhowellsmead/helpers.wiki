@@ -65,7 +65,6 @@ import 'tooltipster';
  */
 
 @import 'tooltipster/dist/css/tooltipster.bundle.min';
-@import 'tooltipster/src/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-borderless';
 
 :root {
     --tooltipster-background-color: var(--color-gray-dark);
