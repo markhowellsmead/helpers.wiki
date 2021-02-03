@@ -13,7 +13,8 @@ import 'tooltipster';
 
 (function ($) {
     /**
-     * Tooltips with specific function/appearance for the current project
+     * Tooltips with specific function/appearance
+     * for the myflugbasis screen/s
      * @return {void}
      */
     var doTooltips = function () {
@@ -48,7 +49,6 @@ import 'tooltipster';
     };
     $(document).on('ready.tooltips', doTooltips);
 })(jQuery);
-
 ```
 
 ## SCSS
@@ -77,7 +77,7 @@ import 'tooltipster';
     --tooltipster-box-padding: var(--unit-xxsmall) var(--unit-small) var(--unit-xsmall);
 }
 
-.tooltipster-base.c-tooltipster--chclub300 {
+.tooltipster-base.c-tooltipster--MYPROJECT {
     .tooltipster-box {
         background-color: var(--tooltipster-background-color);
         border-color: var(--tooltipster-border-color);
