@@ -6,6 +6,9 @@
 
 ### Local stats with optional deactivation of cookies/user tracking
 
+If no cookies are set and the stored data is anonymised on the same server, you don't need to use a cookie banner.
+It's recommended to add information about statistic collection on the site's privacy page.
+
 * https://wordpress.org/plugins/matomo/
 * https://wordpress.org/plugins/statify/
 * https://www.kokoanalytics.com/
