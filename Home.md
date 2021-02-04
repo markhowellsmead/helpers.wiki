@@ -7,6 +7,7 @@
 
 ### Data
 
+* [[Statistics]]
 * [Swiss public transport API](http://transport.opendata.ch/)
 * [[Weather]]
 
