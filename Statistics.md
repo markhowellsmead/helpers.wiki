@@ -13,3 +13,8 @@ It's recommended to add information about statistic collection on the site's pri
 * https://wordpress.org/plugins/statify/
 * https://www.kokoanalytics.com/
 * https://wordpress.org/plugins/wp-statistics/
+
+### Matomo
+
+* [Lawful basis for processing personal data under GDPR with Matomo](https://matomo.org/blog/2018/04/lawful-basis-for-processing-personal-data-under-gdpr-with-matomo/)
+* [Tracking consent](https://developer.matomo.org/guides/tracking-consent)
