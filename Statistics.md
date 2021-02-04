@@ -16,5 +16,6 @@ It's recommended to add information about statistic collection on the site's pri
 
 ### Matomo
 
+* [How to not process any personally identifiable information (PII) with Matomo](https://matomo.org/blog/2018/04/how-to-not-process-any-personal-data-with-matomo-and-what-it-means-for-you/)
 * [Lawful basis for processing personal data under GDPR with Matomo](https://matomo.org/blog/2018/04/lawful-basis-for-processing-personal-data-under-gdpr-with-matomo/)
 * [Tracking consent](https://developer.matomo.org/guides/tracking-consent)
