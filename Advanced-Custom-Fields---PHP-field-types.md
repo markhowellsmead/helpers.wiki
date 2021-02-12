@@ -293,6 +293,35 @@ Copy + paste for `acf_add_local_field_group`.
 ],
 ```
 
+## Select
+```php
+[
+	'key' => 'image_size',
+	'label' => _x('Bildgrösse', 'ACF field label', 'sha'),
+	'name' => 'image_size',
+	'type' => 'select',
+	'instructions' => '',
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'choices' => [
+		'small' => 'Klein',
+		'regular' => 'Standard',
+	],
+	'default_value' => 'regular',
+	'allow_null' => 0,
+	'multiple' => 0,
+	'ui' => 0,
+	'return_format' => 'value',
+	'ajax' => 0,
+	'placeholder' => '',
+],
+```
+
 ## Tab
 ```php
 [
