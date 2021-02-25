@@ -113,3 +113,41 @@ public function userEmailExists($valid, $value)
 }
 
 ```
+
+## Dynamically populate fieldgroup select field
+
+```php
+/**
+ * Using the relation field to select ACF field groups only
+ * works when these are created via the ACF editor and therefore
+ * available in the database. This alternative for a 
+ * dynamically-populated select field gets ALL field groups, 
+ * including those registered via PHP.
+ * 
+ * mark@sayhello.ch 25.2.2021
+ *
+ * @param array $field
+ * @return array
+ */
+
+add_filter('acf/load_field/name=sht_selected_fieldgroup', [$this, 'fieldGroupSelect']);
+
+…
+
+public function fieldGroupSelect($field)
+{
+
+	$field['choices'] = [
+		'' => _x('Bitte auswählen', 'Form field placeholder', 'sht'),
+	];
+
+	$field_groups = acf_get_local_field_groups();
+	array_multisort(array_column($field_groups, 'title'), $field_groups);
+
+	foreach ($field_groups as $id => $data) {
+		$field['choices'][$id] = $data['title'];
+	}
+
+	return $field;
+}
+```
