@@ -1,3 +1,7 @@
+# Generator
+
+* [ACF field generator with random IDs](https://mark.sayhello.dev/acf/field-generator.php) (19.3.2021)
+
 # Field locations
 
 ## News archive page
