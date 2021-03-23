@@ -240,7 +240,7 @@ import api from '@wordpress/api';
 
 api.loadPromise.then(() => {
     settings = new api.models.Settings();
-        settings.fetch().then(response => {
+    settings.fetch().then(response => {
         console.log(response);
     });
 });
