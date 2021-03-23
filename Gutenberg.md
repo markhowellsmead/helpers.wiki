@@ -228,3 +228,48 @@ add_filter('render_block', function ($block_content, $block) {
 	return $block_content;
 }, PHP_INT_MAX - 1, 2);
 ```
+
+## Get options and ACF options via REST API in the Editor
+
+To get the WordPress Options from within the Editor (e.g. for use in a Block), use the following.
+
+```javascript
+import api from '@wordpress/api';
+
+…
+
+api.loadPromise.then(() => {
+    settings = new api.models.Settings();
+        settings.fetch().then(response => {
+        console.log(response);
+    });
+});
+```
+
+To add a custom field to the REST response, use the `register_setting` function. The option key 
+is usually e.g. `sht_myfield` but must be prefixed if the field is registered using ACF's 
+`acf_add_local_field_group` function.
+
+```php
+add_action('init', [$this, 'registerPublicOptions']);
+
+public function registerPublicOptions()
+{
+    // Field registered using WP
+    register_setting('options', 'sht_my_acf_field', [
+        'type' => 'string',
+        'sanitize_callback' => 'sanitize_text_field',
+        'show_in_rest' => true,
+        'default' => ''
+    ]);
+
+    // Field registered using ACF
+    register_setting('options', 'options_sht_my_acf_field', [
+        'type' => 'string',
+        'sanitize_callback' => 'sanitize_text_field',
+        'show_in_rest' => true,
+        'default' => ''
+    ]);
+}
+```
+```
