@@ -1,5 +1,7 @@
 ## Loop to get all Posts from the WordPress REST API
 
+Thanks [Nico](https://nico.dev).
+
 ```jsx
 import React, { useEffect, useState } from 'react';
 
