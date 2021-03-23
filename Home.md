@@ -1,5 +1,6 @@
 ### WordPress
 * [[WordPress]]
+* ([[Preact]])
 
 ### Content
 
@@ -37,6 +38,7 @@
 * [[Maps]]
 * [[mmenu.js]]
 * [[Navigation]]
+* [[Preact]]
 * [Promises in IE11](https://www.npmjs.com/package/promise-polyfill)
 * [[PWA]]
 * [[SCSS]]
