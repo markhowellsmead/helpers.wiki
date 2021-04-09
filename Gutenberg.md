@@ -272,4 +272,10 @@ public function registerPublicOptions()
     ]);
 }
 ```
+
+## Disable full screen editing mode
+```javascript
+if (wp.data) {
+	wp.data.select( "core/edit-post" ).isFeatureActive( "fullscreenMode" ) && wp.data.dispatch( "core/edit-post" ).toggleFeature( "fullscreenMode" );
+}
 ```
