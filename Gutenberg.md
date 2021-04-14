@@ -203,7 +203,7 @@ For this reason, it is easier to use POEdit to create the POT and PO files. Usin
 
 _ "Uncaught Error: Maximum function nesting level of '256' reached, aborting"_
 
-Solution: If using Local By Flywheel (with xdebug), increase `xdebug.max_nesting_level` to 512 or 1024. Change this in e.g. _conf/php/7.3.2/php.ini_.
+Solution: If using Local By Flywheel (with xdebug), increase `xdebug.max_nesting_level` to 512 or 1024. Change this in e.g. _conf/php/php.ini.hbs_ and then restart the server.
 
 ### Articles
 
