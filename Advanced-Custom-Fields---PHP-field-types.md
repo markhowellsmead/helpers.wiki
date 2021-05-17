@@ -297,6 +297,33 @@ Copy + paste for `acf_add_local_field_group`.
 ],
 ```
 
+## Radio
+```php
+[
+	'key' => 'field_60a276c125539',
+	'label' => 'Radio-Optionen',
+	'name' => 'sht_radio',
+	'type' => 'radio',
+	'instructions' => '',
+	'required' => 0,
+	'conditional_logic' => 0,
+	'wrapper' => [
+		'width' => '',
+		'class' => '',
+		'id' => '',
+	],
+	'choices' => [
+		1 => 'Eins',
+		2 => 'Zwei',
+	],
+	'allow_null' => 0,
+	'other_choice' => 0,
+	'default_value' => '',
+	'layout' => 'horizontal',
+	'return_format' => 'value',
+],
+```
+
 ## Select
 ```php
 [
