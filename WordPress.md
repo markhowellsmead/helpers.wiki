@@ -38,6 +38,7 @@
 * [[REST API - Code Examples|REST API Code Examples]]
 * [[REST API - Loading data|Loading data via REST API]]
 * [[REST API - using PHP|WordPress REST API with PHP]]
+* [[Shell scripts|WordPress Shell Scripts]]
 * [[Snippets|WordPress Snippets]]
 * [[SVN|WordPress Subversion repository]]
 * [[tax_query]] examples
