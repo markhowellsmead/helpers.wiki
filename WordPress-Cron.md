@@ -6,7 +6,7 @@
 
 ### Version with WP CLI
 
-...which needs to be installed on the server, e.g. in the _~/bin_ directory.
+WP CLI needs to be installed on the server, e.g. in the _~/bin_ directory. (See [these instructions](https://www.cyon.ch/blog/Mit-WP-CLI-WordPress-auf-der-Kommandozeile-verwalten#:~:text=WP%2DCLI%20installieren,-Damit%20WP%2DCLI&text=Damit%20WP%2DCLI%20%C3%BCberall%20in,sie%20gleichzeitig%20in%20wp%20um.) for Cyon.)
 
 ```bash
 */5 * * * * /PATH/TO/wp cron event run --due-now --quiet --path=/WEBROOT
