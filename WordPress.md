@@ -7,6 +7,7 @@
 * [Components](https://github.com/markhowellsmead/helpers/tree/master/wordpress/Components)
 * [Components (Twig/Timber)](https://github.com/markhowellsmead/helpers/tree/master/wordpress/Timber/views/partials/components)
 * [[Composer|WordPress-Composer]]
+* [Core block (server-side) customisation](https://gist.github.com/markhowellsmead/946fba77ec48acdb2ba14b41dd39b98f) (since 5.8)
 * [[Cron|WordPress-Cron]]
 * [[Custom Post Type]]
 * [[CLI|WP CLI]]
