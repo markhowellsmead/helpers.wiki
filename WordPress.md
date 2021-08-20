@@ -45,6 +45,7 @@
 * [[tax_query]] examples
 * [[Templating|WordPress Templating]]
 * [[Test data|WordPress test data]]
+* [[theme.json]]
 * [[TinyMCE for WordPress]]
 * [[Twig|Twig for WordPress]]
 * [[Widgets]]
