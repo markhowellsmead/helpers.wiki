@@ -315,3 +315,44 @@ add_filter('lv_default_error_messages', [$this, 'errorMessages'], 10, 1);
 ## Dynamically fill (or select) value
 
 * https://docs.gravityforms.com/using-dynamic-population/
+
+## Wrap checkbox and radio choice text
+
+```php
+add_filter('gform_field_choices', [$this, 'checkboxChoices'], 10, 2);
+
+…
+
+public function checkboxChoices($choices, $field)
+{
+	if ($field->type !== 'checkbox' && $field->type !== 'radio') {
+		return $choices;
+	}
+
+	libxml_use_internal_errors(true);
+
+	$domDocument = new DOMDocument();
+	$domDocument->loadHTML(mb_convert_encoding($choices, 'HTML-ENTITIES', 'UTF-8'));
+
+	$xpath = new DOMXpath($domDocument);
+
+	foreach ($xpath->query('//label') as $label) {
+
+		$span = $domDocument->createElement('span');
+		$span->setAttribute('class', 'gchoice_text o-formchoice__text');
+
+		foreach ($label->childNodes as $child) {
+			$span->appendChild($child->cloneNode(true));
+		}
+
+		while ($label->hasChildNodes()) {
+			$label->removeChild($label->firstChild);
+		}
+
+		$label->appendChild($span);
+	}
+
+	$body = $domDocument->saveHtml($domDocument->getElementsByTagName('body')->item(0));
+	return str_replace(['<body>', '</body>'], '', $body);
+}
+```
