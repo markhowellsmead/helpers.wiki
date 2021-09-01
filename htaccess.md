@@ -12,14 +12,14 @@ RewriteRule ^(.*)$ https://www.NEWDOMAIN.ch/ [R=301,L]
 ```
 
 ## Force SSL
-```
+```htaccess
 RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 ```
 
 ## Force www
-```
+```htaccess
 RewriteEngine on
 RewriteCond %{HTTP_HOST} ^domain.ch$
 RewriteRule (.*) https://www.domain.com/$1 [L,NC,R=301]
