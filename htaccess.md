@@ -18,6 +18,13 @@ RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 ```
 
+## Force www
+```
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^domain.ch$
+RewriteRule (.*) https://www.domain.com/$1 [L,NC,R=301]
+```
+
 ## Custom expiry length
 @ 13.6.2019 - SH
 
