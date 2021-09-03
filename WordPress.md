@@ -50,6 +50,7 @@
 * [[Twig|Twig for WordPress]]
 * [[Widgets]]
 * [[Updaters|WordPress Updaters]]
+* [Webpack for Plugins](https://github.com/SayHelloGmbH/Gutenberg/tree/master/webpack/plugin)
 * [[Woocommerce]]
 * [[WordPress email hooks]]
 * [[WordPress JavaScript Hooks]]
