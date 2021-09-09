@@ -1,0 +1,50 @@
+## Translating Advanced Custom Fields labels
+
+### Register the strings for WPML String Translation
+
+```php
+add_action('init', [$this, 'registerACFStrings']);
+…
+/**
+ * Register every ACF form field label, message and instructions
+ * so that they can be translated in WPML String Translation.
+ *
+ * @return void
+ */
+public function registerACFStrings()
+{
+	if (!is_admin()) {
+		foreach (acf_get_field_groups() as $group) {
+			$fields = acf_get_fields($group['ID']);
+			if (is_array($fields) && count($fields)) {
+				foreach ($fields as $field) {
+					do_action('wpml_register_single_string', 'ACF Labels', $field['label'], $field['label']);
+					do_action('wpml_register_single_string', 'ACF Messages', $field['message'], $field['message']);
+					do_action('wpml_register_single_string', 'ACF Instructions', $field['instructions'], $field['instructions']);
+				}
+			}
+		}
+	}
+}
+```
+
+### Hook into the field and output the translations
+
+```php
+add_filter('acf/load_field', [$this, 'translateAcfFieldLabel']);
+…
+/**
+ * Hook into ACF field generation and load the translated label,
+ * message and instructions from WPML.
+ *
+ * @param array $field
+ * @return array
+ */
+public function translateAcfFieldLabel(array $field)
+{
+	$field['label'] = apply_filters('wpml_translate_single_string', $field['label'], 'ACF Labels', $field['label']);
+	$field['message'] = apply_filters('wpml_translate_single_string', $field['message'], 'ACF Messages', $field['message']);
+	$field['instructions'] = apply_filters('wpml_translate_single_string', $field['instructions'], 'ACF Instructions', $field['instructions']);
+	return $field;
+}
+```
