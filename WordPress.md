@@ -15,6 +15,7 @@
 * [[date_query]] example
 * [[Endpoints|WordPress Endpoints]]
 * [[Error handling|WordPress error handling]]
+* [[Full-site editing]]
 * [[Gravity Forms]]
 * [[Gutenberg]]
 * [[Gutenberg Patterns]]
