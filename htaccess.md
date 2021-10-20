@@ -1,3 +1,7 @@
+## Redirect by language
+
+* https://gist.github.com/markhowellsmead/0c414cea619727a3618b
+
 ## Meta Refresh
 ```html
 <meta http-equiv="refresh" content="1;url=https://www.OTHERWEBSITE.ch/" />
