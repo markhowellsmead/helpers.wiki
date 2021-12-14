@@ -1,6 +1,6 @@
 ## Using SwiperJS for sliders/carousels
 
-See https://idangero.us/swiper/api/.
+See https://swiperjs.com/swiper-api.
 
 * Add the JavaScript as an NPM dependency, for compilation using Gulp: `npm i swiper@5 -S`. If you don't need to support IE11, then you can use the newest version:  `npm i swiper -S`.
 * Link the library and initialise it in your [JavaScript file](https://github.com/markhowellsmead/helpers/blob/master/wordpress/Timber/views/partials/components/swiperjs/swiper.js).
