@@ -4,7 +4,7 @@ This technique allows you to use CSS3 to display a “burger” icon comprised 
     <a class="is-icon burger"><span>Menu</span></a>
 
 ## SCSS
-The individual attributes are optional. The full mixin is [here](https://github.com/mhmli/helpers/blob/master/scss/_icon_burger.scss).
+The individual attributes are optional. The full mixin is [here](https://github.com/markhowellsmead/helpers/blob/master/scss/_icon_burger.scss).
 
     .is-icon.burger {
         @include css-button-menu(
