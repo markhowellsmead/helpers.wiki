@@ -109,6 +109,8 @@ Thanks https://css-tricks.com/snippets/jquery/smooth-scrolling/
 
 ### Single functions
 
+See https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams for getting/managing URL parameters if no IE11 support is needed.
+
 ```javascript
 function getUrlParameter(sParam) {
     // Thanks http://www.jquerybyexample.net/2012/06/get-url-parameters-using-jquery.html
