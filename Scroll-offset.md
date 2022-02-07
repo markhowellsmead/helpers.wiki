@@ -26,7 +26,8 @@ window.addEventListener('scroll', setAnchorOffset);
 
 ```css
 html {
-    --scroll-padding-top: 0; // Will be overridden by JS
+    /* Will be overridden by JS */
+    --scroll-padding-top: 0;
     scroll-padding-top: var(--scroll-padding-top);
 }
 
