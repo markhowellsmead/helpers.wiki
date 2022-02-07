@@ -41,6 +41,7 @@
 * [[Preact]]
 * [Promises in IE11](https://www.npmjs.com/package/promise-polyfill)
 * [[PWA]]
+* [[Scroll offset]]
 * [[SCSS]]
 * [Snackbars](https://github.com/polonel/SnackBar)
 * [[Swiper]] / Carousel / Slider
