@@ -89,20 +89,20 @@ wp.hooks.addFilter(
 <?php
 
 register_block_type('shb/demo', [
-			'attributes' => [
-				'align' => [
-					'type' => 'string',
-					'enum' => ['wide', 'full'],
-				]
-			],
+    'attributes' => [
+        'align' => [
+            'type' => 'string',
+            'enum' => ['wide', 'full'],
+        ]
+    ],
 
   …
 
-  if (!empty($align = $attributes['align'] ?? '')) {
-					$align = "align{$align}";
-				}
-  
-  <div <?php echo get_block_wrapper_attributes(['class' => $align]); ?>>
+if (!empty($align = $attributes['align'] ?? '')) {
+    $align = "align{$align}";
+    }
+
+<div <?php echo get_block_wrapper_attributes(['class' => $align]); ?>>
 
 …
 ```
