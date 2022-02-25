@@ -83,6 +83,10 @@ wp.hooks.addFilter(
 );
 ```
 
+### Alignment in server-side rendered blocks
+
+* https://gist.github.com/markhowellsmead/cdc85598e67e1330dfe6448cc31dce89
+
 ### Attributes
 
 #### InnerBlocks
