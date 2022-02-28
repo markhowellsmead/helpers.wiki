@@ -1,3 +1,0 @@
-## Folder sizes
-
-`du -h`
