@@ -1,3 +1,7 @@
+## Summarise folder sizes
+
+`du -h`
+
 ## Get recursive list of all files in `$dir`
 * https://gist.github.com/markhowellsmead/09dd2a6441fca49cf40d7b917f88b8c9
 
