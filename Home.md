@@ -80,7 +80,6 @@
 * [[Crontab]]
 * [[Database via SSH tunnel]]
 * [[File-compression]]
-* [[File information]]
 * [[File-permissions]]
 * [[File-system]]
 * [[Git]]
