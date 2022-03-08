@@ -61,6 +61,7 @@
 * [[WordPress reference sites]]
 * [[WordPress REST API reference]]
 * [[WordPress Manuals]]
+* [[WordPress Translation]]
 * [[wp_insert_post]]
 * [[WPML]]
 * [[Yoast]]
