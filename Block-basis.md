@@ -48,9 +48,6 @@ registerBlockType(blockName, {
             </Fragment>
         );
     },
-    save() {
-        return null;
-    },
 });
 
 ```
