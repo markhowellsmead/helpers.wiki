@@ -1,5 +1,7 @@
 * [[Block basis]]
 
+***
+
 * [[Admin|WordPress Admin]]
 * [[Admin Bar|WordPress Admin Bar]]
 * [[Advanced Custom Fields|WordPress - Advanced Custom Fields]]
