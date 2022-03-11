@@ -1,7 +1,7 @@
 ## Blocks
 
 * [[Block basis code examples]]
-* [[Block filters]]
+* [[Block filters|WordPress block filters]]
 * [Core blocks @ Github](https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src)
 * [Core block (server-side) customisation](https://gist.github.com/markhowellsmead/946fba77ec48acdb2ba14b41dd39b98f) (since 5.8)
 * [[InnerBlocks]]
