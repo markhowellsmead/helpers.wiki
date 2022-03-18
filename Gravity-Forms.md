@@ -243,17 +243,29 @@ Extends the list of class names on the overall field container - usually `li.gfi
 ```php
 use DOMDocument;
 
+…
+
 add_filter('gform_field_container', [$this, 'addFieldTypeClass'], 10, 2);
 
-public function addFieldTypeClass($html, $field)
+…
+
+/**
+ * Add a field type class name to every field
+ *
+ * @param string $html
+ * @param mixed $field
+ * @return void
+ */
+public function addFieldTypeClass(string $html, mixed $field)
 {
+
 	libxml_use_internal_errors(true);
 	$document = new DOMDocument();
 	$document->loadHTML(mb_convert_encoding($html, 'HTML-ENTITIES', 'UTF-8'));
 
 	$class = $document->documentElement->childNodes[0]->childNodes[0]->getAttribute('class');
 
-	$document->documentElement->childNodes[0]->childNodes[0]->setAttribute('class', "${class} gfield_container--{$field->type}");
+	$document->documentElement->childNodes[0]->childNodes[0]->setAttribute('class', "{$class} gfield_container--{$field->type}");
 
 	$body = $document->saveHtml($document->getElementsByTagName('body')->item(0));
 	return str_replace(['<body>', '</body>'], '', $body);
