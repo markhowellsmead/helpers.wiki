@@ -241,10 +241,23 @@ add_filter('gform_merge_tag_filter', function ($value, $merge_tag, $modifier, $f
 Extends the list of class names on the overall field container - usually `li.gfield` - with a class name indicating the type of field.
 
 ```php
-add_filter('gform_field_container', function($field_container, $field){
-	$field_container = preg_replace('/class=[\'"]([\sa-zA-Z_?]+)[\'"]/', 'class=\'\1 gfield_is_' .$field->type. '\'', $field_container);
-	return $field_container;
-}, 10, 2);
+use DOMDocument;
+
+add_filter('gform_field_container', [$this, 'addFieldTypeClass'], 10, 2);
+
+public function addFieldTypeClass($html, $field)
+{
+	libxml_use_internal_errors(true);
+	$document = new DOMDocument();
+	$document->loadHTML(mb_convert_encoding($html, 'HTML-ENTITIES', 'UTF-8'));
+
+	$class = $document->documentElement->childNodes[0]->childNodes[0]->getAttribute('class');
+
+	$document->documentElement->childNodes[0]->childNodes[0]->setAttribute('class', "${class} gfield_container--{$field->type}");
+
+	$body = $document->saveHtml($document->getElementsByTagName('body')->item(0));
+	return str_replace(['<body>', '</body>'], '', $body);
+}
 ```
 
 ## Scroll to first error message, with offset
