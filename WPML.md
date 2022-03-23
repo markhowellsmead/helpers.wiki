@@ -3,7 +3,9 @@
 ### Translating strings from the Theme files
 
 - Go to _WPML > Theme and plugins localization_ and scan the theme for strings.
-- Go to _WPML > String translation_ and search for the strings, then translate them
+- Go to _WPML > String translation_ and search for the strings, then translate them.
+
+Current status: 23.3.2022: this doesn't find all strings from the HTML files. See https://wpml.org/forums/topic/unable-to-translate-strings-from-the-full-site-editor/
 
 ### Translating modified templates/template parts
 
