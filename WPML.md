@@ -1,3 +1,16 @@
+## Translating in FSE
+
+### Translating strings from the Theme files
+
+- Go to _WPML > Theme and plugins localization_ and scan the theme for strings.
+- Go to _WPML > String translation_ and search for the strings, then translate them
+
+### Translating modified templates/template parts
+
+If the templates or template parts have been editorially modified in the FSE editor, then they will 
+appear under _WPML > Translations_. Click on _Translate_ or _Edit_ in the right-hand column. This 
+will allow you to translate the strings using the [WPML Advanced Translation Editor](https://wpml.org/documentation/translating-your-contents/advanced-translation-editor/).
+
 ## Translating Advanced Custom Fields labels
 
 ### Register the strings for WPML String Translation
