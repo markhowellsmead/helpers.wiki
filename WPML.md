@@ -1,6 +1,6 @@
 ## Translating in FSE
 
-tldr: translate strings from the theme files using _WPML > String Translation_. Translate modified tenplates/parts in _WPML > Translations_.
+**tldr: translate strings from the theme files using _WPML > String Translation_. Translate modified tenplates/parts in _WPML > Translations_.**
 
 ### Translating strings from the Theme files
 
