@@ -1,5 +1,7 @@
 ## Translating in FSE
 
+tldr: translate strings from the theme files using _WPML > String Translation_. Translate modified tenplates/parts in _WPML > Translations_.
+
 ### Translating strings from the Theme files
 
 - Go to _WPML > Theme and plugins localization_ and scan the theme for strings.
