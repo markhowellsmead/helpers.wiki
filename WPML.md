@@ -15,6 +15,8 @@ If the templates or template parts have been editorially modified in the FSE edi
 appear under _WPML > Translations_. Click on _Translate_ or _Edit_ in the right-hand column. This 
 will allow you to translate the strings using the [WPML Advanced Translation Editor](https://wpml.org/documentation/translating-your-contents/advanced-translation-editor/).
 
+Pending translations also appear under _WPML > Translation Management_. The links to edit templates and template parts are currently **broken** as of 23.3.2022.
+
 ## Translating Advanced Custom Fields labels
 
 ### Register the strings for WPML String Translation
