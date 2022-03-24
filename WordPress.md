@@ -14,6 +14,7 @@
 * [[Advanced Custom Fields - PHP field types]]
 * [Backbone Client](https://developer.wordpress.org/rest-api/using-the-rest-api/backbone-javascript-client/) (JavaScript for working with the REST API)
 * [[Backup with CLI]]
+* [[Block Patterns]]
 * [Components](https://github.com/markhowellsmead/helpers/tree/master/wordpress/Components)
 * [Components (Twig/Timber)](https://github.com/markhowellsmead/helpers/tree/master/wordpress/Timber/views/partials/components)
 * [[Composer|WordPress-Composer]]
