@@ -4,6 +4,8 @@
 
 ### Register the block pattern using PHP.
 
+(_src/Pattern/EventGroup.php_)
+
 ```php
 <?php
 
@@ -43,6 +45,8 @@ class EventGroup
 ```
 
 ### Providing the content for the block pattern
+
+(_partials/patterns/event-group.php_)
 
 ```php
 <!-- wp:group {"backgroundColor":"secondary"} -->
