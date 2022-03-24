@@ -25,6 +25,8 @@ Update all plugins at patch version every weekday at 5 a.m., then notify of any 
 
 Don't forget `--spider -q`, otherwise every call will generate files like _wp-cron.php.[1…]_ on the server.
 
+`> /dev/null 2>&1` stops any emails from being sent.
+
 ```bash
 MAILTO="email@example.org"
 */5 * * * * wget -q --spider https://WEBSITE/wp-cron.php > /dev/null 2>&1
