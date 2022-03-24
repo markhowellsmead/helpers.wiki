@@ -4,7 +4,7 @@
 
 WPML continues to rely on the [`gettext` functions](https://make.wordpress.org/polyglots/handbook/plugin-theme-authors-guide/gettext/) in order to manage translatability. Because the theme templates and template parts are HTML files in full-site-editing, it is **not possible** to use the `gettext` functions directly in these files. WordPress automatically wraps and encodes PHP tags in these templates, so that they are not executed as PHP.
 
-If you need to provide parts of a template containing translatable strings, then you will need to do so by creating [[Block Patterns]]. You can see examples of how this is achieved in the source code of the [Twenty Twenty Two theme](https://github.com/WordPress/twentytwentytwo/blob/trunk/inc/patterns/footer-navigation.php).
+If you need to provide parts of a template containing translatable strings, then you will need to do so by creating _Block Patterns_. You can see examples of how this is achieved in the source code of the [Twenty Twenty Two theme](https://github.com/WordPress/twentytwentytwo/blob/trunk/inc/patterns/footer-navigation.php).
 
 (An example of how to integrate patterns to a Hello Roots theme is explained under [[Block Patterns]].)
 
