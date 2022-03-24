@@ -10,9 +10,9 @@
 namespace SayHello\Theme\Pattern;
 
 /**
- * Manage single block pattern
+ * Register single block pattern
  *
- * @author Say Hello GmbH <hello@sayhello.ch>
+ * @author Mark Howells-Mead <mark@sayhello.ch>
  */
 class EventGroup
 {
