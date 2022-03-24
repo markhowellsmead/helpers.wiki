@@ -1,6 +1,6 @@
 ## Crontasks
 
-* **Check and use the paths using `which wp` ([[CLI|WP-CLI]]) <s>and `which php`</s>, not necessarily the paths in these examples!**
+* **Check and use the paths using `which wp` ([[CLI|WP-CLI]]), not necessarily the paths in these examples!**
 * Deactivate the [[WordPress]] cron call which is otherwise called on every page run by adding `define('DISABLE_WP_CRON', true);` to wp-config.php.
 * Edit the cronjobs via ssh using `crontab -e`. (List what's already active using `crontab -l`.)
 
