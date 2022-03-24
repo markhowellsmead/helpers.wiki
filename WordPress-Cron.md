@@ -30,14 +30,6 @@ MAILTO="email@example.org"
 */5 * * * * wget -q --spider https://WEBSITE/wp-cron.php > /dev/null 2>&1
 ```
 
-### Old version
-
-The following syntax worked with no issues between 2012 and 2021. The `wget`version above is recommended for Cyon servers.
-
-```bash
-*/5 * * * * /usr/bin/php /WEBROOT/wp-cron.php > /dev/null 2>&1
-```
-
 ## wp-config.php
 ````php
 define( 'DISABLE_WP_CRON', true );
@@ -48,7 +40,7 @@ define( 'DISABLE_WP_CRON', true );
 
 ## Metanet
 
-Create using _Geplante Aufgaben_ as crontab access via SSH isn't allowed. Also, the option _Jetzt ausführen_ in Metanet's Plesk installation doesn't work with WP CLI commands. 🤦‍♂ 
+Create using _Geplante Aufgaben_, as crontab access via SSH isn't allowed. Also, the option _Jetzt ausführen_ in Metanet's Plesk installation doesn't work with WP CLI commands. 🤦‍♂ 
 
 ```bash
 /usr/bin/wp plugin update --all --patch --quiet --path=/home/httpd/vhosts/DOMAIN/httpdocs
