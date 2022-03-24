@@ -1,6 +1,6 @@
 [Block Patterns](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/) in WordPress are collections which provide an author with a pre-defined set of blocks, with which content can be more quickly created. After inserting a Block Pattern, the editor can then edit the content as required. Whereas Reusable Blocks are kept in sync. everywhere they are used, Block Patterns are not kept in sync. if they are edited. (The original basis in the theme or plugin code always remains the same.)
 
-## Use in Hello Roots
+## Use with [Hello Roots](https://github.com/SayHelloGmbH/hello-roots/)
 
 ### Register the block pattern using PHP.
 
