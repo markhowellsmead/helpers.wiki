@@ -10,12 +10,12 @@ If you need to provide parts of a template containing translatable strings, then
 
 ### Editing translations
 
-### Translating strings from the Theme files
+#### Translating strings from the Theme files
 
 - Go to _WPML > Theme and plugins localization_ and scan the theme for strings.
 - Go to _WPML > String translation_ and search for the strings, then translate them.
 
-### Translating modified templates/template parts
+#### Translating modified templates/template parts
 
 If the templates or template parts have been editorially modified in the FSE editor, then they will 
 appear under _WPML > Translations_. (Templates and template parts which have not been modified from the theme will **not** appear in this list.
@@ -24,6 +24,8 @@ Click on _Translate_ or _Edit_ in the right-hand column. This
 will allow you to translate the strings using the [WPML Advanced Translation Editor](https://wpml.org/documentation/translating-your-contents/advanced-translation-editor/).
 
 Pending translations also appear under _WPML > Translation Management_. The links to edit templates and template parts are currently **broken** as of 23.3.2022. ([WPML Ticket](https://wpml.org/forums/topic/split-edit-this-goes-to-%26lang%3den/).)
+
+
 
 ## Translating Advanced Custom Fields labels
 
