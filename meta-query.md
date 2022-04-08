@@ -41,3 +41,36 @@ public function checkStartDate($query)
 	}
 }
 ```
+
+## Current and future events
+
+```php
+$meta_query = $query->get('meta_query');
+
+if (!is_array($meta_query)) {
+	$meta_query = [];
+}
+
+$meta_query = [
+	'relation' => 'OR',
+	[
+		'key' => 'date_to',
+		'value' => time(),
+		'compare' => '>'
+	],
+	[
+		'relation' => 'AND',
+		[
+			'key' => 'date_to',
+			'compare' => 'NOT EXISTS'
+		],
+		[
+			'key' => 'date_from',
+			'value' => time(),
+			'compare' => '>='
+		]
+	]
+];
+
+$query->set('meta_query', $meta_query);
+```
