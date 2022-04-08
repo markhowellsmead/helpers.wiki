@@ -12,3 +12,32 @@ Make sure that the array is two levels deep.
 	]
 ],
 ```
+
+## Only posts which have start date today or in the future
+
+Add with `pre_get_posts` action. Usage of `wp_date` requires WP 5.3.0+.
+
+```php
+public function checkStartDate($query)
+{
+	if (!is_admin() && isset($query->query_vars['post_type']) && $query->query_vars['post_type'] === 'sht_event') {
+
+		$meta_query = $query->get('meta_query');
+
+		if (!is_array($meta_query)) {
+			$meta_query = [];
+		}
+
+		$meta_query[] = [
+			[
+				'key' => 'start-date',
+				'compare' => '>=',
+				'value' => wp_date('Y-m-d'),
+				'type' => 'DATE'
+			]
+		];
+
+		$query->set('meta_query', $meta_query);
+	}
+}
+```
