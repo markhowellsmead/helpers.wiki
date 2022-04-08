@@ -59,7 +59,7 @@ $meta_query = [
 		'compare' => '>'
 	],
 	[
-		'relation' => 'AND',
+		'relation' => 'OR',
 		[
 			'key' => 'date_to',
 			'compare' => 'NOT EXISTS'
