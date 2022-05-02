@@ -6,6 +6,14 @@ See [[Vagrant#wp-cli]].
     wp core config --dbname=PROJECT_WP --dbuser=DATABASEUSER --prompt=dbpass --locale=de_CH
     wp core install
 
+## Socket error
+
+If you get a socket error on the live server, first check that you're using the appropriate value for `DB_HOST`.
+
+### Hostpoint
+
+    define('DB_HOST', 'SERVERUSER.mysql.db.internal');
+
 ## Transfer WordPress database 
 …to the local dev environment. Connect to the server via SSH and create a GZIP file of the database content.
 
