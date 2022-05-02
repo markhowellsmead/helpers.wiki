@@ -1,6 +1,10 @@
 ## Installing and using WP CLI in a Vagrant box
 See [[Vagrant#wp-cli]].
 
+## Usage at Cyon/Hostpoint
+
+* https://gist.github.com/grappler/e2b0369a9d5d47c914b9744728936911
+
 ## Download and install WordPress
     wp core download
     wp core config --dbname=PROJECT_WP --dbuser=DATABASEUSER --prompt=dbpass --locale=de_CH
