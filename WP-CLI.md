@@ -17,6 +17,14 @@ If you get a socket error on the live server, first check that you're using the 
 ### Hostpoint
 
     define('DB_HOST', 'SERVERUSER.mysql.db.internal');
+### Metanet
+
+    /** Tell WP-CLI to use TCP instead of socket connection */
+    if ( defined( 'WP_CLI' ) && WP_CLI ) {
+        define('DB_HOST', '127.0.0.1:3306');
+    } else {
+        define('DB_HOST', 'localhost:3306');
+    }
 
 ## Transfer WordPress database 
 …to the local dev environment. Connect to the server via SSH and create a GZIP file of the database content.
