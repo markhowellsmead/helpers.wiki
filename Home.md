@@ -74,6 +74,7 @@
 
 #### PHP
 * [[Arrays]]
+* [[DOMDocument]]
 * [[xPath]]
 
 ### Server / command line
