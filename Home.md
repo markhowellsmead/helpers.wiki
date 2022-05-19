@@ -1,6 +1,11 @@
 ### WordPress
+
 * [[WordPress]]
 * ([[Preact]])
+
+### API
+
+* [[Spotify]]
 
 ### Content
 
