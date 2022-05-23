@@ -15,6 +15,12 @@
 
 ## Blocks
 
+## Errors
+
+### Minified React error #321
+
+_23.5.2022_: this error was caused when trying to use a component using `withSelect` from within the save function of a custom block. It's not possible to use async calls within the save function; the HTML generated here has to be generated synchronously.
+
 ## Code examples
 
 * [Blocks](https://github.com/markhowellsmead/helpers/blob/master/wordpress/Gutenberg/Blocks/) (mhm)
