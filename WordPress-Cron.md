@@ -12,6 +12,11 @@ WP CLI needs to be installed on the server, e.g. in the _~/bin_ directory. (See 
 */5 * * * * /PATH/TO/wp cron event run --due-now --quiet --path=/WEBROOT
 ```
 
+#### Multisite
+```bash
+*/5 * * * * /PATH/TO/wp site list --path=/WEBROOT --field=url | xargs -i -n1 wp cron event run --path=/WEBROOT --due-now --url="{}"
+```
+
 #### Update plugins via WP CLI
 
 Update all plugins at patch version every weekday at 5 a.m., then notify of any available (minor and major) plugin updates ten minutes later.
