@@ -83,7 +83,6 @@
 * [[xPath]]
 
 ### Server / command line
-* [[Crontab]]
 * [[Database via SSH tunnel]]
 * [[File-compression]]
 * [[File-permissions]]
