@@ -22,7 +22,7 @@ WP CLI needs to be installed on the server, e.g. in the _~/bin_ directory. (See 
 */5 * * * * /PATH/TO/wp cron event run --due-now --quiet --path=/WEBROOT
 ```
 
-#### Multisite
+### Multisite
 
 Via PHP. `Wget` this file.
 
