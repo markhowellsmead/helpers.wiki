@@ -13,6 +13,26 @@ WP CLI needs to be installed on the server, e.g. in the _~/bin_ directory. (See 
 ```
 
 #### Multisite
+
+Via PHP. `Wget` this file.
+
+```php
+<?php
+
+set_time_limit(180);
+require_once __DIR__ . '/wp-load.php';
+
+$all_sites = get_sites();
+
+foreach($all_sites as $site){
+	$url = "https://{$site->domain}/wp-cron.php";
+	exec("wget {$url}");
+	echo "{$url} done<br>";
+}
+```
+
+WP CLI version doesn't seem to work:
+
 ```bash
 */5 * * * * /PATH/TO/wp site list --path=/WEBROOT --field=url | xargs -i -n1 wp cron event run --path=/WEBROOT --due-now --url="{}"
 ```
