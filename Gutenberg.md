@@ -222,7 +222,7 @@ JavaScript translations are read in from enqueued scripts, not from source files
 
 ### Exclusions
 
-Create the POT file with relevant exclusions via the command line:
+Create the POT file with relevant exclusions via the command line. Only the generated client-facing JavaScript files in e.g. _assets/dist_ should be scanned.
 
 ```bash
 wp i18n make-pot . languages/shp_flatcare_redirect.pot --exclude="assets/src,assets/gulp,gulpfile.babel.js"
