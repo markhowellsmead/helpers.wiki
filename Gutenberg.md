@@ -218,11 +218,12 @@ Patterns are groups of Blocks, which can be inserted by an author in one action 
 
 ## Translation
 
-_27.10.2019_: JavaScript translations appear to be read in from enqueued scripts, not from source JSX files. Because the built scripts are JS and minified by Webpack, the regular `__` and `_x` function names are replaced.
+_27.10.2019_: JavaScript translations appear read in from enqueued scripts, not from source files. Because the built scripts are JS and minified by Webpack, the regular `__` and `_x` function names are replaced.
 
-For this reason, it is easier to use POEdit to create the POT and PO files. Using `make-json` (see below) will then work as expected.
+For this reason, it is easier to use POEdit or Loco Translate to create the POT and PO files. Using `make-json` (see below) will then work as expected.
 
 * [Core ref.](https://developer.wordpress.org/block-editor/developers/internationalization/)
+* The enqueued source file path is used in order to generate an MD5 hash within the file name. (e.g. _assets/dist/blocks/blocks.js_. WordPress core always uses the unminified path.) If the file is created correctly, check the MD5 hash and the path being used. A double-slash in the path will cause the wrong MD5 path to be used.
 * Make sure `wp-i18n` is a dependency of your Gutenberg script.
 * Call `wp_set_script_translations` on the `init` hook. (This is already in the forked Hello Roots Theme.)
 * Make a new POT file using `wp i18n make-pot . languages/sht.pot` in the Theme directory.
