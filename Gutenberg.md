@@ -227,7 +227,7 @@ For this reason, it is easier to use POEdit to create the POT and PO files. Usin
 * Call `wp_set_script_translations` on the `init` hook. (This is already in the forked Hello Roots Theme.)
 * Make a new POT file using `wp i18n make-pot . languages/sht.pot` in the Theme directory.
 * Make a new PO file using `cp sht.pot sht-fr_FR.po`.
-* Call `wp i18n make-json --no-purge` in the _languages_ folder to parse all PO files.
+* Call `wp i18n make-json sht-fr_FR.po --no-purge` in the _languages_ folder to parse the PO file.
 
 ### Error with `wp i18n make-pot`
 
