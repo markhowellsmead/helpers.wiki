@@ -1,67 +1,50 @@
-[Block Patterns](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/) in WordPress are collections which provide an author with a pre-defined set of blocks, with which content can be more quickly created. After inserting a Block Pattern, the editor can then edit the content as required. Whereas Reusable Blocks are kept in sync. everywhere they are used, Block Patterns are not kept in sync. if they are edited. (The original basis in the theme or plugin code always remains the same.)
+**[Block Patterns](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/)** in WordPress are collections which provide an author with a pre-defined set of blocks, with which content can be more quickly created. After inserting a Block Pattern, the editor can then edit the content as required. Whereas Reusable Blocks are kept in sync. everywhere they are used, Block Patterns are not kept in sync. if they are edited. (The original basis in the theme or plugin code always remains the same.)
+
+**[Contextual Block Patterns](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/#block-patterns-contextual-to-block-types-and-pattern-transformations)** are Block Patterns which can be linked with a block type. For example, linking a Block Pattern to a list block by means of the `blockTypes` attribute will allow the editor to convert a regular list block to an extended block pattern.
+
+```php
+/**
+* Title: A Pattern Title
+* Slug: namespace/slug
+* Description: A human-friendly description.
+* Viewport Width: 1024
+* Categories: comma, separated, values
+* Keywords: comma, separated, values
+* Block Types: core/list, comma, separated, values
+* Inserter: yes|no
+*/
+```
 
 ## Use with [Hello Roots](https://github.com/SayHelloGmbH/hello-roots/)
 
-### Register the block pattern using PHP.
+### Use a Block Pattern php file
 
-(_src/Pattern/EventGroup.php_)
+Add a PHP file to the _patterns_ folder in the Theme.
 
 ```php
 <?php
 
-namespace SayHello\Theme\Pattern;
-
 /**
- * Register single block pattern
- *
- * @author Mark Howells-Mead <mark@sayhello.ch>
+ * Title: Startseite - neuste Beiträge
+ * Slug: sht/front-latest-posts
+ * Categories: home, list-view
  */
-class EventGroup
-{
 
-	public function run()
-	{
-		add_filter('init', [$this, 'register'], 1, 1);
-	}
+?>
 
-	public function register()
-	{
-		ob_start();
-		get_template_part('partials/patterns/event-group');
-		$content = ob_get_contents();
-		ob_end_clean();
+<!-- wp:query {"queryId":3,"query":{"offset":0,"perPage":21,"postType":"post","inherit":false},"displayLayout":{"type":"flex","columns":3},"align":"wide","className":"wp-block-query\u002d\u002dsht-cards","sht_ad_location":"home"} -->
+<div class="wp-block-query alignwide wp-block-query--sht-cards">
+	<!-- wp:post-template {"align":"wide","className":"wp-block-query__entries is-style-cards"} -->
+	<!-- wp:sht/post-featured-image {"link":true,"className":"wp-block-query__figure"} /-->
 
-		register_block_pattern(
-			'sht/event-group',
-			[
-				'title' => __('Group with events', 'sha'),
-				'categories' => ['boxes'],
-				'blockTypes' => ['core/template-part/uncategorized'],
-				'content' => $content,
-			]
-		);
-	}
-}
-```
+	<!-- wp:group {"className":"wp-block-query__textcontent"} -->
+	<div class="wp-block-group wp-block-query__textcontent">
+		<!-- wp:sht/post-strapline /-->
 
-### Providing the content for the block pattern
-
-(_partials/patterns/event-group.php_)
-
-```php
-<!-- wp:group {"backgroundColor":"secondary"} -->
-<div class="wp-block-group has-secondary-background-color has-background">
-	<!-- wp:paragraph -->
-	<p><strong><?php _ex('1. Januar 2050', 'Example content for block pattern', 'sht'); ?>:</strong><br><?php _ex('Lorem Ipsum dolor sit amet.', 'Example content for block pattern', 'sht'); ?><br><a href="#"><?php _ex('Mehr erfahren', 'Example content for block pattern', 'sht'); ?></a></p>
-	<!-- /wp:paragraph -->
-
-	<!-- wp:paragraph -->
-	<p><strong><?php _ex('2. Januar 2050', 'Example content for block pattern', 'sht'); ?>:</strong><br><?php _ex('Lorem Ipsum dolor sit amet.', 'Example content for block pattern', 'sht'); ?><br><a href="#"><?php _ex('Mehr erfahren', 'Example content for block pattern', 'sht'); ?></a></p>
-	<!-- /wp:paragraph -->
-
-	<!-- wp:paragraph -->
-	<p><strong><?php _ex('3. Januar 2050', 'Example content for block pattern', 'sht'); ?>:</strong><br><?php _ex('Lorem Ipsum dolor sit amet.', 'Example content for block pattern', 'sht'); ?><br><a href="#"><?php _ex('Mehr erfahren', 'Example content for block pattern', 'sht'); ?></a></p>
-	<!-- /wp:paragraph -->
+		<!-- wp:post-title {"isLink":true,"className":"wp-block-query__title","fontSize":"medium"} /-->
+	</div>
+	<!-- /wp:group -->
+	<!-- /wp:post-template -->
 </div>
-<!-- /wp:group -->
+<!-- /wp:query -->
 ```
