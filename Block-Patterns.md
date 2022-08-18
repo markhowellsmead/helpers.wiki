@@ -15,11 +15,11 @@
 */
 ```
 
-## Use with [Hello Roots](https://github.com/SayHelloGmbH/hello-roots/)
+## Use with [Hello FSE](https://github.com/SayHelloGmbH/hello-fse/)
 
 ### Use a Block Pattern php file
 
-Add a PHP file to the _patterns_ folder in the Theme.
+Add a PHP file to the _patterns_ folder in the Theme. Requires WordPress 6.0+.
 
 ```php
 <?php
