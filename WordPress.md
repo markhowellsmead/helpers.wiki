@@ -12,6 +12,8 @@
 
  * [[manage_posts_columns]]
 
+***
+
 ## Topics
 
 * [[Admin|WordPress Admin]]
