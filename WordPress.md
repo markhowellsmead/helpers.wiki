@@ -8,6 +8,12 @@
 
 ***
 
+## Hooks
+
+ * [[manage_posts_columns]]
+
+## Topics
+
 * [[Admin|WordPress Admin]]
 * [[Admin Bar|WordPress Admin Bar]]
 * [[Advanced Custom Fields|WordPress - Advanced Custom Fields]]
