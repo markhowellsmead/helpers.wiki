@@ -1,4 +1,4 @@
-## Simple array map
+## Array map
 
 ```jsx
 {['Keyword 1', 'Keyword 2', 'Keyword 3'].map(
