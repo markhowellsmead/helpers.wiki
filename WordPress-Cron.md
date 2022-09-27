@@ -26,6 +26,7 @@ WP CLI needs to be installed on the server, e.g. in the _~/bin_ directory. (See 
 
 Add as _crontasks.sh_ and make executable with `chmod +x crontasks.sh`.
 Then call this file from the crontab using `sh /full/webroot/path/crontasks.sh`.
+This script will only work on network-enabled installations.
 
 ```bash
 #!/bin/bash
@@ -45,8 +46,8 @@ exit
 fi
 
 # If WordPress isn't installed here, we bail
-if ! $(wp core is-installed --path="$WP_PATH" --quiet); then
-echo "WordPress is not installed here: ${WP_PATH}"
+if ! $(wp core is-installed --path="$WP_PATH" --quiet --network); then
+echo "WordPress is not network-installed here: ${WP_PATH}"
 exit
 fi
 
@@ -54,8 +55,6 @@ fi
 if $(wp core is-installed --path="$WP_PATH" --quiet --network);
 then
 SITE_URLS=`wp site list --fields=url --archived=0 --deleted=0 --format=csv --path="$WP_PATH" | sed 1d`
-else
-SITE_URLS=(`wp option get siteurl --path="$WP_PATH"`)
 fi
 
 # Loop through all the sites
