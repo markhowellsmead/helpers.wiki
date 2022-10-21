@@ -52,6 +52,7 @@
 * [PHP compatibility](https://php.wpdanger.com/) for Themes and Plugins
 * [[Plugin Builder]]
 * [[Plugins|WordPress Plugins]]
+* [[Post formats|WordPress Post Format]]
 * [[Post Thumbnail|WordPress Post Thumbnail]]
 * [[Privacy|WordPress Privacy]]
 * [[Queries|WordPress query]]
