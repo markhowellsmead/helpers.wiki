@@ -2,6 +2,7 @@
 
 * [[WordPress]]
 * ([[Preact]])
+* [[Elementor]]
 
 ### API
 
