@@ -24,6 +24,32 @@ WP CLI needs to be installed on the server, e.g. in the _~/bin_ directory. (See 
 
 ### Multisite
 
+#### PHP version
+
+* https://www.jemjabella.co.uk/snippet/wordpress-multisite-cron-replacement/
+
+```php
+<?php
+if ( !defined( 'ABSPATH' ) ) {
+	require_once __DIR__ . '/wp-load.php';
+}
+if ( is_multisite() ) {
+	$sites = get_sites();
+
+	foreach ( $sites as $site ) {
+		wp_remote_get( get_site_url() . $site->path . 'wp-cron.php?doing_wp_cron' );
+		
+		sleep( 3 );
+	}
+}
+```
+
+Then
+
+    */5 * * * * wget -q --spider https://WEBSITE/sht-multisite-cron.php > /dev/null 2>&1
+
+#### Shell version
+
 Add as _crontasks.sh_ and make executable with `chmod +x crontasks.sh`.
 Then call this file from the crontab using `sh /full/webroot/path/crontasks.sh`.
 This script will only work on network-enabled installations.
