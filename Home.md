@@ -95,6 +95,7 @@
 * [[htaccess]]
 * [[Install NPM, NVM and Gulp]]
 * [[Local server]]
+* [[nginx]]
 * [[Node and NPM]]
 * [[PDF]]
 * [[Rsync]]
