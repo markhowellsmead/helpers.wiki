@@ -1,3 +1,21 @@
+## Is the current request a REST API request?
+
+Because the function `is_rest()` doesn't exist, here's an alternative.
+
+```php
+public function isRest()
+{
+	$prefix = rest_get_url_prefix();
+
+	if (isset($_SERVER['REQUEST_URI'])) {
+		$request_uri = '/' . trim($_SERVER['REQUEST_URI'], '/');
+		return strpos($request_uri, $prefix) !== false;
+	}
+
+	return false;
+}
+```
+
 ## Get API root
 ```javascript
 (function($){
