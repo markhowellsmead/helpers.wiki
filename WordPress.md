@@ -57,6 +57,7 @@
 * [[Post Thumbnail|WordPress Post Thumbnail]]
 * [[Privacy|WordPress Privacy]]
 * [[Queries|WordPress query]]
+* [[Relevanssi]]
 * [[RequireJS|WordPress-RequireJS]]
 * [[REST API - Code Examples|REST API Code Examples]]
 * [[REST API - Loading data|Loading data via REST API]]
