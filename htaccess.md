@@ -25,9 +25,16 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 ## Force www
 ```htaccess
 RewriteEngine on
-RewriteCond %{HTTP_HOST} ^example.org$
-RewriteRule (.*) https://www.example.org/$1 [L,NC,R=301]
+RewriteCond %{HTTP_HOST} ^example\.org$ [NC]
+RewriteRule ^(.*)$ https://www.example.org/$1 [L,R=301]
 ```
+
+## Force without www
+````
+RewriteEngine On
+RewriteCond %{HTTP_HOST} !^example\.org$ [NC]
+RewriteRule ^(.*)$ https://example.org/$1 [L,R=301]
+````
 
 ## Custom expiry length
 @ 13.6.2019 - SH
