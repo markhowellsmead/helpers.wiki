@@ -1,3 +1,9 @@
+## Converting Google Fonts TTF to WOFF2
+
+Also works for variable fonts.
+
+https://henry.codes/writing/how-to-convert-variable-ttf-font-files-to-woff2/
+
 ## Performant Google Fonts
 
 By [Harry Roberts](https://csswizardry.com/2020/05/the-fastest-google-fonts/).
