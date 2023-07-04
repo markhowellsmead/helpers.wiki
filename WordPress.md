@@ -20,6 +20,7 @@
 * [[Admin Bar|WordPress Admin Bar]]
 * [[Advanced Custom Fields|WordPress - Advanced Custom Fields]]
 * [[Advanced Custom Fields - PHP field types]]
+* [[Assets]]
 * [Backbone Client](https://developer.wordpress.org/rest-api/using-the-rest-api/backbone-javascript-client/) (JavaScript for working with the REST API)
 * [[Backup with CLI]]
 * [[Block Patterns]]
