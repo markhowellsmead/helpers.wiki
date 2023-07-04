@@ -48,3 +48,36 @@ Add a PHP file to the _patterns_ folder in the Theme. Requires WordPress 6.0+.
 </div>
 <!-- /wp:query -->
 ```
+
+## Use a Block Pattern for new posts
+
+This automatically inserts the content of the _patterns/page-base.php_ file when the user creates a new page. The content can then be freely modified, in line with Block Pattern standards. (This code example is for use with the [Hello FSE](https://github.com/SayHelloGmbH/hello-fse/) theme.)
+
+```php
+<?php
+
+namespace SayHello\Theme\PostType;
+
+class Page
+{
+	public function run()
+	{
+		add_action('init', [$this, 'pageTemplate']);
+	}
+
+	/**
+	 * Adds a pre-defined page template of blocks when a new page is created
+	 *
+	 * @return void
+	 */
+	public function pageTemplate()
+	{
+		$post_type_object = get_post_type_object('page');
+		$post_type_object->template = [
+			['core/pattern', [
+				'slug' => 'sht/page-base',
+			]]
+		];
+	}
+}
+```
