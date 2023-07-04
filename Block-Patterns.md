@@ -51,7 +51,7 @@ Add a PHP file to the _patterns_ folder in the Theme. Requires WordPress 6.0+.
 
 ## Use a Block Pattern for new pages
 
-This automatically inserts the content of the _patterns/page-base.php_ file when the user creates a new page. The content can then be freely modified, in line with Block Pattern standards. (This code example is for use with the [Hello FSE](https://github.com/SayHelloGmbH/hello-fse/) theme.)
+This automatically inserts the content of the _patterns/page-base.php_ file when the user creates a new page. The content can then be freely modified, in line with Block Pattern standards. (This code example is for use with the [Hello FSE](https://github.com/SayHelloGmbH/hello-fse/) theme.) ([Via](https://kau-boys.com/3010/wordpress/using-block-patterns-for-new-entries-of-a-custom-post-type).)
 
 ```php
 <?php
