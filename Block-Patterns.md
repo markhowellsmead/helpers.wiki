@@ -1,6 +1,10 @@
-**[Block Patterns](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/)** in WordPress are collections which provide an author with a pre-defined set of blocks, with which content can be more quickly created. After inserting a Block Pattern, the editor can then edit the content as required. Whereas Reusable Blocks are kept in sync. everywhere they are used, Block Patterns are not kept in sync. if they are edited. (The original basis in the theme or plugin code always remains the same.)
+**[Block Patterns](https://fullsiteediting.com/lessons/introduction-to-block-patterns/)** in WordPress are collections which provide an author with a pre-defined set of blocks, with which content can be more quickly created. After inserting a Block Pattern, the editor can then edit the content as required. Whereas Reusable Blocks are kept in sync. everywhere they are used, Block Patterns are not kept in sync. if they are edited. (The original basis in the theme or plugin code always remains the same.)
 
-**[Contextual Block Patterns](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/#block-patterns-contextual-to-block-types-and-pattern-transformations)** are Block Patterns which can be linked with a block type. For example, linking a Block Pattern to a list block by means of the comma-separated `Block Types` definition will allow the editor to convert a regular list block to an extended block pattern.
+**Contextual Block Patterns** are Block Patterns which can be linked with a block type. For example, linking a Block Pattern to a list block by means of the comma-separated `Block Types` definition will allow the editor to convert a regular list block to an extended block pattern.
+
+## Basic PHP file header
+
+(See [this overview](https://fullsiteediting.com/lessons/introduction-to-block-patterns/) for a full list of options.)
 
 ```php
 /**
