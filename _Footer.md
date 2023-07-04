@@ -1,5 +1,5 @@
 ## Author
-Mark Howells-Mead | https://permanenttourist.ch | Since 30th September 2016
+Mark Howells-Mead | https://permanenttourist.ch and https://sayhello.ch/ | Wiki since 2016
 
 ## License
 Use this code freely, widely and for free. Provision of this code provides and implies no guarantee.
