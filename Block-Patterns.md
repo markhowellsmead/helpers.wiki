@@ -49,7 +49,7 @@ Add a PHP file to the _patterns_ folder in the Theme. Requires WordPress 6.0+.
 <!-- /wp:query -->
 ```
 
-## Use a Block Pattern for new posts
+## Use a Block Pattern for new pages
 
 This automatically inserts the content of the _patterns/page-base.php_ file when the user creates a new page. The content can then be freely modified, in line with Block Pattern standards. (This code example is for use with the [Hello FSE](https://github.com/SayHelloGmbH/hello-fse/) theme.)
 
