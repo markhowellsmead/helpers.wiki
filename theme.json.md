@@ -6,4 +6,4 @@ Since WordPress 5.8
 
 ## Development
 
-* [Modifying theme.json settings using hooks](https://developer.wordpress.org/news/2023/07/how-to-modify-theme-json-data-using-server-side-filters/)
+* [Modifying theme.json settings using hooks](https://developer.wordpress.org/news/2023/07/how-to-modify-theme-json-data-using-server-side-filters/) (Nick Diego, July 2023)
