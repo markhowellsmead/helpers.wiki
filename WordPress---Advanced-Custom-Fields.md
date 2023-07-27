@@ -38,6 +38,18 @@ if (function_exists('acf_add_options_page')) {
   });
 }
 ```
+
+## Custom colours in the colour picker
+
+Enqueue this in the footer of the admin page using the `admin_enqueue_scripts`action hook.
+
+```javascript
+acf.add_filter('color_picker_args', function( args, $field ){
+    args.palettes = ['#5ee8bf', '#2f353e', '#f55e4f']
+    return args;		
+});
+```
+
 ## Import/Export ACF fields using WP CLI
 * https://github.com/hoppinger/advanced-custom-fields-wpcli
 
