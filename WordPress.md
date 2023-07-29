@@ -8,6 +8,12 @@
 
 ***
 
+## Snippets
+
+* [Update post template using PHP](https://gist.github.com/markhowellsmead/3f35a15676ec0999f4e7a772f903e592)
+
+***
+
 ## Hooks
 
  * [[manage_posts_columns]]
