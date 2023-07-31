@@ -7,10 +7,11 @@ in the response automatically.
 ## Code
 
 ```php
-private function prepareRestResponse(mixed $data, WP_REST_Request $request, bool $single = false): WP_REST_Response|null
+private function prepareRestResponse(mixed $data, WP_REST_Request $request, bool $single = false, int $code = 200): WP_REST_Response|null
 {
+
 	if (is_null($data)) {
-		return null;
+		return new WP_REST_Response(null, $code);
 	}
 
 	$return_single = false;
@@ -30,10 +31,10 @@ private function prepareRestResponse(mixed $data, WP_REST_Request $request, bool
 	}
 
 	if ($return_single) {
-		return new WP_REST_Response($return[0], 200);
+		return new WP_REST_Response($return[0], $code);
 	}
 
-	return new WP_REST_Response($return, 200);
+	return new WP_REST_Response($return, $code);
 }
 ```
 
