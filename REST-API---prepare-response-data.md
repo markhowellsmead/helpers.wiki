@@ -1,14 +1,10 @@
-## Usage
+When returning data from a custom WordPress REST API endpoint, we need 
+to ensure that the data is properly prepared using the `prepare_item_for_response` 
+method in the `WP_REST_Posts_Controller`class. This ensures that any custom 
+meta fields (etc.) which are registered for the response are included 
+in the response automatically.
 
-```php
-$companies = $this->entriesByUser($user->ID);
-
-if (empty($companies)) {
-	return new WP_REST_Response([], 200);
-}
-
-return $this->prepareRestResponse(data: $companies, single: false, request: $request);
-```
+## Code
 
 ```php
 private function prepareRestResponse(mixed $data, WP_REST_Request $request, bool $single = false): WP_REST_Response|null
@@ -39,4 +35,16 @@ private function prepareRestResponse(mixed $data, WP_REST_Request $request, bool
 
 	return new WP_REST_Response($return, 200);
 }
+```
+
+## Usage
+
+```php
+$companies = $this->entriesByUser($user->ID);
+
+if (empty($companies)) {
+	return new WP_REST_Response([], 200);
+}
+
+return $this->prepareRestResponse(data: $companies, single: false, request: $request);
 ```
