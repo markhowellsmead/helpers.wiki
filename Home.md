@@ -1,7 +1,7 @@
 ### WordPress
 
 * [[WordPress]]
-* ([[Preact]])
+* ([[React]])
 * [[Elementor]]
 
 ### API
@@ -45,9 +45,9 @@
 * [[Maps]]
 * [[mmenu.js]]
 * [[Navigation]]
-* [[Preact]]
 * [Promises in IE11](https://www.npmjs.com/package/promise-polyfill)
 * [[PWA]]
+* [[React]]
 * [[Scroll offset]]
 * [[SCSS]]
 * [Snackbars](https://github.com/polonel/SnackBar)
