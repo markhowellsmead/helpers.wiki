@@ -70,6 +70,7 @@
 * [[REST API - Code Examples|REST API Code Examples]]
 * [[REST API - Loading data|Loading data via REST API]]
 * [[REST API - using PHP|WordPress REST API with PHP]]
+* [[REST API - prepare response data]]
 * [[Search|WordPress search]]
 * [[Shell scripts|WordPress Shell Scripts]]
 * [[Snippets|WordPress Snippets]]
