@@ -20,3 +20,5 @@ public function getPluginPartial(string $name, array $vars, $path = ''): void
     load_template($path, false, $vars);
 }
 ```
+
+To then get the variables which you've passed into the file through the third parameter `$vars`, use `extract($args);` in the included file.
