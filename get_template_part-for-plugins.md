@@ -7,7 +7,7 @@
  * @param array $vars
  * @return void
  */
-public function getPluginPartial(string $name, array $vars, $path = ''): void
+public function getPluginPartial(string $name, array $args, $path = ''): void
 {
 
     if(empty($path)){
@@ -17,7 +17,7 @@ public function getPluginPartial(string $name, array $vars, $path = ''): void
     $path = "{$path}/{$name}.php";
 
     // https://developer.wordpress.org/reference/functions/load_template/
-    load_template($path, false, $vars);
+    load_template($path, false, $args);
 }
 ```
 
