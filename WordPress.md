@@ -43,6 +43,7 @@
 * [[Endpoints|WordPress Endpoints]]
 * [[Error handling|WordPress error handling]]
 * [[Full-site editing]]
+* [[get_template_part for plugins]]
 * [[Gravity Forms]]
 * [[Gutenberg]]
 * [[Gutenberg Patterns]]
