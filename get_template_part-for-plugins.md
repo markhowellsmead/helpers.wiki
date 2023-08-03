@@ -1,5 +1,4 @@
-<?php
-
+```php
 /**
  * Plugin equivalent of get_template_part()
  * Usage: $class_object->getPluginPartial(
@@ -20,3 +19,4 @@ public function getPluginPartial(string $name, array $vars, $path = ''): void
     // https://developer.wordpress.org/reference/functions/load_template/
     load_template($path, false, $vars);
 }
+```
