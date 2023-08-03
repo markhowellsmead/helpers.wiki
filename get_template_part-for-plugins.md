@@ -14,7 +14,7 @@ public function getPluginPartial(string $name, array $vars, $path = ''): void
         $path = shp_plugin_get_instance()->dir.'/partials';
     }
 
-    $path = "{$path}/src/Blocks/OrderEdit/partials/{$name}.php";
+    $path = "{$path}/{$name}.php";
 
     // https://developer.wordpress.org/reference/functions/load_template/
     load_template($path, false, $vars);
