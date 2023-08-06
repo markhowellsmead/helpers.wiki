@@ -45,6 +45,7 @@
 * [[Maps]]
 * [[mmenu.js]]
 * [[Navigation]]
+* [[nl2br in JavaScript]]
 * [Promises in IE11](https://www.npmjs.com/package/promise-polyfill)
 * [[PWA]]
 * [[React]]
