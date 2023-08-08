@@ -3,7 +3,8 @@ See [[Vagrant#wp-cli]].
 
 ## Usage at Cyon/Hostpoint
 
-* https://gist.github.com/grappler/e2b0369a9d5d47c914b9744728936911
+* [Install WP CLI into Cyon hosting](https://www.cyon.ch/support/a/wp-cli-auf-webhosting-installieren)
+* [Use a specific version of PHP on the command line](https://www.cyon.ch/support/a/php-standardversion-fur-die-kommandozeile-festlegen)
 
 ## Download and install WordPress
     wp core download
