@@ -322,3 +322,53 @@ if (wp.data) {
 ## Transforms
 
 * [Transform core list block to custom block with multiple InnerBlocks](https://gist.github.com/markhowellsmead/a01e30e3589b5be0c4886a3f2c207a76)
+
+## Subscribing to changes in the block editor
+
+e.g. if you want to show a list of all the headings in the block editor within a custom Table of Contents block.
+
+```javascript
+import { _x } from '@wordpress/i18n';
+import { useBlockProps } from '@wordpress/block-editor';
+import { getBlockDefaultClassName, registerBlockType } from '@wordpress/blocks';
+import { Disabled } from '@wordpress/components';
+import { select, subscribe } from '@wordpress/data';
+import { useState } from '@wordpress/element';
+
+import block_json from '../../../../block.json';
+const { name: block_name } = block_json;
+const classNameBase = getBlockDefaultClassName(block_name);
+
+registerBlockType(block_name, {
+	edit: () => {
+		const blockProps = useBlockProps();
+		const [headings, setHeadings] = useState([]);
+
+		// Watch for changes to the block list and update the headings list
+		subscribe(() => {
+			const selected_blocks = select('core/block-editor')
+				.getBlocks()
+				.filter(function (block) {
+					return block.name === 'core/heading';
+				});
+
+			setHeadings(selected_blocks);
+		});
+
+		// Create the list of headings from the list of blocks
+		const headingsList = headings.map((heading, index) => (
+			<li key={index} className={`${classNameBase}__entry`}>
+				<a dangerouslySetInnerHTML={{ __html: heading.attributes.content }} />
+			</li>
+		));
+
+		return (
+			<div {...blockProps}>
+				<Disabled>
+					<ul className={`${classNameBase}__entries`}>{headingsList}</ul>
+				</Disabled>
+			</div>
+		);
+	},
+});
+```
