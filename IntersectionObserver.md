@@ -11,9 +11,9 @@ window.addEventListener('load', () => {
 
 		const handler = (entries) => {
 			if (!entries[0].isIntersecting) {
-				stickyElement?.classList.add('enabled');
+				stickyElement.classList.add('is--stuck');
 			} else {
-				stickyElement?.classList.remove('enabled');
+				stickyElement.classList.remove('is--stuck');
 			}
 		};
 
