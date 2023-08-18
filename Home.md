@@ -74,8 +74,7 @@
 * [[doRestRequest]]
 * [[Dynamic resource loading with enqueued actions]]
 * [[Events|JavaScript Events]]
-* [IntersectionObserver](https://gist.github.com/markhowellsmead/84014d5a3dd8b2c0a12c82f1a303d304)
-* IntersectionObserver to change navbar logo colour: see secret Gist (9.2.2023).
+* [[IntersectionObserver]]
 * [[JavaScript]]
 * [[RequireJS]]
 * [[Toggle]]
