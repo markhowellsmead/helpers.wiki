@@ -146,3 +146,46 @@ register_rest_route('sht', '/organizers', array(
 	},
 ));
 ```
+
+## Email exists
+
+```php
+/**
+ * Check to see whether a user with the given email address exists.
+ * Pass a valid email address and a nonce with the key 'sht_email_exists'.
+ * The route is publicly accessible because we need to run it 
+ * when the site visitor isn't logged in.
+ *
+ * Since 19.8.2023
+ *
+ * @param WP_REST_Request $request
+ * @return WP_REST_Response|WP_Error
+ */
+public function checkEmailExists(WP_REST_Request $request)
+{
+	$nonce = $request->get_header('x-wp-nonce');
+
+	if (!wp_verify_nonce($nonce, 'sht_email_exists')) {
+		return new WP_Error('invalid_nonce', _x('Sie dürfen diese Information nicht abfragen.', 'REST API response text', 'sht'), ['status' => 403]);
+	}
+
+	$email = $request->get_param('email');
+
+	if (!$email || !is_email($email)) {
+		return new WP_Error('invalid_email', _x('Keine gültige E-Mail-Adresse übertragen.', 'REST API response text', 'sht'), ['status' => 400]);
+	}
+
+	if (email_exists($email)) {
+		return new WP_Error(
+			'email_exists',
+			sprintf(
+				_x('Ein Benutzer mit dieser E-Mail-Adresse existiert bereits. Bitte %s, um mit Ihrer Anmeldung fortzusetzen.', 'REST API response text', 'sht'),
+				sprintf('<a href="%s">%s</a>', wp_login_url(), _x('melden Sie sich an', 'REST API response text', 'sht'))
+			),
+			['status' => 400]
+		);
+	}
+
+	return new WP_REST_Response(sprintf(_x('Es existiert kein Benutzerkonto mit der E-Mail-Addresse %s', 'REST API confirmation message', 'sht'), $email), 200);
+}
+```
