@@ -2,7 +2,7 @@ Functions and reference for the WordPress Admin area.
 
 ## CSS missing in WordPress Admin
 
-Currently relevant after updating to Wordpress 6.3.
+Currently relevant after updating to WordPress 6.3. Flushes all Core CSS files which are cached as transients.
 
 ```bash
 wp transient delete wp_core_block_css_files
