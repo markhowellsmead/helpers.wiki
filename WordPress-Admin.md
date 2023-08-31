@@ -1,5 +1,13 @@
 Functions and reference for the WordPress Admin area.
 
+## CSS missing in WordPress Admin
+
+Currently relevant after updating to Wordpress 6.3.
+
+```bash
+wp transient delete wp_core_block_css_files
+```
+
 ## Custom filtering
 
 * [Custom taxonomy filter](https://gist.github.com/markhowellsmead/6d1653ca14fc77dd1b59aa8cd3c8af00)
