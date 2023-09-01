@@ -58,6 +58,7 @@
 * [[meta-query]] examples
 * [[Page builders|WordPress Page Builders]]
 * [[Password encryption]] (e.g. storing/retrieving plugin passwords)
+* [[Performance|Wordpress Performance]]
 * [PHP compatibility](https://php.wpdanger.com/) for Themes and Plugins
 * [[Plugin Builder]]
 * [[Plugins|WordPress Plugins]]
