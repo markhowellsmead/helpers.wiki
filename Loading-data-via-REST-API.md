@@ -1,3 +1,45 @@
+## Load all posts by recursive React
+
+CAUTION: if there are 10'000 posts in the database, then all 10'000 will be loaded. 😁
+
+```javascript
+import apiFetch from '@wordpress/api-fetch';
+
+// … 
+
+const updateData = () => {
+	let allData = [];
+        const query = 'orderby=id&order=asc&status=publish';
+
+	const fetchAllEntries = (page = 1) => {
+		const completeQuery = `${query}&page=${page}&per_page=30`;
+		let totalPages = 0;
+
+		apiFetch({ path: `/wp/v2/posts/?${completeQuery}`, method: 'GET', parse: false })
+			.then((res) => {
+				totalPages = res.headers.get('X-WP-TotalPages');
+				return res.json();
+			})
+			.then((res) => {
+				allData = [...allData, ...res];
+
+				if (page < totalPages) {
+					fetchAllEntries(page + 1);
+				} else {
+					setData(allData);
+					setLoading(false);
+				}
+			})
+			.catch((err) => {
+				setError(err);
+				setLoading(false);
+			});
+	};
+
+	fetchAllEntries();
+};
+```
+
 ## Get HMTL snippet for dynamic insertion
 
 Add an empty container to the page with a data attribute to specify the path from which the data should be fetched.
