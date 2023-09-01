@@ -1,6 +1,7 @@
 ## Load all posts by recursive React
 
 CAUTION: if there are 10'000 posts in the database, then all 10'000 will be loaded. 😁
+This code is within a component structure: `setData` etc. are state methods from `useState`.
 
 ```javascript
 import apiFetch from '@wordpress/api-fetch';
