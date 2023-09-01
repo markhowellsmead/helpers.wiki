@@ -1,3 +1,12 @@
+## Force assets
+
+Stop CSS from being inlined.
+
+```php
+add_filter('styles_inline_size_limit', '__return_zero');
+add_filter('should_load_separate_core_block_assets', '__return_false');
+```
+
 ## Inlining theme or plugin assets
 
 Improving enqueue behaviour to allow enqueued styles to be loaded as inline `style` tags.
