@@ -2,6 +2,11 @@
 
 * https://github.com/markhowellsmead/helpers/tree/master/wordpress/maps
 
+## Alternatives (2023)
+
+* https://maplibre.org/
+* MapLibre clustering: https://maplibre.org/maplibre-gl-js/docs/examples/cluster/
+
 ## Costs
 
 ### Google Maps
