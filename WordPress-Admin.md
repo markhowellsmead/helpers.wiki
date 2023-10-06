@@ -4,6 +4,8 @@ Functions and reference for the WordPress Admin area.
 
 Currently relevant after updating to WordPress 6.3. Flushes all Core CSS files which are cached as transients.
 
+**Don't forget to add the ` --network` flag in a multisite installation.**
+
 ```bash
 wp transient delete wp_core_block_css_files
 ```
