@@ -5,20 +5,3 @@
 * [[Flexbox problems in IE]]
 * [[iOS]]
 * [[SCSS Mixins]]
-
-## Flex grid row for Bootstrap 3
-
-Don't forget to autoprefix this.
-
-```scss
-.row-flex {
-    display: flex;
-    flex-flow: row wrap;
-    [class*='col-'] {
-        float: none;
-    }
-    &.align-center {
-        justify-content: center;
-    }
-}
-```
