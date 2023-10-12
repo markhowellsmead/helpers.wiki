@@ -1,4 +1,37 @@
-# Crop text on a single line with ellipsis
+## Clamp
+
+## Clamp for SCSS
+
+```scss
+
+font-size: sht-clamp(28,50);
+column-gap: sht-clamp(10,30); 
+
+…
+
+@function sht-clamp($minSize, $maxSize, $minWidth: 375, $maxWidth: 1440) {
+    // convert to rem
+    $minSize: calc($minSize / 16);
+    $maxSize: calc($maxSize / 16);
+    $maxWidth : calc($maxWidth / 16);
+    $minWidth : calc($minWidth / 16);
+
+    // do calculations
+    $slope: calc(($maxSize - $minSize) / ($maxWidth - $minWidth ));
+    $yAxisIntersection: -$minWidth * $slope + $minSize;
+    $preferredValue: "#{($yAxisIntersection * 1rem)} + #{($slope * 100vw)}";
+
+    // output as rem
+    $minSize: $minSize * 1rem;
+    $maxSize: $maxSize * 1rem;
+    @return clamp($minSize, #{$preferredValue}, $maxSize);
+
+}
+```
+
+## Overflow ellipsis
+
+Crop text on a single line with ellipsis
 
 ```scss
 @mixin overflow-ellipsis(){
@@ -9,7 +42,7 @@
 }
 ```
 
-# Custom typography sizes
+## Custom typography sizes
 
 ```scss
 /**
@@ -41,7 +74,7 @@
 }
 ```
 
-# Make element “flood” (fill) its container
+## Make element “flood” (fill) its container
 
 Add `position: relative` to the container.
 
@@ -55,7 +88,7 @@ Add `position: relative` to the container.
 }
 ```
 
-# Social media navigation
+## Social media navigation
 
 Replace plain links with SVG icons, and hide the text itself using `text-indent`.
 
