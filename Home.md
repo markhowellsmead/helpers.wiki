@@ -43,6 +43,7 @@
 * [[Lightbox]]
 * [[object-fit]]
 * [[Maps]]
+* [[Masonry]]
 * [[mmenu.js]]
 * [[Navigation]]
 * [[nl2br in JavaScript]]
