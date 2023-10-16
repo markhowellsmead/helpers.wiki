@@ -1,0 +1,1 @@
+* https://www.npmjs.com/package/macy (siehe z.B. https://wb.zh.ch/blog/)
