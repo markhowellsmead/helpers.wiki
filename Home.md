@@ -85,6 +85,7 @@
 * [[Arrays]]
 * [[DOMDocument]]
 * [[xPath]]
+* [Use a specific version via SSH](https://www.cyon.ch/support/a/php-standardversion-fur-die-kommandozeile-festlegen)
 
 ### Server / command line
 * [[Database via SSH tunnel]]
