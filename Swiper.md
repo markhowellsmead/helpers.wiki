@@ -1,6 +1,33 @@
 ## Using SwiperJS for sliders/carousels
 
-See https://swiperjs.com/swiper-api. Usage instructions for installing and using SwiperJS through NPM are at https://swiperjs.com/get-started#install-from-npm. The CSS is now loaded through JavaScript, so you don't need to add (S)CSS files.
+See https://swiperjs.com/swiper-api. Usage instructions for installing and using SwiperJS through NPM are at https://swiperjs.com/get-started#install-from-npm. The **CSS is now loaded through JavaScript**, so you don't need to add (S)CSS files to the SCSS structure. You do, however, need to load the CSS through the JS file.
+
+```javascript
+import 'swiper/css';
+import 'swiper/css/navigation';
+
+import Swiper from 'swiper';
+import { Navigation } from 'swiper/modules';
+
+const swipers = document.querySelectorAll('.c-swiper__container');
+
+if (!!swipers.length) {
+    for (let i = 0; i < swipers.length; i++) {
+        swipers[i].classList.add('c-swiper__container--' + i);
+
+        new Swiper('.c-swiper__container--' + i, {
+            autoHeight: false,
+            slidesPerView: 1,
+            slidesPerGroup: 1,
+            modules: [Navigation],
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+    }
+}
+```
 
 ## Error - using Navigation jumps two slides
 
