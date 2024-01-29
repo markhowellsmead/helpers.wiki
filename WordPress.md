@@ -5,6 +5,7 @@
 * [Core blocks @ Github](https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src)
 * [Core block (server-side) customisation](https://gist.github.com/markhowellsmead/946fba77ec48acdb2ba14b41dd39b98f) (since 5.8)
 * [[Custom block alignment]]
+* [Disable/enable blocks](https://developer.wordpress.org/news/2024/01/29/how-to-disable-specific-blocks-in-wordpress/)
 * [[InnerBlocks]]
 
 ***
