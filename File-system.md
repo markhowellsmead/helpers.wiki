@@ -29,4 +29,4 @@
 
 Caution: is executed immediately with no warning.
 
-`find . -name "*-c-default.jpg" -delete;`
+`find . -name ".DS_Store" -delete;`
