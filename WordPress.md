@@ -7,6 +7,7 @@
 * [[Custom block alignment]]
 * [Disable/enable blocks](https://developer.wordpress.org/news/2024/01/29/how-to-disable-specific-blocks-in-wordpress/)
 * [get_block_wrapper_attributes](https://developer.wordpress.org/reference/functions/get_block_wrapper_attributes/)
+* [wp_get_block_default_classname](https://github.com/WordPress/wordpress-develop/blob/86d427315c2e18b01ca6ccfcc5876f617c90af2c/src/wp-includes/block-supports/generated-classname.php#L19) (*Unofficial use, isn't documented!!*)
 * [[InnerBlocks]]
 
 ***
