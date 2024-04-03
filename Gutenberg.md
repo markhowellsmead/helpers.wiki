@@ -228,6 +228,21 @@ Create the POT file with relevant exclusions via the command line. Only the gene
 wp i18n make-pot . languages/shp_flatcare_redirect.pot --exclude="assets/src,assets/gulp,gulpfile.babel.js"
 ```
 
+### Load script translations from JSON
+
+Example for a simple plugin implementation, April 2024. The priority 100 appears to be essential for scripts loaded in the editor using block.json.
+
+```php
+// Load editor (JS) translations
+// Caution, different path definition than for the frontend
+function shp_block_editor_set_script_translations()
+{
+	$script_handle = generate_block_asset_handle('shp/my-block', 'editorScript');
+	wp_set_script_translations($script_handle, 'shp_my_block', plugin_dir_path(__FILE__) . 'languages');
+}
+add_action('init', 'shp_block_editor_set_script_translations', 100);
+```
+
 ### Notes and references
 
 * [Core ref.](https://developer.wordpress.org/block-editor/developers/internationalization/)
