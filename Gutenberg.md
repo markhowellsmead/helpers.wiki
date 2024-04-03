@@ -248,7 +248,7 @@ add_action('init', 'shp_block_editor_set_script_translations', 100);
 * [Core ref.](https://developer.wordpress.org/block-editor/developers/internationalization/)
 * The enqueued source file path is used in order to generate an MD5 hash within the file name. (e.g. _assets/dist/blocks/blocks.js_. WordPress core always uses the unminified path.) If the file is created correctly, check the MD5 hash and the path being used. A double-slash in the path will cause the wrong MD5 path to be used.
 * Make sure `wp-i18n` is a dependency of your Gutenberg script.
-* Call `wp_set_script_translations` on the `init` hook. (This is already in the forked Hello Roots Theme.)
+* Call `wp_set_script_translations` on the `init` hook. (This is already in [my base Theme](https://github.com/SayHelloGmbH/hello-fse/blob/main/src/Package/BlockEditor.php#L153).)
 * Make a new POT file using `wp i18n make-pot . languages/sht.pot` in the Theme directory.
 * Make a new PO file using `cp sht.pot sht-fr_FR.po`.
 * Call `wp i18n make-json sht-fr_FR.po --no-purge` in the _languages_ folder to parse the PO file.
