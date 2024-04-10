@@ -22,7 +22,7 @@ const pages = useSelect(
             }),
         []
     );
-````
+```
 
 ## Query modification on the server
 
