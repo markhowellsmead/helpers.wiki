@@ -9,7 +9,7 @@
 * [get_block_wrapper_attributes](https://developer.wordpress.org/reference/functions/get_block_wrapper_attributes/)
 * [wp_get_block_default_classname](https://github.com/WordPress/wordpress-develop/blob/86d427315c2e18b01ca6ccfcc5876f617c90af2c/src/wp-includes/block-supports/generated-classname.php#L19) (*Unofficial use, isn't documented!!*)
 * [[InnerBlocks]]
-* [[Post meta in the Block Editor]]
+* [[Loading custom post meta in the WordPress Block Editor]]
 
 ***
 
