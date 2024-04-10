@@ -53,6 +53,8 @@ registerBlockType(block_name, {
 
 Make sure that the custom meta is available in the REST API endpoint. Because we're returning custom data for the users in question, we define the specific fields (like `display_name` or `url`) using a custom method `getAuthors` (which isn't shown here).
 
+(Use the method which runs this code on the `rest_api_init` hook.)
+
 ```php
 register_rest_field(
 	'sht_proarticle',
