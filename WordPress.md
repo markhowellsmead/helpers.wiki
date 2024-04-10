@@ -73,12 +73,6 @@
 * [[Queries|WordPress query]]
 * [[Relevanssi]]
 * [[RequireJS|WordPress-RequireJS]]
-* [[REST API - core JS API|REST API Core Settings (wpApiSettings)]]
-* [[REST API - Code Examples|REST API Code Examples]]
-* [[REST API - Loading data|Loading data via REST API]]
-* [[REST API - using PHP|WordPress REST API with PHP]]
-* [[REST API - prepare response data]]
-* [[REST API - XXX]]
 * [[Search|WordPress search]]
 * [[Shell scripts|WordPress Shell Scripts]]
 * [[Snippets|WordPress Snippets]]
@@ -103,3 +97,12 @@
 * [[wp_insert_post]]
 * [[WPML]]
 * [[Yoast]]
+
+## REST API
+
+* [[REST API - core JS API|REST API Core Settings (wpApiSettings)]]
+* [[REST API - Code Examples|REST API Code Examples]]
+* [[REST API - Loading data|Loading data via REST API]]
+* [[REST API - using PHP|WordPress REST API with PHP]]
+* [[REST API - prepare response data]]
+* [[Query WordPress REST API for pages with a specific template]]
