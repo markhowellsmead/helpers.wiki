@@ -1,5 +1,7 @@
 ## Loading custom meta for display in the Block Editor.
 
+Reference: https://developer.wordpress.org/news/2023/03/03/creating-a-custom-block-that-stores-post-meta/
+
 In this example, we're loading and displaying the _authors_ custom meta value as a comma-separated list in the edit component of a custom block.
 
 ### JavaScript
