@@ -1,3 +1,5 @@
+This would also work with any meta key / value combination. 
+
 ## Frontend
 
     https://DOMAIN/wp-json/wp/v2/pages?metaKey=_wp_page_template&metaValue%5B0%5D=my_template1.php&metaValue%5B1%5D=my_template1.php
