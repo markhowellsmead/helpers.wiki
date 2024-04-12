@@ -1,6 +1,6 @@
 ## Correct for WordPress
 
-The first command fixes the permissions on the files (because of the ``f`` attribute). The second fixes the permissions on the folders (``d``).
+The first command fixes the permissions on the files (because of the ``f`` attribute). The second fixes the permissions on the folders (directories) (``d``).
 
 ```
 find . -type f -exec chmod 664 {} \;
