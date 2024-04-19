@@ -29,8 +29,6 @@ will allow you to translate the strings using the [WPML Advanced Translation Edi
 
 Pending translations also appear under _WPML > Translation Management_. The links to edit templates and template parts are currently **broken** as of 23.3.2022. ([WPML Ticket](https://wpml.org/forums/topic/split-edit-this-goes-to-%26lang%3den/).)
 
-
-
 ## Translating Advanced Custom Fields labels
 
 ### Register the strings for WPML String Translation
@@ -79,5 +77,30 @@ public function translateAcfFieldLabel(array $field)
 	$field['message'] = apply_filters('wpml_translate_single_string', $field['message'], 'ACF Messages', $field['message']);
 	$field['instructions'] = apply_filters('wpml_translate_single_string', $field['instructions'], 'ACF Instructions', $field['instructions']);
 	return $field;
+}
+```
+
+## Stopping URLs from being rewritten
+
+WPML overrides URLs in the_content so that if you link to a French article from a German article which has a French translation, the French translation is linked. The `wpml_sl_blacklist_requests` filter stops that from happening.
+
+```php
+add_filter('wpml_sl_blacklist_requests', [$this, 'blacklistRequests']);
+
+…
+
+/**
+ * Add URL exceptions which won't be replaced/stripped
+ * in the_content by WPML
+ *
+ * @param array $blacklist
+ * @return array
+ */
+public function blacklistRequests($blacklist)
+{
+	$blacklist[] = '/articles-specialises/';
+	$blacklist[] = '/fachartikel/';
+
+	return $blacklist;
 }
 ```
