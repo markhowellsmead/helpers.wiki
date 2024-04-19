@@ -82,7 +82,7 @@ public function translateAcfFieldLabel(array $field)
 
 ## Stopping URLs from being rewritten
 
-WPML overrides URLs in the_content so that if you link to a French article from a German article which has a French translation, the French translation is linked. The `wpml_sl_blacklist_requests` filter stops that from happening.
+WPML overrides URLs in `the_content` so that if you link across languages on the same website, the content in the current language is linked. The `wpml_sl_blacklist_requests` filter stops that from happening.
 
 ```php
 add_filter('wpml_sl_blacklist_requests', [$this, 'blacklistRequests']);
