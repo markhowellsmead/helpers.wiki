@@ -1,5 +1,39 @@
 ## Clamp
 
+## Clamp for PHP
+
+```php
+public function clamp(float|string $minSize, float|string $maxSize, int $minWidth = 375, int $maxWidth = 1440)
+{
+
+	if (!is_float($minSize)) {
+		$minSize = floatval($minSize);
+	}
+
+	if (!is_float($maxSize)) {
+		$maxSize = floatval($maxSize);
+	}
+
+	if (!$minSize || !$maxSize) {
+		return '';
+	}
+
+	// convert to rem
+	$minSize = $minSize / 16;
+	$maxSize = $maxSize / 16;
+	$maxWidth = $maxWidth / 16;
+	$minWidth = $minWidth / 16;
+
+	// do calculations
+	$slope = (($maxSize - $minSize) / ($maxWidth - $minWidth));
+	$yAxisIntersection = -$minWidth * $slope + $minSize;
+	$slope = $slope * 100;
+	$preferredValue = "{$yAxisIntersection}rem + {$slope}vw";
+
+	return "clamp({$minSize}rem, {$preferredValue}, {$maxSize}rem)";
+}
+```
+
 ## Clamp for SCSS
 
 ```scss
