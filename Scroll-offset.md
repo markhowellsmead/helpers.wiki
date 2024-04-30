@@ -1,3 +1,5 @@
+## Add scroll offset to the page
+
 Adds a scroll offset to the page, to stop anchor disappearing behind a fixed header.
 
 ```javascript
@@ -37,4 +39,42 @@ html {
     scroll-snap-margin-top: -0.5px;
     scroll-margin-top: -0.5px;
 }
+```
+
+## Track scroll direction
+
+Add/remove a CSS class on the document root (`html`) when scrolling, according to the scroll direction.
+
+```javascript
+/**
+ * Show masthead on scroll up
+ * Hide masthead on scroll down to 1/4 of the window height
+ */
+let lastScrollTop = 0;
+window.addEventListener('scroll', function () {
+	let currentScrollTop = html.scrollTop;
+	let cutoff = window.innerHeight / 4;
+
+	if (currentScrollTop > lastScrollTop) {
+		// scrolling down
+		html.classList.remove('is--scrolling-up');
+		html.classList.add('is--scrolling-down');
+
+		if (currentScrollTop > cutoff) {
+			masthead.classList.add('is--stuck');
+		}
+	} else {
+		// scrolling up
+		masthead.classList.remove('is--stuck');
+
+		if (currentScrollTop === 0) {
+			html.classList.remove('is--scrolling-up');
+			html.classList.remove('is--scrolling-down');
+		} else {
+			html.classList.remove('is--scrolling-down');
+			html.classList.add('is--scrolling-up');
+		}
+	}
+	lastScrollTop = currentScrollTop <= 0 ? 0 : currentScrollTop; // For Mobile or negative scrolling
+});
 ```
