@@ -27,6 +27,11 @@
 * [[WordPress Coding Standards|Coding-Standards]]
 * [[WordPress VVV]]
 
+### Ecommerce / Shop
+
+* [[Ecommerce]]
+* [[Woocommerce]]
+
 ### Front end
 * [[Animation]]
 * [[BEM]] (as in use for my projects)
