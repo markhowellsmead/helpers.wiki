@@ -1,3 +1,8 @@
+## Font preview in-browser
+
+* https://www.webfontpreview.com/preview/
+* https://fontjoy.com/
+
 ## Converting Google Fonts TTF to WOFF2
 
 Also works for variable fonts.
