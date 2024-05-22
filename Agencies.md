@@ -6,7 +6,7 @@
 * [Enomis](https://www.enomis-grafik.ch/)
 * [!frappant](https://frappant.ch)
 * [Fugu](http://www.fugu.ch/)
-* [Gridders](https://www.gridders.ch/)
+* [Gridders](https://www.gridders.ch/) / [TcNet](https://tcnet.ch/)
 * [Hadorn AG](https://www.hadornag.ch/)
 * [Komet](https://www.komet.ch/)
 * [Liip](https://www.liip.ch/en)
