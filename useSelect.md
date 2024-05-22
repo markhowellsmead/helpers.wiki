@@ -6,9 +6,10 @@ import { useSelect } from '@wordpress/data';
 
 ## Get post data
 
-(Pulling `postId` and `postType` from `context`.)
-
 ```javascript
+const { context } = props;
+const { postId, postType } = context;
+
 const postData = useSelect(select => {
     return select('core').getEntityRecord('postType', postType, postId);
 });
