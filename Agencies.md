@@ -1,12 +1,12 @@
-A maintained list of WordPress agencies and developers in Switzerland is in [this Github repository](https://github.com/WPSwitzerland/wordpress-websites-switzerland-worldwide/blob/master/wordpress-developers-and-agencies-switzerland.md).
-
-## Agencies in Bern
 * [Andi Jacomet](https://www.ahja.ch/)
 * [Begasoft](https://www.begasoft.ch/)
-* [cubetech](https://www.cubetech.ch/)
-* [Edorex](https://www.edorex.ch/de/)
+* [Comvation](https://www.comvation.com/)
+* <s>[cubetech](https://www.cubetech.ch/)</s> Merged with Comvation
+* [Edorex](https://www.edorex.ch/)
+* [Enomis](https://www.enomis-grafik.ch/)
 * [!frappant](https://frappant.ch)
 * [Fugu](http://www.fugu.ch/)
+* [Gridders](https://www.gridders.ch/)
 * [Hadorn AG](https://www.hadornag.ch/)
 * [Komet](https://www.komet.ch/)
 * [Liip](https://www.liip.ch/en)
