@@ -85,6 +85,7 @@
 * [[Twig|Twig for WordPress]]
 * [[Widgets]]
 * [[Updaters|WordPress Updaters]]
+* [[useSelect]]
 * [Webpack for Plugins](https://github.com/SayHelloGmbH/Gutenberg/tree/master/webpack/plugin)
 * [[Woocommerce]]
 * [[WordPress email hooks]]
