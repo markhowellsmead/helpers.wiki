@@ -1,4 +1,5 @@
 * [Andi Jacomet](https://www.ahja.ch/)
+* [Armin Oppliger](https://arminoppliger.ch/) (Emmental)
 * [Begasoft](https://www.begasoft.ch/)
 * [Comvation](https://www.comvation.com/)
 * <s>[cubetech](https://www.cubetech.ch/)</s> Merged with Comvation
