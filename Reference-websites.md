@@ -5,6 +5,10 @@ A list of reference websites for various web-related technologies.
 * [Atomic Design](http://atomicdesign.bradfrost.com/) by Brad Frost.
 * [Building Resizeable Components with Relative CSS Units](https://css-tricks.com/building-resizeable-components-relative-css-units/)
 
+## CRM
+
+* [Ninox](https://ninox.com/)
+
 ## Testing
 
 * [Can I Use](http://caniuse.com/) - which browsers support which front-end technology?
