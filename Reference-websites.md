@@ -7,7 +7,7 @@ A list of reference websites for various web-related technologies.
 
 ## CRM
 
-* [CentralStation](https://centralstationcrm.com/)
+* [CentralStationCRM](https://centralstationcrm.com/)
 * [Ninox](https://ninox.com/)
 
 ## Testing
