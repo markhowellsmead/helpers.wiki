@@ -21,6 +21,7 @@
 * [[Weather]]
 
 ### Development
+* [[Google Services]]
 * [Local by Flywheel](https://local.getflywheel.com/)
 * [[Sublime Text]]
 * [[Regex]]
