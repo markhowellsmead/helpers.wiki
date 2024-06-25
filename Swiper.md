@@ -32,3 +32,8 @@ if (!!swipers.length) {
 ## Error - using Navigation jumps two slides
 
 If the Swiper jumps over a slide every time the user clicks on a Navigation button – e.g. 1…3…5 — then make sure `Swiper.use([Navigation]);`is removed from the source code. This is no longer necessary. (See https://swiperjs.com/swiper-api#using-js-modules.)
+
+## Alternatives
+
+* Greensock
+* SplideJS (acccessible!)
