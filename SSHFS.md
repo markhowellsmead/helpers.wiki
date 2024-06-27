@@ -11,10 +11,10 @@ Add the shortcut to your _~/.bash_profile_ file. Then run `source ~/.bash_profil
 
 ### Basic version
 ```bash
-alias dev='sudo sshfs -o allow_other,defer_permissions,IdentityFile=~/.ssh/id_rsa user@dev-server:/ /volumes/web/mnt/dev'
+alias dev='sudo sshfs -o defer_permissions,noappledouble,IdentityFile=~/.ssh/id_rsa user@dev-server:/ /Volumes/web/mnt/dev'
 ```
 
 ### Version with port
 ```bash
-alias dev='sudo sshfs -o allow_other,defer_permissions,IdentityFile=~/.ssh/id_rsa user@dev-server:/ /volumes/web/mnt/dev -p2121'
+alias dev='sudo sshfs -o defer_permissions,noappledouble,IdentityFile=~/.ssh/id_rsa user@dev-server:/ /Volumes/web/mnt/dev -p2121'
 ```
