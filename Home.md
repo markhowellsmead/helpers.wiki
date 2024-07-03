@@ -23,7 +23,7 @@
 
 ### Design
 
-* [Typographic Experiments with WordPress](https://demo.sayhello.dev/typography/)
+* https://madebyshape.co.uk/
 * https://melnudens.coffee/
 * https://www.carbonable.io/
 * https://bruce-template.framer.website/articles/the-future-of-branding-integrating-sustainability-with-design
