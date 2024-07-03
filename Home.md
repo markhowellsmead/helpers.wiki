@@ -23,7 +23,11 @@
 
 ### Design
 
-* [[Framer]]
+* https://melnudens.coffee/
+* https://www.carbonable.io/
+* https://bruce-template.framer.website/articles/the-future-of-branding-integrating-sustainability-with-design
+* https://www.arillo.ch/de/projects/fizzen-karriere
+* https://www.bold.ch/
 
 ### Development
 * [[Google Services]]
