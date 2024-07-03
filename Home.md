@@ -21,6 +21,10 @@
 * [Swiss public transport API](http://transport.opendata.ch/)
 * [[Weather]]
 
+### Design
+
+* [[Framer]]
+
 ### Development
 * [[Google Services]]
 * [Local by Flywheel](https://local.getflywheel.com/)
