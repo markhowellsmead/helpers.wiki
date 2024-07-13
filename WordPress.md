@@ -78,6 +78,7 @@
 * [[Queries|WordPress query]]
 * [[Relevanssi]]
 * [[RequireJS|WordPress-RequireJS]]
+* [Screenshot generator](https://s0.wp.com/mshots/v1/https%3A%2F%2Faffen.ch%2F?w=1440)
 * [[Search|WordPress search]]
 * [[Shell scripts|WordPress Shell Scripts]]
 * [[Snippets|WordPress Snippets]]
