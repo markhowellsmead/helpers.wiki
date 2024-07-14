@@ -140,6 +140,8 @@ Satisfy any
 
 ## Redirect after a certain time
 
+Caution, whitespace on the `RewriteCond` line is critical. (No space after the `>`.)
+
 ```bash
 RewriteEngine On
 
@@ -147,7 +149,7 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^naming\.example\.com$
 
 # Check the current date and time in a concise format
-RewriteCond %{TIME} > 202407141415
+RewriteCond %{TIME} >202407141415
 
 # Redirect to the new URL preserving the language part of the URL
 RewriteRule ^(de|en|it|fr)/?$ https://www.example.com/$1/naming-system [R=302,L]
