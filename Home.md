@@ -60,6 +60,7 @@
 * [[Lightbox]]
 * [[object-fit]]
 * [[Maps]]
+* [[Marquee]]
 * [[Masonry]]
 * [[mmenu.js]]
 * [[Navigation]]
