@@ -80,6 +80,7 @@
 * [[RequireJS|WordPress-RequireJS]]
 * [Screenshot generator](https://s0.wp.com/mshots/v1/https%3A%2F%2Faffen.ch%2F?w=1280&h=720) (max 1280px)
 * [[Search|WordPress search]]
+* [Section styles](https://wpdevelopment.courses/articles/section-styles/)
 * [[Shell scripts|WordPress Shell Scripts]]
 * [[Snippets|WordPress Snippets]]
 * [[SVN|WordPress Subversion repository]]
