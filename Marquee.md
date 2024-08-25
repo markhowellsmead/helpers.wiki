@@ -1,4 +1,4 @@
-## Infinite image marquee
+## Infinite image marquee (pure CSS)
 
 * [Codepen](https://codepen.io/permanenttourist/pen/KKjRjPR)
 
