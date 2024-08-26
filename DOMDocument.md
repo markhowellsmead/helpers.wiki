@@ -55,14 +55,16 @@ class Block
 	public function render($html, $block)
 	{
 		$className = $block['attrs']['className'] ?? '';
+
 		if (strpos($className, 'is-style-webcam') === false) {
 			return $html;
 		}
 
 		libxml_use_internal_errors(true);
-		$dom = new DOMDocument();
-		$dom->loadHTML(mb_convert_encoding($html, 'HTML-ENTITIES', 'UTF-8'));
-		$xpath = new DOMXPath($dom);
+		$document = new DOMDocument();
+		$content = $this->convertStringEncoding($html);
+		$document->loadHTML($content);
+		$xpath = new DOMXPath($document);
 		$nodeList = $xpath->query('//img');
 
 		foreach ($nodeList as $node) {
@@ -70,8 +72,33 @@ class Block
 			$node->setAttribute('src', $new_src);
 		}
 
-		$body = $dom->saveHtml($dom->getElementsByTagName('body')->item(0));
+		$body = $document->saveHtml($dom->getElementsByTagName('body')->item(0));
 		return str_replace(['<body>', '</body>'], '', $body);
+	}
+
+	/**
+	 * PHP 8.2-compatible string conversion.
+	 * Formerly mb_convert_encoding($string, 'HTML-ENTITIES', 'UTF-8')
+	 *
+	 * @param string $string
+	 * @param string $convert_to
+	 * @return string
+	 */
+	private function convertStringEncoding(string $string, $convert_to = 'UTF-8')
+	{
+		return mb_encode_numericentity(
+			htmlspecialchars_decode(
+				htmlentities(
+					$string,
+					ENT_NOQUOTES,
+					$convert_to,
+					false
+				),
+				ENT_NOQUOTES
+			),
+			[0x80, 0x10FFFF, 0, ~0],
+			$convert_to
+		);
 	}
 }
 
