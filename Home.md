@@ -88,6 +88,7 @@
 
 #### JavaScript
 * [[Actions and Filters|WordPress JavaScript Hooks]] (useful for working with Wordpress)
+* [[Background colour monitor]] - watch the background colour of a point in the viewport
 * [[Detect Touch|Touch-Event detection with JavaScript]]
 * [[Do Not Track|Do Not Track in JavaScript]]
 * [[doRestRequest]]
