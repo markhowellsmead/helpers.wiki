@@ -76,7 +76,7 @@ class BlockBindings
 
 	public function currentDate()
 	{
-		return date('r');
+		return date_i18n(get_option('date_format'));
 	}
 }
 ```
