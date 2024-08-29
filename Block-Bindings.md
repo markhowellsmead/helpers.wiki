@@ -44,18 +44,24 @@ class BlockBindings
 {
 	public function run()
 	{
-		add_action('init', [$this, 'offerListViewLink']);
+		add_action('init', [$this, 'registerSources']);
+		add_action('init', [$this, 'currentDate']);
 	}
 
-	public function offerListViewLink()
+	public function registerSources()
 	{
-		register_block_bindings_source('shpedorex2024/post-type-archive-link', array(
-			'label' => __('Post Type Link', 'shp-edorex-2024'),
-			'get_value_callback' => [$this, 'offerListViewLinkData'],
+		register_block_bindings_source('shp2024/post-type-archive-link', array(
+			'label' => __('Post Type Archive Link', 'shp-2024'),
+			'get_value_callback' => [$this, 'postTypeArchiveLink'],
+		));
+
+		register_block_bindings_source('shp2024/current-data', array(
+			'label' => __('Current date', 'shp-2024'),
+			'get_value_callback' => [$this, 'currentDate'],
 		));
 	}
 
-	public function offerListViewLinkData($source_args, $block, $attribute_name)
+	public function postTypeArchiveLink($source_args, $block)
 	{
 
 		$post_type = get_post_type();
@@ -66,6 +72,11 @@ class BlockBindings
 		}
 
 		return $post_type_link;
+	}
+
+	public function currentDate()
+	{
+		return date('r');
 	}
 }
 ```
