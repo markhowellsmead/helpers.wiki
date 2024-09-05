@@ -11,6 +11,10 @@
 * [[InnerBlocks]]
 * [[Loading custom post meta in the WordPress Block Editor]]
 
+### Core Blocks
+
+* [[Group|WordPress Core Group Block]]
+
 ### Block Repository
 
 * [WordPress Plugin Repository: Blocks](https://wordpress.org/plugins/browse/block/)
