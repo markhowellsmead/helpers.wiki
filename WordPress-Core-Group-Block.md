@@ -2,6 +2,8 @@
 
 Modified from code by [Nick Diego](https://github.com/ndiego/enable-linked-groups/), last updated 5th September 2024.
 
+### JavaScript
+
 ```javascript
 /**
  * Add a link control to the group block.
@@ -197,6 +199,8 @@ addFilter('editor.BlockListBlock', 'enable-linked-groups/add-classes', addClasse
 
 ```
 
+### PHP
+
 ```php
 <?php
 
@@ -293,6 +297,8 @@ class Block
 }
 
 ```
+
+### (S)CSS
 
 ```SCSS
 .wp-block-group {
