@@ -197,6 +197,103 @@ addFilter('editor.BlockListBlock', 'enable-linked-groups/add-classes', addClasse
 
 ```
 
+```php
+<?php
+
+namespace SayHello\MustUsePlugin\Blocks\CoreGroup;
+
+use DOMDocument;
+
+class Block
+{
+	public function run()
+	{
+		add_action('render_block_core/group', [$this, 'addGroupLink'], 10, 2);
+	}
+
+	public function addGroupLink(string $content, array $block)
+	{
+
+		if (empty($content)) {
+			return $content;
+		}
+
+		if (! isset($block['attrs']['href']) && ! isset($block['attrs']['linkDestination'])) {
+			return $content;
+		}
+
+		$href             = $block['attrs']['href'] ?? '';
+		$link_destination = $block['attrs']['linkDestination'] ?? '';
+		$link_target      = $block['attrs']['linkTarget'] ?? '_self';
+		$link_rel         = '_blank' === $link_target ? 'noopener noreferrer' : 'follow';
+
+		$link = '';
+
+		if ('custom' === $link_destination && $href) {
+			$link = $href;
+		} elseif ('post' === $link_destination) {
+			$link = get_permalink();
+		}
+
+		if (!$link) {
+			return $content;
+		}
+
+		$content = $this->convertStringEncoding($content);
+
+		$document = new DOMDocument();
+		libxml_use_internal_errors(true);
+		$document->loadHTML($content, LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
+		$block_outer = $document->documentElement;
+
+		$css_classes = $block_outer->getAttribute('class');
+		$css_classes .= ' wp-block-group--linked';
+
+		$block_outer->setAttribute('class', $css_classes);
+
+		$link_element = $document->createElement('a');
+		$link_element->setAttribute('class', 'wp-block-group__link');
+		$link_element->setAttribute('href', $link);
+		$link_element->setAttribute('target', esc_attr($link_target));
+		$link_element->setAttribute('rel', esc_attr($link_rel));
+		$link_element->setAttribute('aria-hidden', 'true');
+		$link_element->setAttribute('tabindex', '-1');
+		$link_element->textContent = '';
+
+		$block_outer->appendChild($link_element);
+
+		$body = $document->saveHtml($document->getElementsByTagName('body')->item(0));
+		return str_replace(['<body>', '</body>'], '', $body);
+	}
+
+	/**
+	 * PHP 8.2-compatible string conversion.
+	 * Formerly mb_convert_encoding($string, 'HTML-ENTITIES', 'UTF-8')
+	 *
+	 * @param string $string
+	 * @param string $convert_to
+	 * @return string
+	 */
+	private function convertStringEncoding(string $string, $convert_to = 'UTF-8')
+	{
+		return mb_encode_numericentity(
+			htmlspecialchars_decode(
+				htmlentities(
+					$string,
+					ENT_NOQUOTES,
+					$convert_to,
+					false
+				),
+				ENT_NOQUOTES
+			),
+			[0x80, 0x10FFFF, 0, ~0],
+			$convert_to
+		);
+	}
+}
+
+```
+
 ```SCSS
 .wp-block-group {
 	&.wp-block-group--linked {
