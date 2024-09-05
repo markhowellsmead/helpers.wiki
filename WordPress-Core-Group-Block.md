@@ -1,17 +1,8 @@
 ## Adding a link control to the core/group block
 
-Modified from code by [Nick Diego](https://github.com/ndiego/enable-linked-groups/), last updated 5th September 2024.
-
 ### JavaScript
 
 ```javascript
-/**
- * Add a link control to the group block.
- * By Nick Diego https://github.com/ndiego/enable-linked-groups/
- *
- * mhm 5.9.2024
- */
-
 /**
  * External dependencies
  */
@@ -30,7 +21,6 @@ import { useState } from '@wordpress/element';
 /**
  * Add the attributes needed for linked groups.
  *
- * @since 0.1.0
  * @param {Object} settings
  */
 function addAttributes(settings) {
@@ -69,7 +59,6 @@ addFilter('blocks.registerBlockType', 'enable-linked-groups/add-attributes', add
  *
  * @todo Fix the issue where the popover remains open when clicking another block.
  *
- * @since 0.1.0
  * @param {Object} BlockEdit
  */
 function addInspectorControls(BlockEdit) {
@@ -91,7 +80,7 @@ function addInspectorControls(BlockEdit) {
 						ref={setPopoverAnchor}
 						name="link"
 						icon={link}
-						title={__('Link', 'enable-linked-groups')}
+						title={__('Link', 'shp-linked-group-block')}
 						onClick={() => setIsEditingURL(true)}
 						isActive={!!href || linkDestination === 'post' || isEditingURL}
 					/>
@@ -132,14 +121,14 @@ function addInspectorControls(BlockEdit) {
 										<MenuItem
 											icon={page}
 											iconPosition="left"
-											info={__('Use when the Group is located in a Query block.', 'enable-linked-groups')}
+											info={__('Use when the Group is located in a Query block.', 'shp-linked-group-block')}
 											onClick={() =>
 												setAttributes({
 													linkDestination: 'post',
 												})
 											}
 										>
-											{__('Link to current post', 'enable-linked-groups')}
+											{__('Link to current post', 'shp-linked-group-block')}
 										</MenuItem>
 									</MenuGroup>
 								</div>
@@ -150,11 +139,11 @@ function addInspectorControls(BlockEdit) {
 										<span className="enable-linked-groups__link-popover-post-selected-icon">
 											<Icon icon={page} />
 										</span>
-										{__('Linked to current post', 'enable-linked-groups')}
+										{__('Linked to current post', 'shp-linked-group-block')}
 									</div>
 									<Button
 										icon={linkOff}
-										label={__('Remove link', 'enable-linked-groups')}
+										label={__('Remove link', 'shp-linked-group-block')}
 										onClick={() =>
 											setAttributes({
 												linkDestination: undefined,
@@ -176,7 +165,6 @@ addFilter('editor.BlockEdit', 'enable-linked-groups/add-inspector-controls', add
 /**
  * Add linked group classes in the Editor.
  *
- * @since 0.1.0
  * @param {Object} BlockListBlock
  */
 function addClasses(BlockListBlock) {
