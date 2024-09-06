@@ -56,6 +56,7 @@
 * [[Foundation]]
 * [[Gulp]]
 * [[IE11]]
+* [[Isotope]] (filtering lists)
 * [[Lazyload]]
 * [[Lightbox]]
 * [[object-fit]]
