@@ -1,6 +1,6 @@
 ## Modify query parameters
 
-Example: post meta end / expiry date.
+Example: post meta end / expiry date. Don't forget to `return` the `$query` array.
 
 ```php
 add_filter('query_loop_block_query_vars', [$this, 'excludeExpiredPostsFromQueryBlock']);
