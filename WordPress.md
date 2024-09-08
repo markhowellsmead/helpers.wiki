@@ -14,6 +14,7 @@
 ### Core Blocks
 
 * [[Group|WordPress Core Group Block]]
+* [[Query|WordPress Core Query Block]]
 
 ### Block Repository
 
