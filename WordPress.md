@@ -20,7 +20,9 @@
 
 * [WordPress Plugin Repository: Blocks](https://wordpress.org/plugins/browse/block/)
 
-***
+## Reference sites
+
+* [WordPress VIP developer documentation](https://docs.wpvip.com/)
 
 ## Snippets
 
