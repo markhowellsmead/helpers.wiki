@@ -29,21 +29,22 @@ MAILTO="email@example.org"
 
 #### PHP version
 
-* https://www.jemjabella.co.uk/snippet/wordpress-multisite-cron-replacement/
-
 ```php
 <?php
-if ( !defined( 'ABSPATH' ) ) {
-	require_once __DIR__ . '/wp-load.php';
-}
-if ( is_multisite() ) {
-	$sites = get_sites();
+set_time_limit(3600);
 
-	foreach ( $sites as $site ) {
-		wp_remote_get( get_site_url() . $site->path . 'wp-cron.php?doing_wp_cron' );
-		
-		sleep( 3 );
-	}
+if (!defined('ABSPATH')) {
+    require_once __DIR__ . '/wp-load.php';
+}
+if (is_multisite()) {
+    $sites = get_sites();
+
+    foreach ($sites as $site) {
+        $site_url = trailingslashit(get_site_url($site->blog_id));
+        wp_remote_get($site_url . 'wp-cron.php?doing_wp_cron');
+
+        sleep(2);
+    }
 }
 ```
 
