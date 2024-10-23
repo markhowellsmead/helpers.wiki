@@ -3,10 +3,10 @@
  * Plugin equivalent of get_template_part()
  *
  * @param string $file_path
- * @param array|mixed ...$attrs	Variable name follows the convention of core.
+ * @param array ...$attrs		Variable name follows the convention of core.
  * @return void
  */
-public function getTemplatePart(string $file_path, ...$attrs)
+public function getTemplatePart(string $file_path, array ...$attrs)
 {
 
 	if (false === strpos($file_path, '.php')) {
@@ -15,6 +15,8 @@ public function getTemplatePart(string $file_path, ...$attrs)
 
 	$plugin = shp_must_use();
 	$template = "{$plugin->path}/{$file_path}";
+
+	$attrs = $attrs[0] ?? [];
 
 	if (file_exists($template)) {
 		include $template;
