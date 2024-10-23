@@ -4,6 +4,7 @@
 * [[Block filters|WordPress block filters]]
 * [Core blocks @ Github](https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src)
 * [Core block (server-side) customisation](https://gist.github.com/markhowellsmead/946fba77ec48acdb2ba14b41dd39b98f) (since 5.8)
+* [Core blocks: enqueue additional conditional assets](https://github.com/bacoords/example-block-assets/blob/main/example-block-assets.php)
 * [[Custom block alignment]]
 * [Disable/enable blocks](https://developer.wordpress.org/news/2024/01/29/how-to-disable-specific-blocks-in-wordpress/)
 * [get_block_wrapper_attributes](https://developer.wordpress.org/reference/functions/get_block_wrapper_attributes/)
