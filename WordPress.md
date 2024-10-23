@@ -13,9 +13,6 @@
 
 * [[Group|WordPress Core Group Block]]
 * [[Query|WordPress Core Query Block]]
-
----
-
 * [Core blocks @ Github](https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src)
 * [Core block (server-side) customisation](https://gist.github.com/markhowellsmead/946fba77ec48acdb2ba14b41dd39b98f) (since 5.8)
 * [Core blocks: enqueue additional conditional assets](https://github.com/bacoords/example-block-assets/blob/main/example-block-assets.php)
