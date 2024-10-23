@@ -1,23 +1,26 @@
 ```php
 /**
  * Plugin equivalent of get_template_part()
- * Usage: $class_object->getPluginPartial(
  *
- * @param string $name
- * @param array $vars
+ * @param string $file_path
+ * @param array|mixed ...$attrs	Variable name follows the convention of core.
  * @return void
  */
-public function getPluginPartial(string $name, array $args, $path = ''): void
+public function getTemplatePart(string $file_path, ...$attrs)
 {
 
-    if(empty($path)){
-        $path = shp_plugin_get_instance()->dir.'/partials';
-    }
+	if (false === strpos($file_path, '.php')) {
+		$file_path .= '.php';
+	}
 
-    $path = "{$path}/{$name}.php";
+	$plugin = shp_must_use();
+	$template = "{$plugin->path}/{$file_path}";
 
-    // https://developer.wordpress.org/reference/functions/load_template/
-    load_template($path, false, $args);
+	if (file_exists($template)) {
+		include $template;
+	} else {
+		error_log("shp_must_use: Template {$template} not found.");
+	}
 }
 ```
 
