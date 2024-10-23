@@ -53,3 +53,37 @@ if (!function_exists('shp_must_use')) {
 // then call
 shp_must_use(__FILE__);
 ```
+
+## Simplest version of the `Plugin` class
+
+```php
+<?php
+
+namespace SayHello\MustUsePlugin;
+
+class Plugin
+{
+	private static $instance;
+	public $path = '';
+	public $uri = '';
+	public $debug = false;
+
+	public static function getInstance(string $file = '')
+	{
+		if (!isset(self::$instance) && !(self::$instance instanceof Plugin)) {
+			self::$instance = new Plugin();
+			if (!empty($file)) {
+				self::$instance->path = untrailingslashit(plugin_dir_path($file));
+				self::$instance->uri = untrailingslashit(plugin_dir_url($file));
+			}
+
+			if (defined('WP_DEBUG') && WP_DEBUG) {
+				self::$instance->debug = true;
+			}
+		}
+
+		return self::$instance;
+	}
+}
+
+```
