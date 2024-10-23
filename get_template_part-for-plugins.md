@@ -6,7 +6,7 @@
  * @param array ...$attrs		Variable name follows the convention of core.
  * @return void
  */
-public function getTemplatePart(string $file_path, array ...$attrs)
+public function getTemplatePart(string $file_path, array $attrs)
 {
 
 	if (false === strpos($file_path, '.php')) {
