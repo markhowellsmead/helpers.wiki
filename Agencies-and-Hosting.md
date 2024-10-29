@@ -1,3 +1,9 @@
+## Own
+
+* [Say Hello](https://www.sayhello.ch/)
+
+## Others
+
 * [Andi Jacomet](https://www.ahja.ch/)
 * [Armin Oppliger](https://arminoppliger.ch/) (Emmental)
 * [Begasoft](https://www.begasoft.ch/)
