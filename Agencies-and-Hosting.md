@@ -22,3 +22,9 @@
 * [Unic](https://www.unic.com/de/about/locations/bern.html)
 * [webagentur.ch](http://www.webagentur.ch/)
 * [Webwaren](https://www.webwaren.ch/)
+
+## Hosting
+
+* [Cyon](https://www.cyon.ch/) (CH)
+* [Hostpoint](https://www.hostpoint.ch/) (CH)
+* [Clook](https://www.clook.net/) (UK)
