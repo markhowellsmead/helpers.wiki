@@ -1,5 +1,9 @@
 Functions and reference for the WordPress Admin area.
 
+## Various
+
+* [Add a new "patterns” link in WordPress admin](https://github.com/markhowellsmead/helpers/blob/master/wordpress/Adminbereich/AddPatternsLink.php)
+
 ## CSS missing in WordPress Admin
 
 Currently relevant after updating to WordPress 6.3. Flushes all Core CSS files which are cached as transients.
