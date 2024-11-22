@@ -92,6 +92,7 @@
 * [[Search|WordPress search]]
 * [Section styles](https://wpdevelopment.courses/articles/section-styles/)
 * [[Shell scripts|WordPress Shell Scripts]]
+* [[Site Editor|WordPress Site Editor]]
 * [[Snippets|WordPress Snippets]]
 * [[SVN|WordPress Subversion repository]]
 * [[tax_query]] examples
