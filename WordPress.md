@@ -24,6 +24,7 @@
 
 ## Reference sites
 
+* [WordPress Design System Figma library](https://make.wordpress.org/design/2024/11/07/announcing-the-new-wordpress-design-system-figma-library/)
 * [WordPress VIP developer documentation](https://docs.wpvip.com/)
 
 ## Snippets
