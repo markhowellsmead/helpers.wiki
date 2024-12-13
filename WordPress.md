@@ -68,7 +68,7 @@
 * [[Gravity Forms]]
 * [[Gutenberg]]
 * [[Gutenberg Patterns]]
-* [[Images / Media]]
+* [[Images / Media|WordPress Images and Media]]
 * [[LazyLoad Posts|WordPress-LazyLoad-Posts]]
 * [[loadCSS]]
 * [[Login form|WordPress login form]]
