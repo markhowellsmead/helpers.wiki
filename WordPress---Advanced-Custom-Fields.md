@@ -2,6 +2,12 @@
 
 By using the plugin's import and export functions, you can easily create reusable configuration files in JSON format, which can defined once and then copied between projects.
 
+## Unlock a form 
+
+For example, when bailing from an unsuccessful custom validation within the `success` callback on `acf.validateForm`. (Remember to pass the jQuery form object, not the DOM element.)
+
+    acf.unlockForm($form);
+
 ## Field types for PHP
 
 * [[Advanced Custom Fields - PHP field types]]
