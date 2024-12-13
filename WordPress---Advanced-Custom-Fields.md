@@ -6,6 +6,12 @@ By using the plugin's import and export functions, you can easily create reusabl
 
 For example, when bailing from an unsuccessful custom validation within the `success` callback on `acf.validateForm`. (Remember to pass the jQuery form object, not the DOM element.)
 
+Lock it before the custom checks.
+
+    acf.lockForm($form);
+
+Then unlock it again as appropriate.
+
     acf.unlockForm($form);
 
 ## Field types for PHP
