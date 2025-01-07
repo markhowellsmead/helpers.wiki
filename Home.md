@@ -31,6 +31,10 @@
 * https://www.arillo.ch/de/projects/fizzen-karriere
 * https://www.bold.ch/
 
+#### UI libraries
+
+* https://ui.shadcn.com/
+
 ### Development
 * [[Google Services]]
 * [Local by Flywheel](https://local.getflywheel.com/)
