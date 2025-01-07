@@ -1,3 +1,8 @@
+## References
+
+* https://www.npmjs.com/package/@atproto/api
+
+
 ## Create post
 
 ```javascript
