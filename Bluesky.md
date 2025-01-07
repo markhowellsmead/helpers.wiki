@@ -1,6 +1,7 @@
 ## References
 
 * https://www.npmjs.com/package/@atproto/api
+* https://github.com/bluesky-social/atproto/blob/main/packages/api/README.md
 
 
 ## Create post
