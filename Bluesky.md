@@ -6,6 +6,7 @@ import { AtpAgent } from '@atproto/api';
 const agent = new AtpAgent({
 	service: 'https://bsky.social',
 });
+
 await agent.login({
 	identifier: 'handle.example.com',
 	password: 'my-app-password',
