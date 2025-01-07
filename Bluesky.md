@@ -21,14 +21,14 @@ await agent.post({
 
 ## Delete old posts
 
-…which were created before a certain date.
+…which were created before a certain date. Created 8.1.2025.
 
 ```javascript
 import { AtpAgent } from '@atproto/api';
 
 const IDENTIFIER = ''; // Your Bluesky handle
 const PASSWORD = ''; // Your application password
-const ACTOR = 'did:plc:…………';
+const ACTOR = 'did:plc:…………'; // I got it from the source code of my profile page, there may be a better way!
 const DATELIMIT = '2024-11-01T00:00:00Z';
 
 const deleteOldestPosts = async () => {
