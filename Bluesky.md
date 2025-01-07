@@ -3,13 +3,16 @@
 ```javascript
 import { AtpAgent } from '@atproto/api';
 
+const IDENTIFIER = ''; // Your Bluesky handle
+const PASSWORD = ''; // Your application password
+
 const agent = new AtpAgent({
 	service: 'https://bsky.social',
 });
 
 await agent.login({
-	identifier: 'handle.example.com',
-	password: 'my-app-password',
+	identifier: IDENTIFIER,
+	password: PASSWORD,
 });
 
 await agent.post({
