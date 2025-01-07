@@ -1,9 +1,9 @@
 ## Create post
 
 ```javascript
-import { BskyAgent } from '@atproto/api';
+import { AtpAgent } from '@atproto/api';
 
-const agent = new BskyAgent({
+const agent = new AtpAgent({
 	service: 'https://bsky.social',
 });
 await agent.login({
