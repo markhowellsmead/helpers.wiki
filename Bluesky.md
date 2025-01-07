@@ -21,7 +21,7 @@ await agent.post({
 
 ## Delete old posts
 
-…which were created before a certain date. Created 8.1.2025.
+…which were created before a certain date. You might need to run this multiple times if there are a lot of entries to delete. Script created 8.1.2025.
 
 ```javascript
 import { AtpAgent } from '@atproto/api';
@@ -69,10 +69,8 @@ const deleteOldestPosts = async () => {
         let forDeletion = [];
         const dateLimit = new Date(DATELIMIT);
 
-        console.log(allPosts);
-
         allPosts.forEach(post => {
-            // add post to forDeletion array if it is older than 2024-11-01
+            // add post to forDeletion array if it is older than DATELIMIT
             let createdAt = new Date(post?.post?.record?.createdAt);
             if (createdAt < dateLimit) {
                 //console.log('createdAt', createdAt);
