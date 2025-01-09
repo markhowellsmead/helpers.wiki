@@ -1,5 +1,7 @@
 ## Append HTML string as node to existing document
 
+Since 9th January 2025, the `appendHTML` method no longer converts the incoming HTML to UTF-8. It's assumed that the string already uses this encoding.
+
 ```php
 <?php
 
@@ -25,9 +27,9 @@ class DomDocument
 	 */
 	public function appendHTML(DOMNode $parent, string $html)
 	{
-		$tmpDoc = new GlobalDOMDocument();
-		$tmpDoc->loadHTML(mb_convert_encoding($html, 'HTML-ENTITIES', 'UTF-8'));
-		foreach ($tmpDoc->getElementsByTagName('body')->item(0)->childNodes as $node) {
+		$document = new GlobalDOMDocument();
+		$document->loadHTML($html);
+		foreach ($document->getElementsByTagName('body')->item(0)->childNodes as $node) {
 			$node = $parent->ownerDocument->importNode($node, true);
 			$parent->appendChild($node);
 		}
