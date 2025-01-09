@@ -54,16 +54,19 @@ class Block
 
 	public function render($html, $block)
 	{
-		$className = $block['attrs']['className'] ?? '';
 
-		if (strpos($className, 'is-style-webcam') === false) {
+		if (empty($html) || !mb_detect_encoding($html, 'UTF-8', true)) {
+			return $html;
+		}
+
+		if (strpos($block['attrs']['className'] ?? '', 'is-style-webcam') === false) {
 			return $html;
 		}
 
 		libxml_use_internal_errors(true);
 		$document = new DOMDocument();
-		$content = $this->convertStringEncoding($html);
-		$document->loadHTML($content);
+		$document->loadHTML('<?xml encoding="UTF-8">' . $html, LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
+
 		$xpath = new DOMXPath($document);
 		$nodeList = $xpath->query('//img');
 
@@ -72,33 +75,9 @@ class Block
 			$node->setAttribute('src', $new_src);
 		}
 
-		$body = $document->saveHtml($dom->getElementsByTagName('body')->item(0));
-		return str_replace(['<body>', '</body>'], '', $body);
-	}
+		libxml_clear_errors();
 
-	/**
-	 * PHP 8.2-compatible string conversion.
-	 * Formerly mb_convert_encoding($string, 'HTML-ENTITIES', 'UTF-8')
-	 *
-	 * @param string $string
-	 * @param string $convert_to
-	 * @return string
-	 */
-	private function convertStringEncoding(string $string, $convert_to = 'UTF-8')
-	{
-		return mb_encode_numericentity(
-			htmlspecialchars_decode(
-				htmlentities(
-					$string,
-					ENT_NOQUOTES,
-					$convert_to,
-					false
-				),
-				ENT_NOQUOTES
-			),
-			[0x80, 0x10FFFF, 0, ~0],
-			$convert_to
-		);
+		return str_replace('<?xml encoding="UTF-8">','', $document->saveHTML());
 	}
 }
 
