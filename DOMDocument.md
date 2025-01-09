@@ -37,9 +37,15 @@ class DomDocument
 
 ## Revising the content of a block's HTML
 
-This version is from 9th January 2025. I added `LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD` so that the DomDocument's HTML doesn't contain artificially-added `html` and `body` tags, which makes the parsing and return a bit cleaner. When using this method, make sure that the node search is correct when using `$document->documentElement` (in reference to the root element).
+This version is from 9th January 2025. I added `LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD` so that the DomDocument's HTML doesn't contain artificially-added `html` and `body` tags, which makes the parsing and return a bit cleaner. 
+
+When using this method, make sure that the node search is correct when using `$document->documentElement` (in reference to the root element).
 
 When returning the HTML in the event that it has been changed, I've ensured that I remove the prefix `'<?xml encoding="UTF-8">'` (which I add in order to ensure maintained correct encoding) from the returned string. This isn't strictly necessary, but ensures that the source code remains clean.
+
+### Encoding
+
+Finally, I removed the former method to convert the encoding of the HTML to UTF-8. My projects always use UTF-8, so I've ensured that the function simply doesn't run on HTML strings which are using a different encoding.
 
 ```php
 <?php
