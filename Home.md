@@ -6,6 +6,10 @@
 * [[Security]]
 * [[Ideas]]
 
+### Jimdo
+
+* [Download full-size images from a Jimdo page containing galleries](https://gist.github.com/markhowellsmead/15661e90d4d72f10c36ebdab7d3a0a2a)
+
 ### API
 
 * [[Bluesky]]
