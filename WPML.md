@@ -50,8 +50,14 @@ public function registerACFStrings()
 			if (is_array($fields) && count($fields)) {
 				foreach ($fields as $field) {
 					do_action('wpml_register_single_string', 'ACF Labels', $field['label'], $field['label']);
-					do_action('wpml_register_single_string', 'ACF Messages', $field['message'], $field['message']);
 					do_action('wpml_register_single_string', 'ACF Instructions', $field['instructions'], $field['instructions']);
+
+					if ($field['type'] === 'group' && !empty($field['sub_fields'] ?? [])) {
+						foreach ($field['sub_fields'] as $sub_field) {
+							do_action('wpml_register_single_string', 'ACF Labels', $sub_field['label'], $sub_field['label']);
+							do_action('wpml_register_single_string', 'ACF Instructions', $sub_field['instructions'], $sub_field['instructions']);
+						}
+					}
 				}
 			}
 		}
