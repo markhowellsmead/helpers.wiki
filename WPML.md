@@ -80,7 +80,6 @@ add_filter('acf/load_field', [$this, 'translateAcfFieldLabel']);
 public function translateAcfFieldLabel(array $field)
 {
 	$field['label'] = apply_filters('wpml_translate_single_string', $field['label'], 'ACF Labels', $field['label']);
-	$field['message'] = apply_filters('wpml_translate_single_string', $field['message'], 'ACF Messages', $field['message']);
 	$field['instructions'] = apply_filters('wpml_translate_single_string', $field['instructions'], 'ACF Instructions', $field['instructions']);
 	return $field;
 }
