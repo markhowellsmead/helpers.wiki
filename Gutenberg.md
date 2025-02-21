@@ -43,6 +43,10 @@ Run `wp.blocks.getBlockTypes().forEach(function (data) {console.log(data.name);}
 
 Run `wp.data.select('core/editor').getBlocks()` in the browser console when the editor is open.
 
+### Get a single block.
+
+Run `wp.data.select( 'core/block-editor' ).getBlock('d8cbffe7-d7f1-48cf-ba30-fea9426e2903')` (where d8cbffe7-d7f1-48cf-ba30-fea9426e2903 is the block ID) in the browser console when the editor is open.
+
 ### Alignment
 
 To force a block to only be available with *full* or *wide* alignment…
