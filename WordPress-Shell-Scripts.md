@@ -27,6 +27,7 @@ rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/plugins/ ./wp-conten
 rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/themes/ ./wp-content/themes --exclude=".DS_Store" --exclude=sht*
 
 sh replacedomains.sh
+sh herdlink.sh
 
 wp plugin deactivate ithemes-security-pro matomo wp-health --network --uninstall
 ```
