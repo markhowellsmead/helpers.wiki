@@ -12,6 +12,25 @@ done
 
 ## fromlive.sh
 
+```bash
+#!/bin/bash
+SSH_SERVER="****@*******"
+WEBROOT="/******"
+DOMAIN_LIVE="www.example.ch"
+DOMAIN_DEV="www.example.test"
+
+ssh $SSH_SERVER -A -p 2121 "cd $WEBROOT && ~/bin/wp db export - | gzip" > db.sql.gz && gunzip db.sql.gz && wp db import db.sql && wp search-replace $DOMAIN_LIVE $DOMAIN_DEV --all-tables && rm db.sql
+
+rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/uploads/ ./wp-content/uploads --exclude=".DS_Store" --exclude="*.wpress" --delete
+rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/languages/ ./wp-content/languages --exclude=".DS_Store" --delete
+rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/plugins/ ./wp-content/plugins --exclude=".DS_Store" --exclude=shp*
+rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/themes/ ./wp-content/themes --exclude=".DS_Store" --exclude=sht*
+
+sh replacedomains.sh
+
+wp plugin deactivate ithemes-security-pro matomo wp-health --network --uninstall
+```
+
 ## replacedomains.sh
 
 Replace all .ch domains with the equivalent .test domains in a local multisite environment.
