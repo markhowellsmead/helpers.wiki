@@ -63,7 +63,7 @@ for SITE in $SITES; do
 done
 
 echo "All domains updated."
-````
+```
 
 ### Herd link
 
