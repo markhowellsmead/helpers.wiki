@@ -64,3 +64,27 @@ done
 
 echo "All domains updated."
 ````
+
+### Herd link
+
+Create links (aliases) for all multisite domains in the current project.
+
+```bash
+#!/bin/bash
+
+# Ensure WP-CLI is installed
+if ! command -v wp &> /dev/null; then
+    echo "Error: WP-CLI is not installed."
+    exit 1
+fi
+
+# Get all site URLs in the network
+SITES=$(wp site list --field=url)
+
+# Output each domain prefixed with "herd link"
+echo "Multisite Domains:"
+for SITE in $SITES; do
+    DOMAIN=$(echo "$SITE" | awk -F/ '{print $3}')
+    echo "herd link $DOMAIN"
+done
+```
