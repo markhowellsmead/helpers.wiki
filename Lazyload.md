@@ -1,6 +1,6 @@
 ## Images
 
-## Say Hello logic
+### Say Hello logic
 
 Reworked 6.3.2025. So much easier and more reliable! Only use where the old image loading logic is still in place. Replace the old lazysizes script with this version. No HTML modifications necessary.
 
