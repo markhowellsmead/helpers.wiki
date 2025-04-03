@@ -74,6 +74,7 @@
 * [[Masonry]]
 * [[mmenu.js]]
 * [[Navigation]]
+* [[Parallax]]
 * [[nl2br in JavaScript]]
 * [Promises in IE11](https://www.npmjs.com/package/promise-polyfill)
 * [[PWA]]
