@@ -10,7 +10,7 @@ DOMAIN1_DEV=""
 DB_USER=""
 DB_PASSWORD=""
 DB_NAME=""
-TODAY=$(date +%Y-%m-%d-%H-%M-%S)
+TODAY=$(date +%Y%m%d-%H:%M:%S)
 DUMP_NAME="${DB_NAME}_${TODAY}.sql"
 
 # Dump DB on remote server
