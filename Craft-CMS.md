@@ -4,7 +4,7 @@
 #!/bin/bash
 SSH_SERVER=""
 REMOTE_PORT=""
-WEBROOT="/httpdocs"
+WEBROOT=""
 DOMAIN1_LIVE=""
 DOMAIN1_DEV=""
 DB_USER=""
