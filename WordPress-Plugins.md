@@ -15,6 +15,10 @@
 
 * [Export media with selected content](https://wordpress.org/plugins/export-media-with-selected-content/) - allows support for transferring Posts and Pages with their Post Thumbnails.
 
+## Gravity Forms
+
+* [Notification Attachments for Gravity Forms](https://wordpress.org/plugins/notification-attachments-for-gravity-forms/)
+
 ## Media management
 
 * [Custom Upload Dir](https://wordpress.org/plugins/custom-upload-dir/)
