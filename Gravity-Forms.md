@@ -100,6 +100,47 @@ add_action('gform_pre_submission', function () {
 }, 10);
 ```
 
+## Custom settings field
+
+9.7.2025
+
+```php
+add_filter('gform_form_settings_fields', [$this, 'addFormSetting'], 10, 2);
+add_filter('gform_pre_form_settings_save', [$this, 'saveFormSettings']);
+
+…
+
+public function addFormSetting($fields, $form)
+{
+	$fields[] = [
+		'title'  => __('E-Mail-Einstellungen', 'shp_isource_events'),
+		'fields' => [
+			[
+				'type'    => 'checkbox',
+				'label'   => __('Globale E-Mail-Domains unterbinden', 'shp_isource_events'),
+				'name'    => 'sht_isource_suppress_global_email_domains',
+				'choices' => [
+					[
+						'label'    => __('Ja', 'shp_isource_events'),
+						'name'     => 'sht_isource_suppress_global_email_domains',
+						'value'    => 'enabled',
+						'selected' => rgar($form, 'sht_isource_suppress_global_email_domains') === true
+					]
+				]
+			]
+		]
+	];
+
+	return $fields;
+}
+
+public function saveFormSettings($form)
+{
+	$form['sht_isource_suppress_global_email_domains'] = rgpost('sht_isource_suppress_global_email_domains') === 'on' ? true : false;
+	return $form;
+}
+```
+
 ## Create custom field
 
 To create a custom Gravity Forms field, you need to add a button to the backend interface, so that the user can pull the field into the form configuration. Then you need to define a (single) custom field function which outputs the HTML in both the frontend and backend. Use the helper function `GFCommon::is_form_editor()` to switch HTML outputs for frontend and backend.
