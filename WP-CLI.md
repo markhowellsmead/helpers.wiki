@@ -24,7 +24,7 @@ If you get a socket error on the live server, first check that you're using the 
     if ( defined( 'WP_CLI' ) && WP_CLI ) {
         define('DB_HOST', '127.0.0.1:3306');
     } else {
-        define('DB_HOST', 'localhost:3306');
+        define('DB_HOST', 'localhost');
     }
 
 ## Transfer WordPress database 
