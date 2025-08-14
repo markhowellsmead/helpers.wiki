@@ -139,6 +139,7 @@
 * [[nginx]]
 * [[Node and NPM]]
 * [[PDF]]
+* [[PHPStan]]
 * [[Rsync]]
 * [[SCP]]
 * [[SSH]]
