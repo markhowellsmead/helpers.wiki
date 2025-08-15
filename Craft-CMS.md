@@ -4,6 +4,14 @@ Sites run via Docker (DDEV).
 
 * https://craftcms.com/docs/5.x/install.html
 
+### Database connections with DDEV
+
+    CRAFT_DB_SERVER=db
+    CRAFT_DB_PORT=3306
+    CRAFT_DB_DATABASE=db
+    CRAFT_DB_USER=db
+    CRAFT_DB_PASSWORD=db
+
 ## Mailpit
 
 * https://mysite.ddev.site:8026/
