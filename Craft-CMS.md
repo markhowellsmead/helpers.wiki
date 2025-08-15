@@ -30,4 +30,6 @@ If you're using ddev to run the local site, call e.g. `ddev craft help` and *not
 
 ## Download site to local via command line
 
-A work in progress. The code at https://github.com/markhowellsmead/helpers/blob/master/Craft%20CMS/fromlive.sh will be maintained.
+A work in progress. Get a starter Craft CMS site up-and-running first using DDEV and then pull the live site down into that installation.
+
+The code at https://github.com/markhowellsmead/helpers/blob/master/Craft%20CMS/fromlive.sh will be maintained.
