@@ -1,8 +1,12 @@
 ## Installation
 
-Sites run via Docker.
+Sites run via Docker (DDEV).
 
 * https://craftcms.com/docs/5.x/install.html
+
+## Mailpit
+
+* https://mysite.ddev.site:8026/
 
 ## Download site to local via command line
 
