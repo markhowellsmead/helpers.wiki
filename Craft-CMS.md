@@ -10,6 +10,12 @@ Sites run via Docker (DDEV).
 
 ## Craft CLI
 
+### Commands
+
+* https://craftcms.com/docs/5.x/reference/cli.html
+
+### Errors
+
     Exception 'craft\errors\DbConnectException' with message 'Craft CMS can’t connect to the database.'
 
 If you're using ddev to run the local site, call e.g. `ddev craft help` and *not* `php craft help`.
