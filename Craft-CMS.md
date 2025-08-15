@@ -1,3 +1,9 @@
+## Installation
+
+Sites run via Docker.
+
+* https://craftcms.com/docs/5.x/install.html
+
 ## Download site to local via command line
 
 ```bash
