@@ -8,6 +8,12 @@ Sites run via Docker (DDEV).
 
 * https://mysite.ddev.site:8026/
 
+## Craft CLI
+
+    Exception 'craft\errors\DbConnectException' with message 'Craft CMS can’t connect to the database.'
+
+If you're using ddev to run the local site, call e.g. `ddev craft help` and *not* `php craft help`.
+
 ## Download site to local via command line
 
 ```bash
