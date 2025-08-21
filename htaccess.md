@@ -59,42 +59,45 @@ RewriteRule ^(.*)$ https://example.org/$1 [L,R=301]
 ````
 
 ## Custom expiry length
-@ 13.6.2019 - SH
+@ 21.8.2025 - SH
 
 ```bash
-### marker BROWSER CACHE start ###
+### SAY HELLO BROWSER CACHE start ###
 <IfModule mod_expires.c>
-ExpiresActive on
-ExpiresByType image/x-icon "access plus 1 year"
-ExpiresByType image/vnd.microsoft.icon "access plus 1 year"
-ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresActive on
 
-ExpiresByType image/jpg "access plus 1 year"
-ExpiresByType image/jpeg "access plus 1 year"
-ExpiresByType image/png "access plus 1 year"
-ExpiresByType image/gif "access plus 1 year"
-ExpiresByType image/webp "access plus 1 year"
+  # Images
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png  "access plus 1 year"
+  ExpiresByType image/gif  "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/avif "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
 
-ExpiresByType video/ogg "access plus 1 year"
-ExpiresByType audio/ogg "access plus 1 year"
-ExpiresByType video/mp4 "access plus 1 year"
-ExpiresByType video/webm "access plus 1 year"
+  # Fonts
+  ExpiresByType font/ttf   "access plus 1 year"
+  ExpiresByType font/woff  "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/vnd.ms-fontobject "access plus 1 year"
 
-ExpiresByType text/css "access plus 1 year"
-ExpiresByType text/javascript "access plus 1 year"
-ExpiresByType application/javascript "access plus 1 year"
-ExpiresByType application/x-javascript "access plus 1 year"
+  # CSS & JS
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
 
-ExpiresByType application/x-font-ttf "access plus 1 year"
-ExpiresByType application/x-font-woff "access plus 1 year"
-ExpiresByType application/font-woff "access plus 1 year"
-ExpiresByType application/font-woff2 "access plus 1 year"
-ExpiresByType application/vnd.ms-fontobject "access plus 1 year"
-ExpiresByType font/ttf "access plus 1 year"
-ExpiresByType font/woff "access plus 1 year"
-ExpiresByType font/woff2 "access plus 1 year"
+  # Media
+  ExpiresByType video/mp4  "access plus 1 year"
+  ExpiresByType video/webm "access plus 1 year"
+  ExpiresByType video/ogg  "access plus 1 year"
+  ExpiresByType audio/ogg  "access plus 1 year"
 </IfModule>
-### marker BROWSER CACHE end ###
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|gif|jpe?g|png|webp|svg|ico|woff2?|ttf|eot|mp4|webm|ogg)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+### SAY HELLO BROWSER CACHE end ###
 ```
 
 ## Google Analytics campaign
