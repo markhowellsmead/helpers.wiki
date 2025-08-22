@@ -1,4 +1,4 @@
-## Install WP CLI
+## Install WP CLI
 
     curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar
     mv wp-cli.phar wp
