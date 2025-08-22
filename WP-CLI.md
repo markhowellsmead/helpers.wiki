@@ -1,3 +1,19 @@
+## Install WP CLI
+
+    curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar
+    mv wp-cli.phar wp
+    chmod +x wp
+    vim ~/.bash_profile
+
+and insert
+
+    PATH=$PATH:$HOME/bin
+    export PATH
+
+then
+
+    source ~/.bash_profile
+
 ## Installing and using WP CLI in a Vagrant box
 See [[Vagrant#wp-cli]].
 
