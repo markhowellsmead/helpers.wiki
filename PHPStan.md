@@ -31,4 +31,5 @@ parameters:
     - node_modules/*
   scanDirectories:
     - ../../plugins
+    - ./dist/vendor
 ```
