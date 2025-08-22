@@ -93,7 +93,7 @@ RewriteRule ^(.*)$ https://example.org/$1 [L,R=301]
 </IfModule>
 
 <IfModule mod_headers.c>
-  <FilesMatch "\.(css|js|gif|jpe?g|png|webp|svg|ico|woff2?|ttf|eot|mp4|webm|ogg)$">
+  <FilesMatch "\.(css|js|gif|jpe?g|png|webp|svg|avif|ico|woff2?|ttf|eot|mp4|webm|ogg)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
 </IfModule>
