@@ -3,12 +3,8 @@
     curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar
     mv wp-cli.phar wp
     chmod +x wp
-    vim ~/.bash_profile
-
-and insert
-
-    PATH=$PATH:$HOME/bin
-    export PATH
+    echo 'PATH=$PATH:$HOME/bin' >> ~/.bash_profile
+    echo 'export PATH' >> ~/.bash_profile
 
 then
 
