@@ -9,4 +9,4 @@
 
 ## Other examples
 
-* https://digitalparking.test/
+* https://digitalparking.ch/
