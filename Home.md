@@ -17,6 +17,7 @@
 ### Accessibility
 
 * https://contrast-checker.indigotree.co.uk/
+* https://ruitina.com/apca-accessible-colour-contrast/
 
 ### API
 
@@ -61,7 +62,6 @@
 * [[Woocommerce]]
 
 ### Front end
-* [[Accessibility]]
 * [[Animation]]
 * [[BEM]] (as in use for my projects)
 * [[Breakpoints]]
