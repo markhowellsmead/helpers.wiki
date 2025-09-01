@@ -21,6 +21,7 @@
 ### Block Repository
 
 * [WordPress Plugin Repository: Blocks](https://wordpress.org/plugins/browse/block/)
+* [[Disable Block Repository]]
 
 ## Reference sites
 
