@@ -391,3 +391,24 @@ registerBlockType(block_name, {
 	},
 });
 ```
+
+## Remove “Edit Website” link from admin bar
+
+The link to "Edit Website” can be confusing for users. This will remove it according to user role; in this example, if the user is in a multisite environment but not a super user.
+
+```php
+add_action('admin_bar_menu', [$this, 'adminBar'], 999); // Priority is important
+…
+/**
+ * Filter the admin bar.
+ *
+ * @param WP_Admin_Bar $wp_admin_bar Passed by reference.
+ * @return void
+ */
+public function adminBar(WP_Admin_Bar $wp_admin_bar): void
+{
+	if (is_multisite() && !is_super_admin()) {
+		$wp_admin_bar->remove_node('site-editor');
+	}
+}
+```
