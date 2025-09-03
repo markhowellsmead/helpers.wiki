@@ -6,7 +6,7 @@ Sites run via Docker (DDEV).
 
 ### Startup local
 
-* Start Docker app, then start the matching container. Each container includes the db and web servers.
+* Start Docker Desktop, then start the matching container. Each container includes the db and web servers.
 * Run `ddev start` on the command line. Because DDEV doesn’t auto-start your project containers just by starting Docker Desktop. You have to do this for each project, which tells Traefik to register the services and bring up web/db.
 * Call site in the browser using the domain defined in the env file `.ddev/.env.web` (from the webroot).
 
