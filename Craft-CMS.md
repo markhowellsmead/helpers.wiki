@@ -4,6 +4,11 @@ Sites run via Docker (DDEV).
 
 * https://craftcms.com/docs/5.x/install.html
 
+### Startup local
+
+* Start Docker app, then start the matching container. Each container includes the db and web servers.
+* Call site in the browser using the domain defined in the env file `.ddev/.env.web` in the webroot.
+
 ### Database connections with DDEV
 
     CRAFT_DB_SERVER=db
