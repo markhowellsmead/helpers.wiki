@@ -39,3 +39,11 @@ If you're using ddev to run the local site, call e.g. `ddev craft help` and *not
 A work in progress. Get a [starter Craft CMS site](https://craftcms.com/docs/5.x/install.html) up-and-running first using [DDEV](https://ddev.com/) and then pull the live site down into that installation.
 
 The code at https://github.com/markhowellsmead/helpers/blob/master/Craft%20CMS/fromlive.sh will be maintained.
+
+## Remote Backups
+
+Automated off-site backups of a Craft CMS website.
+
+* [Remote Backup pluign](https://plugins.craftcms.com/remote-backup)
+* [Configuration for Google Drive](https://craft-plugins.timmyomahony.com/remote-backup/docs/google-drive)
+* [Client Auth / credentials management at Google](https://console.cloud.google.com/apis/credentials)
