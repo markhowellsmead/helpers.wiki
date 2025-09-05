@@ -35,7 +35,7 @@ parameters:
     - ./
     - ./vendor
     - ../../plugins/
-    - ../../themes/sht*
+    - ../../themes/
     - ./dist/vendor # only if in the current project
   scanFiles:
         - %rootDir%/../../php-stubs/wordpress-stubs/wordpress-stubs.php
