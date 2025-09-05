@@ -7,7 +7,9 @@ As used in a WordPress Theme.
 	"require-dev": {
 		"phpstan/phpstan": "^2.1",
 		"szepeviktor/phpstan-wordpress": "^2.0",
-		"phpstan/extension-installer": "^1.4"
+		"phpstan/extension-installer": "^1.4",
+		"php-stubs/wordpress-stubs": "^6.8",
+		"php-stubs/wp-cli-stubs": "^2.12"
 	},
 	"config": {
 		"allow-plugins": {
