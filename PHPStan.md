@@ -32,6 +32,15 @@ parameters:
     - vendor/*
     - node_modules/*
   scanDirectories:
-    - ../../plugins
-    - ./dist/vendor
+    - ./
+    - ./vendor
+    - ../../plugins/
+    - ../../themes/sht*
+    - ./dist/vendor # only if in the current project
+  scanFiles:
+        - %rootDir%/../../php-stubs/wordpress-stubs/wordpress-stubs.php
+        - %rootDir%/../../php-stubs/wp-cli-stubs/wp-cli-stubs.php
+        - %rootDir%/../../php-stubs/wp-cli-stubs/wp-cli-commands-stubs.php
+        - %rootDir%/../../php-stubs/wp-cli-stubs/wp-cli-i18n-stubs.php
+        - %rootDir%/../../php-stubs/wp-cli-stubs/wp-cli-tools-stubs.php
 ```
