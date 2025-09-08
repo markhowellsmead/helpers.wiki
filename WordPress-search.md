@@ -6,3 +6,4 @@
 
 * [WP Search with Algolia](https://wordpress.org/plugins/wp-search-with-algolia/)
 * [Integrating WP Search with Algolia: Settings and Configurations for WooCommerce](https://webdevstudios.com/2022/09/13/wp-search-with-algolia-settings-configurations-woocommerce/)
+* [Ask AI configuration](https://dashboard.algolia.com/apps/DK1R20ICQX/ask-ai)
