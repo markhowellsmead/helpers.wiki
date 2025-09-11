@@ -2,4 +2,6 @@ Complianz is a third-party solution and plugin for [[WordPress]] which allows t
 
 ### Adding custom scripts
 
-For example, Google Tag Manager or GTM. You can usually allow Complianz to do its thing by using it to add GTM to the site. However, this only works if you are **only** using GTM in this way. If you already have e.g. [[Matomo]] in place, then you'll need to add the JavaScript manually. Do this through the _Integrations_ » _Script Center_: add a new third-party script entry, name it _Google Tag Manager_ and assign it the category Statistics_. The script added here should be JavaScript **only** (no HTML tags). To check it's working and only running when the Complianz agreement cookie has been set, add a `console.log` to the JavaScript, which will then appear in the console.
+For example, Google Tag Manager or GTM. You can usually allow Complianz to do its thing by using it to add GTM to the site. However, this only works if you are **only** using GTM and no other statistical plugin. If you already have e.g. [[Matomo]] in place, then you'll need to add the JavaScript manually. 
+
+Do so through the _Integrations_ » _Script Center_: add a new third-party script entry, name it _Google Tag Manager_ and assign it the category Statistics_. The script added here should be JavaScript **only** (no HTML tags). To check it's working and only running when the Complianz agreement cookie has been set, add a `console.log` to the JavaScript, which will then appear in the console.
