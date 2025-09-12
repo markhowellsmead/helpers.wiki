@@ -1,5 +1,10 @@
 A list of reference websites for various web-related technologies.
 
+## Design
+
+* https://srstaffing.com/
+* https://www.frazerjones.com/
+
 ## Components
 
 * [Atomic Design](http://atomicdesign.bradfrost.com/) by Brad Frost.
