@@ -5,9 +5,6 @@
     chmod +x wp
     echo 'PATH=$PATH:$HOME/bin' >> ~/.bash_profile
     echo 'export PATH' >> ~/.bash_profile
-
-then
-
     source ~/.bash_profile
 
 ## Installing and using WP CLI in a Vagrant box
