@@ -7,7 +7,7 @@
 
 ### Cookie banner plugins
 
-* https://de.wordpress.org/plugins/cookie-law-info/
+* https://de.wordpress.org/plugins/cookie-law-info/ (note [price plans](https://www.cookieyes.com/pricing/) which will probably apply)
 
 ### Local stats with optional deactivation of cookies/user tracking
 
