@@ -1,5 +1,7 @@
 Complianz is a third-party solution and plugin for [[WordPress]] which allows the easy addition of a decent and configurable cookie banner to a website.
 
+See also: [[Google Tag Manager]]  / [[Google Analytics]].
+
 ### Adding custom scripts
 
 For example, Google Tag Manager or GTM. You can usually allow Complianz to do its thing by using it to add GTM to the site. However, this only works if you are **only** using GTM and no other statistical plugin. If you already have e.g. [[Matomo]] in place, then you'll need to add the JavaScript manually. 
