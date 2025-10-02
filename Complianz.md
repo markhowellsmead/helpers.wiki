@@ -1,5 +1,11 @@
 Complianz is a third-party solution and plugin for [[WordPress]] which allows the easy addition of a decent and configurable cookie banner to a website.
 
+## Google Analytics / Google Tag Manager
+
+When using the Google Site Kit plugin with its own embedding logic, add the WP Consent API plugin to the site. 
+
+If the Complianz settings are configured so that analytics scripts may be declined, then the scripts will still be loaded from Google and the ping will still be sent. Without consent the data is discarded and does not appear in the GA reports. ([Source](https://wordpress.org/support/topic/server-requests-are-made-to-google-analytics-even-if-consent-is-declined/)).
+
 See also: [[Google Tag Manager]]  / [[Google Analytics]].
 
 ### Adding custom scripts
