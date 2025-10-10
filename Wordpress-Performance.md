@@ -1,3 +1,7 @@
+## Blog posts
+
+* https://www.jemjabella.co.uk/2019/10-micro-optimisations-for-a-faster-wordpress-website/
+
 ## Code Profiler
 
 ```bash
