@@ -1,9 +1,21 @@
 ## Install WP CLI
 
+Regular:
+
     curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar
     mv wp-cli.phar wp
     chmod +x wp
     echo 'PATH=$PATH:$HOME/bin' >> ~/.bash_profile
+    echo 'export PATH' >> ~/.bash_profile
+    source ~/.bash_profile
+
+If ~/bin not writable:
+
+    mkdir ~/sayhellobin && cd ~/sayhellobin
+    curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar
+    mv wp-cli.phar wp
+    chmod +x wp
+    echo 'PATH=$PATH:$HOME/sayhellobin' >> ~/.bash_profile
     echo 'export PATH' >> ~/.bash_profile
     source ~/.bash_profile
 
