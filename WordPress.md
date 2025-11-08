@@ -31,6 +31,7 @@
 ## Snippets
 
 * [[Kadence]]
+* [Restrict blocks by context / post type[(https://developer.wordpress.org/news/snippets/limiting-allowed-blocks-without-breaking-the-site-editor/)
 * [Update post template using PHP](https://gist.github.com/markhowellsmead/3f35a15676ec0999f4e7a772f903e592)
 
 ***
