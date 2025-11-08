@@ -16,7 +16,7 @@
 * [Core blocks @ Github](https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src)
 * [Core block (server-side) customisation](https://gist.github.com/markhowellsmead/946fba77ec48acdb2ba14b41dd39b98f) (since 5.8)
 * [Core blocks: enqueue additional conditional assets](https://github.com/bacoords/example-block-assets/blob/main/example-block-assets.php)
-
+* [Restrict blocks by context / post type](https://developer.wordpress.org/news/snippets/limiting-allowed-blocks-without-breaking-the-site-editor/)
 
 ### Block Repository
 
@@ -31,7 +31,6 @@
 ## Snippets
 
 * [[Kadence]]
-* [Restrict blocks by context / post type[(https://developer.wordpress.org/news/snippets/limiting-allowed-blocks-without-breaking-the-site-editor/)
 * [Update post template using PHP](https://gist.github.com/markhowellsmead/3f35a15676ec0999f4e7a772f903e592)
 
 ***
