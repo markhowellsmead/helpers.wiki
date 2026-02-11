@@ -1,5 +1,7 @@
 ## Disable custom CSS field (WordPress 7.0)
 
+Hook to `register_block_type_args`.
+
 	/**
 	 * Modify all block.json settings.
 	 * Ensure every block's attributes include `customCSS` set to false by default. Coming in WP 7.0.
