@@ -11,6 +11,7 @@
 
 ### Core Blocks
 
+* [[Disabling block.json supports programatically]]
 * [[Group|WordPress Core Group Block]]
 * [[Query|WordPress Core Query Block]]
 * [Core blocks @ Github](https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src)
