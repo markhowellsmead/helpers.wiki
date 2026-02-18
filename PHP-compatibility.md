@@ -120,7 +120,7 @@ public static function getInstance($file): Plugin
 
 	return self::$instance;
 }
-````
+```
 
 ```php
 /**
