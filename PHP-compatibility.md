@@ -3,7 +3,14 @@
 The following changes need to be made on older Say Hello projects which use the singleton approach for class loading.
 
 ### Type matching
-Ensure that all class variables are correctly type-matched. e.g. `private static ?Theme $instance = null;` or private static ?Plugin $instance = null;` or `public string $name = '';`.
+Ensure that all class variables are correctly type-matched.
+
+```php
+/**
+ * The instance of the object, used for singleton check.
+ */
+private static ?Theme $instance = null;
+```
 
 ### Dynamic property creation
 Dynamic property creation on PHP classes is deprecated. The dynamically-loaded classes need to be assigned to a `container` attribute in the main `Theme` class.
