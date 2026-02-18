@@ -41,11 +41,51 @@ public function __set(string $name, mixed $value): void
 
 The exact variables defined by `getInstance` may vary from project to project.
 
+##### Theme
+
+```php
+
+/**
+ * The singleton instance of the Theme object
+ *
+ * @var object
+ */
+private static ?Theme $instance = null;
+
+/**
+ * Creates an instance if one isn't already available,
+ * then return the current instance.
+ *
+ * @return object       The class instance.
+ */
+public static function getInstance()
+{
+	if (!self::$instance instanceof Theme) {
+		self::$instance = new Theme;
+
+		self::$instance->name    = self::$instance->theme->name;
+		self::$instance->version = self::$instance->theme->version;
+		self::$instance->prefix  = 'sht';
+		self::$instance->error   = 'An unexpected error occurred.';
+		self::$instance->debug = defined('WP_DEBUG') && WP_DEBUG;
+	}
+
+	return self::$instance;
+}
+```
+
 ##### Plugin
 
 ```php
 
 use WP_Filesystem_Base;
+
+/**
+ * The singleton instance of the Plugin object
+ *
+ * @var object
+ */
+private static ?Plugin $instance = null;
 
 …
 
