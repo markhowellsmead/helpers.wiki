@@ -3,7 +3,7 @@
 The following changes need to be made on older Say Hello projects which use the singleton approach for class loading.
 
 ### Type matching
-Ensure that all class variables are correctly type-matched. e.g. `private static ?Theme $instance = null;` or `public string $name = '';`.
+Ensure that all class variables are correctly type-matched. e.g. `private static ?Theme $instance = null;` or private static ?Plugin $instance = null;` or `public string $name = '';`.
 
 ### Dynamic property creation
 Dynamic property creation on PHP classes is deprecated. The dynamically-loaded classes need to be assigned to a `container` attribute in the main `Theme` class: `private array $containers = [];`.
@@ -38,6 +38,49 @@ public function __set(string $name, mixed $value): void
 ```
 
 #### Load and initialise classes
+
+The exact variables defined by `getInstance` may vary from project to project.
+
+##### Plugin
+
+```php
+
+use WP_Filesystem_Base;
+
+…
+
+/**
+ * Creates an instance if one isn't already available,
+ * then return the current instance.
+ *
+ * @param  string $file The file from which the class is being instantiated.
+ * @return Plugin       The class instance.
+ */
+public static function getInstance($file): Plugin
+{
+	if (!self::$instance instanceof Plugin) {
+		self::$instance = new Plugin;
+
+		if (!function_exists('get_plugin_data')) {
+			$filesystem = new WP_Filesystem_Base();
+			include_once $filesystem->abspath() . 'wp-admin/includes/plugin.php';
+		}
+
+		$data = get_plugin_data($file, false, false);
+
+		self::$instance->name = $data['Name'];
+		self::$instance->prefix = 'shp_flugbasis_batchcreate';
+		self::$instance->version = $data['Version'];
+		self::$instance->file = $file;
+		self::$instance->files_path = plugin_dir_path(self::$instance->file);
+		self::$instance->files_url = plugin_dir_url(self::$instance->file);
+
+		self::$instance->run();
+	}
+
+	return self::$instance;
+}
+````
 
 ```php
 /**
