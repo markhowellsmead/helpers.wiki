@@ -98,6 +98,10 @@ Don't forget to remove this when you're finished.
 add_action('gform_pre_submission', function () {
 	die('x');
 }, 10);
+
+add_filter('gform_validation', function ($result) {
+	die('x');
+});
 ```
 
 ## Custom settings field
