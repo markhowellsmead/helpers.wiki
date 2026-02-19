@@ -34,6 +34,27 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 ```
 
+## Event usage
+
+Defer `init()` until the event handlers are attached.
+
+    const swiperOptions = {
+        init:false,
+        …
+    };
+    
+    const swiper = new Swiper(swiper_outer, swiperOptions);
+    
+    swiper.on('init', (swiper) => {
+        swiper.el.closest('.c-carousel').dataset.currentSlide = swiper.realIndex;
+    });
+    
+    swiper.on('slideChange', (swiper) => {
+        swiper.el.closest('.c-carousel').dataset.currentSlide = swiper.realIndex;
+    });
+    
+    swiper.init(); // Manually initialise after attaching event handlers
+
 ## Alternatives
 
 * Greensock
