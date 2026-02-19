@@ -92,7 +92,7 @@ Don't forget to autoprefix.
 
 ### Block AJAX to allow styling of the spinner
 
-Don't forget to remove this when you're finished.
+Don't forget to remove this when you're finished. Updated February 2026.
 
 ```php
 add_action('gform_pre_submission', function () {
