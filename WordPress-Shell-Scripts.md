@@ -18,19 +18,27 @@ SSH_SERVER="****@*******"
 WEBROOT="/******"
 DOMAIN_LIVE="www.example.ch"
 DOMAIN_DEV="www.example.test"
+PORT="-p 2121"
 
-ssh $SSH_SERVER -A -p 2121 "cd $WEBROOT && ~/bin/wp db export - | gzip" > db.sql.gz && gunzip db.sql.gz && wp db import db.sql && wp search-replace $DOMAIN_LIVE $DOMAIN_DEV --all-tables && rm db.sql
+ssh $SSH_SERVER -A $PORT "cd $WEBROOT && ~/bin/wp db export - | gzip" > db.sql.gz && gunzip db.sql.gz && wp db import db.sql && wp search-replace $DOMAIN_LIVE $DOMAIN_DEV --all-tables && rm db.sql
 
-rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/uploads/ ./wp-content/uploads --exclude=".DS_Store" --exclude="*.wpress" --delete
-rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/languages/ ./wp-content/languages --exclude=".DS_Store" --delete
-rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/plugins/ ./wp-content/plugins --exclude=".DS_Store" --exclude=shp*
-rsync -azP -e "ssh -p 2121" $SSH_SERVER:$WEBROOT/wp-content/themes/ ./wp-content/themes --exclude=".DS_Store" --exclude=sht*
+# Only on first clone
+# rsync -azP -e "ssh $PORT" $SSH_SERVER:$WEBROOT/ . --exclude=*.wpress --exclude=backupbuddy_backups
 
-sh replacedomains.sh
-sh herdlink.sh
+# Always
+rsync -azP -e "ssh $PORT" $SSH_SERVER:$WEBROOT/wp-content/uploads/ ./wp-content/uploads --exclude=".DS_Store" --exclude="*.wpress" --delete
+rsync -azP -e "ssh $PORT" $SSH_SERVER:$WEBROOT/wp-content/languages/ ./wp-content/languages --exclude=".DS_Store" --delete
+rsync -azP -e "ssh $PORT" $SSH_SERVER:$WEBROOT/wp-content/plugins/ ./wp-content/plugins --exclude=".DS_Store" --exclude=shp*
+rsync -azP -e "ssh $PORT" $SSH_SERVER:$WEBROOT/wp-content/themes/ ./wp-content/themes --exclude=".DS_Store" --exclude=sht*
 
-wp plugin deactivate ithemes-security-pro matomo wp-health --network --uninstall
+# Additional commands per project
+# sh replacedomains.sh
+# sh herdlink.sh
+# sh deactivate-plugins.sh
 ```
+
+## deactivate-plugins.sh
+wp plugin deactivate a b c --network
 
 ## replacedomains.sh
 
