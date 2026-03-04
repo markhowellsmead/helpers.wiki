@@ -19,8 +19,9 @@ WEBROOT="/******"
 DOMAIN_LIVE="www.example.ch"
 DOMAIN_DEV="www.example.test"
 PORT="-p 2121"
+REMOTE_WP="~/bin/wp"
 
-ssh $SSH_SERVER -A $PORT "cd $WEBROOT && ~/bin/wp db export - | gzip" > db.sql.gz && gunzip db.sql.gz && wp db import db.sql && wp search-replace $DOMAIN_LIVE $DOMAIN_DEV --all-tables && rm db.sql
+ssh $SSH_SERVER -A $PORT "cd $WEBROOT && $REMOTE_WP db export - | gzip" > db.sql.gz && gunzip db.sql.gz && wp db import db.sql && wp search-replace $DOMAIN_LIVE $DOMAIN_DEV --all-tables && rm db.sql
 
 # Only on first clone
 # rsync -azP -e "ssh $PORT" $SSH_SERVER:$WEBROOT/ . --exclude=*.wpress --exclude=backupbuddy_backups
