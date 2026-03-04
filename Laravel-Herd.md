@@ -1,3 +1,9 @@
+## Multisite
+
+Add the following driver to enable multisite in subfolder mode.
+
+* https://github.com/fanaticdesign/wordpress-multisite-subdirectory-valet-driver
+
 ## Errors
 
 ### /usr/bin/env: mysql: No such file or directory
