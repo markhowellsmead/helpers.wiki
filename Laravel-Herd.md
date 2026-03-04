@@ -1,4 +1,6 @@
-## Multisite
+## WordPress
+
+### Multisite
 
 Add the following driver to enable multisite in subfolder mode.
 
