@@ -38,7 +38,7 @@ rsync -azP -e "ssh $PORT" $SSH_SERVER:$WEBROOT/wp-content/themes/ ./wp-content/t
 ```
 
 ## deactivate-plugins.sh
-wp plugin deactivate a b c --network
+    wp plugin deactivate a b c --network
 
 ## replacedomains.sh
 
