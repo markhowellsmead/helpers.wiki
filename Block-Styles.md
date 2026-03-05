@@ -1,8 +1,9 @@
 ## Register block style
 
-If you want to set a custom style as default then use `isDefault: true`.
+If you want to set a custom style as default then use `isDefault: true`. `domReady` is not necessary here.
 
 ```javascript
+import { registerBlockStyle } from '@wordpress/blocks';
 registerBlockStyle('core/button', {
 	name: 'arrow',
 	label: 'Arrow',
