@@ -14,7 +14,8 @@ registerBlockStyle('core/button', {
 
 For example from the `core/button` block.
 
-```javascriptimport { registerBlockStyle, unregisterBlockStyle } from '@wordpress/blocks';
+```javascript
+import { registerBlockStyle, unregisterBlockStyle } from '@wordpress/blocks';
 import domReady from '@wordpress/dom-ready';
 
 // Dependencies to make domReady work properly
