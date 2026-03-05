@@ -54,6 +54,7 @@
 * [[Backup with CLI]]
 * [[Block Bindings]]
 * [[Block Patterns]]
+* [[Block Styles]]
 * [[Contextual Block Patterns|Block Patterns]]
 * [Components](https://github.com/markhowellsmead/helpers/tree/master/wordpress/Components)
 * [Components (Twig/Timber)](https://github.com/markhowellsmead/helpers/tree/master/wordpress/Timber/views/partials/components)
