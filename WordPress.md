@@ -121,6 +121,7 @@
 * [[WordPress Manuals]]
 * [[WordPress Translation]]
 * [[wp_insert_post]]
+* [[WP_HTML_Tag_Processor]]
 * [[WPML]]
 * [[Yoast]]
 
