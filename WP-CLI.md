@@ -48,7 +48,7 @@ If you get a socket error on the live server, first check that you're using the 
         define('DB_HOST', 'localhost');
     }
 
-## Transfer WordPress database 
+## Transfer WordPress database
 …to the local dev environment. Connect to the server via SSH and create a GZIP file of the database content.
 
     wp db export - | gzip > ~/example.org.sql.gz
@@ -124,8 +124,16 @@ Run a `search-replace` on the new database to be sure.
 wp search-replace olddomain.ch newdomain.hello
 ````
 
+## Update remote servers using wp-cli.yml
 
-## Update remote servers using wp-cli.yml
+See https://make.wordpress.org/cli/handbook/guides/running-commands-remotely/.
+
+### Remote Bash path for WP CLI
+
+```bashrc
+#.bashrc
+PATH="$HOME/bin:$PATH"
+```
 
 ```yml
     @live
