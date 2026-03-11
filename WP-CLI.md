@@ -135,6 +135,8 @@ See https://make.wordpress.org/cli/handbook/guides/running-commands-remotely/.
 PATH="$HOME/bin:$PATH"
 ```
 
+### wp-cli.yml
+
 ```yml
     @live
       ssh: server:full_webroot_path
