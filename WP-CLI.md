@@ -142,7 +142,9 @@ PATH="$HOME/bin:$PATH"
       ssh: server:full_webroot_path
 ```
 
-Command file (run from ~/Projects root locally).
+### update-live.sh
+
+Command file: run from `~/Projects` root locally.
 
 ```bash
 #!/usr/bin/env bash
