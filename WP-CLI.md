@@ -123,3 +123,58 @@ Run a `search-replace` on the new database to be sure.
 ````bash
 wp search-replace olddomain.ch newdomain.hello
 ````
+
+## Update remote servers using wp-cli.yml
+
+```yml
+    @live
+      ssh: server:full_webroot_path
+```
+
+Command file (run from ~/Projects root locally).
+
+```bash
+#!/usr/bin/env bash
+
+# Get mode from command line argument
+mode="$1"
+
+# Check if mode is provided
+if [ -z "$mode" ]; then
+    echo "Usage: $0 <mode>"
+    echo "Modes: plugin, theme, core"
+    exit 1
+fi
+
+# Determine the update command based on the mode
+case "$mode" in
+    plugin)
+        update_command="wp @live plugin update --all"
+        ;;
+    theme)
+        update_command="wp @live theme update --all"
+        ;;
+    core)
+        update_command="wp @live core update"
+        ;;
+    *)
+        echo "Invalid mode: $mode"
+        echo "Valid modes: plugin, theme, core"
+        exit 1
+        ;;
+esac
+
+# List of folders to update
+folders=(
+    "project1"
+    "project2"
+    "project3"
+)
+
+for folder in "${folders[@]}"; do
+    echo "Updating $folder..."
+    cd "$folder" || continue
+    $update_command
+    cd ..
+done
+```
