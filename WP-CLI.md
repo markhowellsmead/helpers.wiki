@@ -124,6 +124,7 @@ Run a `search-replace` on the new database to be sure.
 wp search-replace olddomain.ch newdomain.hello
 ````
 
+
 ## Update remote servers using wp-cli.yml
 
 ```yml
