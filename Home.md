@@ -110,6 +110,10 @@ It was inevitable.
 
 * [[Count lines of code|Github count lines of code]]
 
+### IDE
+
+* [[Prettier]]
+
 ### Illustration
 
 * [[Aligned paths]]
