@@ -200,8 +200,4 @@ done
 
 Useful when transferring a staging site to live, so that existing statistical self-hosted Matomo data is not lost.
 
-    # Before main import:
-    wp @live db export matomo.sql --tables=$(wp @live db tables --all-tables | grep '^wp_matomo' | paste -sd, -)
-    
-    # After main import:
-    wp @live import matomo.sql && ssh $SERVER -A "cd $WEBROOT && rm matomo.sql"
+* https://github.com/markhowellsmead/helpers/blob/master/wordpress/CLI/retain-matomo-statistics.sh
