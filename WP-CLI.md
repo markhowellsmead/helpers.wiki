@@ -192,7 +192,7 @@ for folder in "${folders[@]}"; do
 done
 ```
 
-## Transfer a local site to the live server
+## Transfer a local site to the live server (tolive.sh)
 
 * https://github.com/markhowellsmead/helpers/blob/master/wordpress/CLI/tolive-matomo.sh
 
