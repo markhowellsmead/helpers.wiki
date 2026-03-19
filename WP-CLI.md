@@ -192,6 +192,10 @@ for folder in "${folders[@]}"; do
 done
 ```
 
+## Transfer a local site to the live server
+
+* https://github.com/markhowellsmead/helpers/blob/master/wordpress/CLI/tolive-matomo.sh
+
 ## Export Matomo tables 
 
 Useful when transferring a staging site to live, so that existing statistical self-hosted Matomo data is not lost.
