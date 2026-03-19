@@ -191,3 +191,9 @@ for folder in "${folders[@]}"; do
     cd ..
 done
 ```
+
+## Export Matomo tables 
+
+Useful when transferring a staging site to live, so that existing statistical self-hosted Matomo data is not lost.
+
+    wp db export matomo.sql --tables=$(wp db tables --all-tables | grep '^wp_matomo' | paste -sd, -)
