@@ -144,6 +144,7 @@ It was inevitable.
 * [[File-compression]]
 * [[File-permissions]]
 * [[File-system]]
+* [[FTP via command line]]
 * [[Git]]
 * [[Grep]]
 * [[GraphicsMagick]]
