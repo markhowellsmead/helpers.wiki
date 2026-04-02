@@ -114,6 +114,7 @@ It was inevitable.
 ### IDE
 
 * [[Prettier]]
+* [[Visual Studio Code]] (incl. PHPCS etc.)
 
 ### Illustration
 
