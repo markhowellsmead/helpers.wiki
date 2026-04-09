@@ -1,3 +1,7 @@
+## Update all packages to their latest versions
+
+    npx -y npm-check-updates -u && npm install
+
 ## Install to Cyon
 
 ```bash
