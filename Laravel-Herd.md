@@ -2,9 +2,8 @@
 
 ### Multisite
 
-Add the following driver to enable multisite in subfolder mode.
-
-* https://github.com/fanaticdesign/wordpress-multisite-subdirectory-valet-driver
+1. Add the following driver to enable multisite in subfolder mode: `https://github.com/fanaticdesign/wordpress-multisite-subdirectory-valet-driver`
+2. Add `define('WP_CONTENT_URL', 'https://******.test/wp-content');` to wp-config.php (with the correct domain).
 
 ## Errors
 
