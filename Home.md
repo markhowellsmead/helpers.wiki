@@ -51,6 +51,7 @@ It was inevitable.
 * https://bruce-template.framer.website/articles/the-future-of-branding-integrating-sustainability-with-design
 * https://www.arillo.ch/de/projects/fizzen-karriere
 * https://www.bold.ch/
+* https://highrise.digital/slce/style-tiles-v3.html
 
 #### UI libraries
 
