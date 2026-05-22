@@ -175,3 +175,11 @@ public function fieldGroupSelect($field)
 	return $field;
 }
 ```
+
+## Blocks
+
+Use the `register_block_type` function and the block.json file. Note that the block will not appear in the editor unless you use the following render config in block.json: the usual render JSON attribute is **not** sufficient.
+
+    "acf": {
+        "renderTemplate": "render.php"
+    },
