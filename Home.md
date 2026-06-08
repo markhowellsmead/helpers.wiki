@@ -46,6 +46,7 @@ It was inevitable.
 
 ### Design
 
+* https://rybitten.space/
 * https://madebyshape.co.uk/
 * https://melnudens.coffee/
 * https://www.carbonable.io/
