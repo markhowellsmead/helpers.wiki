@@ -77,7 +77,8 @@ class Block
 
 		libxml_use_internal_errors(true);
 		$document = new DOMDocument();
-		$document->loadHTML('<?xml encoding="UTF-8">' . $html, LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
+                $encoding_html = mb_convert_encoding($html, 'HTML-ENTITIES', 'UTF-8');
+		$document->loadHTML($encoding_html, LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD);
 
 		$xpath = new DOMXPath($document);
 		$nodeList = $xpath->query('//img');
@@ -89,7 +90,7 @@ class Block
 
 		libxml_clear_errors();
 
-		return str_replace('<?xml encoding="UTF-8">','', $document->saveHTML());
+		return $document->saveHTML();
 	}
 }
 
