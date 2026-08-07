@@ -1,6 +1,10 @@
 As used in a WordPress Theme. 
 
-    phpstan analyse --memory-limit=2048M
+    phpstan analyse . --memory-limit=2048M
+
+or e.g. for *those* projects:
+
+    phpstan analyse ./src --memory-limit=2048M
 
 Recommend running [[PHPCBF]] over the folder when all of the bugs have been fixed.
 
