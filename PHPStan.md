@@ -1,5 +1,9 @@
 As used in a WordPress Theme. 
 
+    phpstan analyse --memory-limit=2048M
+
+Recommend running [[PHPCBF]] over the folder when all of the bugs have been fixed.
+
 ## Composer dependencies
 
 These are currently installed as global Composer dependencies on the development machine, so they do not need to be added to individual projects any more. Previous projects in which the dependencies are defined at a project level will continue to work, although this approach should be deprecated.
@@ -27,6 +31,8 @@ These are currently installed as global Composer dependencies on the development
 ## phpstan.neon
 
 This configuration belongs in the project folder, so that the `phpVersion` can be defined specifically for the project. Running `phpstan analyse . --memory-limit=2048M` should automatically use the global Composer dependencies, unless the dependencies have formerly been installed directly in the project.
+
+The former command `composer run phpstan` only works when using local and not global Composer dependencies.
 
 Only add the definitions for `scanFiles` where the dependencies are *not* global, but in the local project.
 
