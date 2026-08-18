@@ -22,7 +22,7 @@ RewriteRule . index.php [L]
 
 ## Redirect a whole domain
 
-The example shows a Punycode example for a domain containing a special character. 
+The example additionally shows a Punycode example for a domain containing a special character. 
 
     RewriteEngine On
     RewriteCond %{HTTP_HOST} ^(www\.)?xn--tbbinge-n2a\.ch$ [NC]
