@@ -24,9 +24,9 @@ RewriteRule . index.php [L]
 
 The example shows a Punycode example for a domain containing a special character. 
 
-RewriteEngine On
-RewriteCond %{HTTP_HOST} ^(www\.)?xn--example-punycode\.ch$ [NC]
-RewriteRule ^ https://second-domain.ch%{REQUEST_URI} [R=301,L]
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^(www\.)?xn--example-punycode\.ch$ [NC]
+    RewriteRule ^ https://second-domain.ch%{REQUEST_URI} [R=301,L]
 
 ## Redirect by language
 
