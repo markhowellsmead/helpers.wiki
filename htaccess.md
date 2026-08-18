@@ -20,6 +20,14 @@ RewriteRule . index.php [L]
 </IfModule>
 ```
 
+## Redirect a whole domain
+
+The example shows a Punycode example for a domain containing a special character. 
+
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www\.)?xn--example-punycode\.ch$ [NC]
+RewriteRule ^ https://second-domain.ch%{REQUEST_URI} [R=301,L]
+
 ## Redirect by language
 
 * https://gist.github.com/markhowellsmead/0c414cea619727a3618b
