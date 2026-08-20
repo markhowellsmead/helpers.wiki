@@ -96,7 +96,6 @@ It was inevitable.
 * [[mmenu.js]]
 * [[Navigation]]
 * [[Parallax]]
-* [[nl2br in JavaScript]]
 * [Promises in IE11](https://www.npmjs.com/package/promise-polyfill)
 * [[PWA]]
 * [[React]]
@@ -136,6 +135,8 @@ It was inevitable.
 * [[RequireJS]]
 * [[Toggle]]
 * [[TwigJS]]
+* [[nl2br in JavaScript]]
+* [Swapping CSS dark and light mode in an iframe using postMessage](https://github.com/markhowellsmead/dark-light-postmessage/)
 
 #### PHP
 * [[Arrays]]
