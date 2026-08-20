@@ -9,7 +9,7 @@
 Add the following to the page `head`.
 
 ```html
-<script>!function(a,b){"use strict";b.documentElement.className=b.documentElement.className.replace("no-js","js"),("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)&&(document.documentElement.className=document.documentElement.className.replace("no-touch","touch"))}(window,document);</script>
+<script>!function(a,b){"use strict";b.documentElement.className=b.documentElement.className.replace("no-js","js"),("ontouchstart"in window&&(document.documentElement.className=document.documentElement.className.replace("no-touch","touch"))}(window,document);</script>
 ```
 
 Then you can react to the class `touch` (or `no-touch`) on the `html` element.
