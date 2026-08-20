@@ -1,6 +1,8 @@
 ## TLDR
 
-`const isTouch = 'ontouchstart' in window || 'onmsgesturechange' in window;`
+`const isTouch = 'ontouchstart' in window`
+
+`'onmsgesturechange' in window;` was for IE10 and IE11.
 
 ## Detail
 
