@@ -62,6 +62,7 @@ It was inevitable.
 ### Development
 * [[Google Services]]
 * [Local by Flywheel](https://local.getflywheel.com/)
+* [[Mailhog]]
 * [[Sublime Text]]
 * [[Regex]]
 * [[WordPress Coding Standards|Coding-Standards]]
