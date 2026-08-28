@@ -1,4 +1,15 @@
-Since WordPress 5.8
+## Since WordPress 7.1
+
+### Responsive layout controls
+
+Say Hello standard breakpoints. Mobile is <= 767px, tablet is <= 1279px.
+
+    "viewport": {
+        "mobile": "47.9375rem",
+        "tablet": "79.9375rem"
+    }
+
+## Since WordPress 5.8
 
 * [Global Settings & Styles (theme.json)](https://developer.wordpress.org/block-editor/how-to-guides/themes/theme-json/) (Block Editor Handbook)
 * [How-to guide](https://github.com/WordPress/gutenberg/blob/trunk/docs/how-to-guides/themes/theme-json.md) (Github)
