@@ -1,6 +1,6 @@
 ## Since WordPress 7.1
 
-### Responsive layout controls
+### Responsive layout controls
 
 Say Hello standard breakpoints. Mobile is <= 767px, tablet is <= 1279px.
 
