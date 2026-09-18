@@ -392,6 +392,26 @@ registerBlockType(block_name, {
 });
 ```
 
+## Get the current post language in the Block Editor
+
+    import { select } from '@wordpress/data';
+
+    export const getCurrentPostLanguage = () => {
+        return new Promise(resolve => {
+            let postLanguage;
+
+            const postId = select('core/editor').getCurrentPostId(),
+                postType = select('core/editor').getCurrentPostType();
+
+            if (postId && postType) {
+                postLanguage = select('core').getEntityRecord('postType', postType, postId)?.lang || 'de';
+            }
+
+            resolve(postLanguage || 'de');
+        });
+    };
+
+
 ## Remove “Edit Website” link from admin bar
 
 The link to "Edit Website” can be confusing for users. This will remove it according to user role; in this example, if the user is in a multisite environment but not a super user.
