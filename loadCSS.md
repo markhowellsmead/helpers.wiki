@@ -1,4 +1,4 @@
-(For use in WordPress.) Thanks, [Nico](https://sayhello.ch/).
+(For use in WordPress.)
 
 ## Hook
 ```php
