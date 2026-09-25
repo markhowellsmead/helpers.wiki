@@ -23,6 +23,7 @@
 #### Extending
 
 * [Add inner padding and block gap to the core/media-text block](https://gist.github.com/markhowellsmead/08d18d83dab14b3cef1d37caa1ba6a2b)
+* [Extend synced pattern overrides to additional blocks](https://gist.github.com/markhowellsmead/4384705878eefc3214a74365d4aa75ab)
 
 ### Block Repository
 
