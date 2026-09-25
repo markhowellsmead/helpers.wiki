@@ -19,6 +19,11 @@
 * [Core blocks: enqueue additional conditional assets](https://github.com/bacoords/example-block-assets/blob/main/example-block-assets.php)
 * [Restrict blocks by context / post type](https://developer.wordpress.org/news/snippets/limiting-allowed-blocks-without-breaking-the-site-editor/)
 
+
+#### Extending
+
+* [Add inner padding and block gap to the core/media-text block](https://gist.github.com/markhowellsmead/08d18d83dab14b3cef1d37caa1ba6a2b)
+
 ### Block Repository
 
 * [WordPress Plugin Repository: Blocks](https://wordpress.org/plugins/browse/block/)
