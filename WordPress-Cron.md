@@ -125,3 +125,134 @@ Create using _Geplante Aufgaben_, as crontab access via SSH isn't allowed. Also,
 /usr/bin/wp plugin update --all --patch --quiet --path=/home/httpd/vhosts/DOMAIN/httpdocs
 /usr/bin/wp plugin update --all --minor --quiet --dry-run --path=/home/httpd/vhosts/DOMAIN/httpdocs
 ```
+
+## Greyd
+```php
+<?php
+
+/**
+ * GREYD Cron runner for Multisite
+ * 
+ * This script is designed to run the WordPress cron system for each site in a Multisite network. 
+ * It will be triggered by an external cron job (e.g., via cPanel or server cron) and will make non-blocking HTTP requests to the wp-cron.php endpoint of each site to ensure that scheduled tasks are executed.
+ * 
+ * If the log file directory cannot be created or is not writable, an email will be sent to the admin and the script will terminate with an error message.
+ * 
+ * Author: Mark Howells-Mead
+ * Date: 2026-03-24
+ */
+
+// Set nocache headers to prevent caching of the cron page
+header("Cache-Control: no-cache, no-store, must-revalidate");
+header("Pragma: no-cache");
+header("Expires: 0");
+
+ini_set('memory_limit', '1024M');
+set_time_limit(7200);
+
+if (!defined('ABSPATH')) {
+    require_once __DIR__ . '/wp-load.php';
+}
+
+// Pass in ?sendmail=your@email.de to receive email notifications about the cron execution.
+$mailto_address = false;
+$mailto = isset($_GET['sendmail']) ? filter_var($_GET['sendmail'], FILTER_VALIDATE_EMAIL) : false;
+if ($mailto) {
+    $mailto_address = is_email($mailto) ? $mailto : false;
+}
+
+// Initialize timing and path variables so they're available regardless of multisite state
+$micro_start = microtime(true);
+$mktime = date_i18n('Y-m-d H:i:s', current_time('timestamp'));
+$wpPath = isset($_SERVER['DOCUMENT_ROOT']) ? rtrim($_SERVER['DOCUMENT_ROOT'], '/') : ABSPATH;
+$logFileNameDate = date_i18n('Y-m-d', current_time('timestamp'));
+$sites = [];
+$logFile = "{$wpPath}/wp-content/uploads/greyd-cron/{$logFileNameDate}.log";
+
+if (is_multisite()) {
+
+    @mkdir("{$wpPath}/wp-content/uploads/greyd-cron", 0755, true);
+
+    if (!is_dir("{$wpPath}/wp-content/uploads/greyd-cron") || !is_writable("{$wpPath}/wp-content/uploads/greyd-cron")) {
+        if (is_email($mailto_address)) {
+            wp_mail($mailto_address, 'GREYD Cron Error', "Failed to create log directory: {$wpPath}/wp-content/uploads/greyd-cron");
+        }
+        die("Failed to create log directory: greyd-cron");
+    }
+
+    file_put_contents($logFile, "Cron starting…\n", FILE_APPEND);
+
+    $sites = get_sites(['public' => 1, 'deleted' => 0, 'archived' => 0, 'spam' => 0]);
+
+    foreach ($sites as $site) {
+        // Uses HTTPS but disables SSL verification to ignore certificate/name mismatch
+        $site_url = set_url_scheme(get_site_url($site->blog_id) . '/wp-cron.php?doing_wp_cron', 'https');
+
+        wp_remote_get($site_url, [
+            'timeout' => 20,
+            'blocking' => false,
+            'sslverify' => false,
+        ]);
+
+        //sleep(2);
+
+        $endTime = date_i18n('Y-m-d H:i:s', current_time('timestamp'));
+        file_put_contents($logFile, "Cron $site_url finished at: $endTime\n", FILE_APPEND);
+    }
+
+    file_put_contents($logFile, "---\n", FILE_APPEND);
+}
+
+// Remove old log files (older than 60 days)
+$files_to_clear = glob("{$wpPath}/wp-content/uploads/greyd-cron/*.log");
+$files_cleared = 0;
+if (count($files_to_clear) > 0) {
+    foreach ($files_to_clear as $file) {
+        if (is_file($file) && (time() - filemtime($file)) > 60 * 24 * 60 * 60) {
+            unlink($file);
+            $files_cleared++;
+        }
+    }
+}
+
+// Used for logging the cron processing time and email summary
+$micro_end = microtime(true);
+
+// Now that the cron has completed, we can log the processing time and email a summary to the admin.
+$mktime_complete = date_i18n('Y-m-d H:i:s', current_time('timestamp'));
+$processing_time = $micro_end - $micro_start;
+
+if (is_email($mailto_address)) {
+    $message = [];
+    $message[] = "Cron completed at: " . $mktime_complete . ' after running for ' . count($sites) . ' sites.';
+    $message[] = "Processing time: " . number_format($processing_time, 6) . " seconds";
+    $message[] = "Log file: " . basename($logFile);
+    $message[] = $files_cleared . " files cleared";
+
+    wp_mail($mailto_address, 'GREYD Cron completed', implode("\n", $message));
+}
+?>
+<html>
+
+<head>
+    <title>GREYD Cron</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+</head>
+
+<body>
+    <h1>GREYD Cron</h1>
+    <p>Last run: <?php echo esc_html($mktime_complete); ?></p>
+    <p>That was a fun <?php echo number_format($processing_time, 6); ?> seconds…</p>
+
+    <?php if (is_email($mailto_address)) { ?>
+        <p>A summary email has been sent to <?php echo esc_html($mailto_address); ?>.</p>
+    <?php } ?>
+
+</body>
+
+</html>
+```
